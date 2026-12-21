@@ -137,4 +137,4 @@ Items: 15 shown / 135 collected | India-related: 4 | Attacker claims (unverified
 • Hacker News forum: 15 items
 • X search: skipped (set X_BEARER_TOKEN in .env to enable)
 
-DarkFeed by Alexander | Public sources only. No leaked data is downloaded or shared.
+DarkFeed by Data Breach Intel | Public sources only. No leaked data is downloaded or shared.
