@@ -63,7 +63,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -739,6 +739,12 @@ def make_alert_card(it: Item) -> Path | None:
     """Generate a company alert card PNG (needs Pillow; optional).
     Used when no article photo/logo is available, so every item has a photo."""
     try:
+        from poster import make_poster
+        out = BASE / "_alert_card.png"
+        return make_poster(it, out)
+    except Exception:
+        pass
+    try:
         from PIL import Image, ImageDraw, ImageFont
     except Exception:
         return None
@@ -804,18 +810,12 @@ def tg_send_photo_file(chat_id, path: Path, caption: str):
             detail = json.loads(e.read().decode()).get("description", "")
         except Exception:
             detail = ""
-        raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
+        raise RuntimeError(f"Telegram sendPhoto failed: HTTP {e.code} {detail}".strip()) from None
 
 
 def tg_send_item(chat_id, it: Item, idx: int):
     caption = format_item(it, idx)
-    if it.photo:
-        try:
-            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
-                             "caption": caption[:1020], "parse_mode": "HTML"})
-            return
-        except Exception:
-            pass  # fall through to generated card / text
+    # Generated breach poster first (news-graphic style), then article photo
     card_path = make_alert_card(it)
     if card_path:
         try:
@@ -825,6 +825,13 @@ def tg_send_item(chat_id, it: Item, idx: int):
             pass
         finally:
             card_path.unlink(missing_ok=True)
+    if it.photo:
+        try:
+            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
+                             "caption": caption[:1020], "parse_mode": "HTML"})
+            return
+        except Exception:
+            pass
     tg_send(chat_id, caption, parse_html=True)
 
 

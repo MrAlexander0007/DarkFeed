@@ -11,7 +11,7 @@ ransomware leak-site claims, dark-web signals and social/forum chatter, and
 sends it to Telegram with the company name, source, date, summary, link and
 company/article photo.
 
-![Alert card example](samples/alert-card-example.png)
+![Breach poster example](samples/poster-example.png)
 
 ## What it collects (public clearnet sources only)
 
@@ -46,8 +46,8 @@ company/article photo.
 Company, country (when known), type (Data Breach / Ransomware / Dark Web
 Claim), date, source, confidence, records count (when stated), sector and
 India tags, a 0-100 priority score, summary, source link, and a photo
-(article og:image or company logo, or a generated alert card) sent as a
-Telegram photo message.
+sent as a Telegram photo message with a generated breach poster
+(company, category stamp, affected count, date/source, what happened).
 
 Scoring boosts India-related items, banking/payments, healthcare, government
 and energy sectors, ransomware, large stated scale, confirmed sources and
