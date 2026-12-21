@@ -1,0 +1,68 @@
+{
+  "forum_rss": [],
+  "rss": [
+    {
+      "filter": false,
+      "name": "DataBreaches.net",
+      "url": "https://databreaches.net/feed/"
+    },
+    {
+      "filter": true,
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "filter": true,
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+      "filter": true,
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/"
+    },
+    {
+      "filter": true,
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/"
+    },
+    {
+      "filter": true,
+      "name": "Infosecurity Magazine",
+      "url": "https://www.infosecurity-magazine.com/rss/news/"
+    },
+    {
+      "filter": true,
+      "name": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/"
+    },
+    {
+      "filter": true,
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "filter": true,
+      "name": "Recorded Future",
+      "url": "https://www.recordedfuture.com/feed"
+    },
+    {
+      "filter": true,
+      "name": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+    },
+    {
+      "filter": true,
+      "name": "Google News - Breaches",
+      "url": "https://news.google.com/rss/search?q=%22data+breach%22+OR+ransomware+leak+OR+%22dark+web%22+leak&hl=en-IN&gl=IN&ceid=IN:en"
+    },
+    {
+      "filter": true,
+      "name": "Google News - India Breaches",
+      "url": "https://news.google.com/rss/search?q=India+%22data+breach%22+OR+India+ransomware+OR+India+hacked&hl=en-IN&gl=IN&ceid=IN:en"
+    }
+  ],
+  "telegram_channels": [],
+  "watch_companies": [],
+  "x_query": "(\"data breach\" OR ransomware OR \"leaked database\" OR \"dark web leak\") -is:retweet lang:en"
+}

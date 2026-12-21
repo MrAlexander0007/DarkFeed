@@ -1,0 +1,5 @@
+.env
+seen.json
+reports/
+__pycache__/
+_photo_tmp.img
