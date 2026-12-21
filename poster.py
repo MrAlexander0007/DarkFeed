@@ -280,6 +280,6 @@ def make_poster(it, out_path):
     vf, _ = fit_font(d, verdict, W - 160, 40)
     center(d, H - 104, verdict, vf, BLACK)
     # footer
-    center(d, H - 36, f"Source: {it.source}  |  DarkFeed by Alexander", font(24, bold=False), GREY)
+    center(d, H - 36, f"Source: {it.source}  |  DarkFeed by Data Breach Intel", font(24, bold=False), GREY)
     img.save(out_path)
     return out_path

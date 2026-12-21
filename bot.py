@@ -913,12 +913,12 @@ def tg_send_photo_file(chat_id, path: Path, caption: str):
 
 
 def tg_send_item(chat_id, it: Item, idx: int):
-    # Channel style: text post first, then caption-less poster image
-    tg_send(chat_id, format_channel_post(it), parse_html=True)
+    # One single message: poster image with the channel post as caption
+    caption = format_channel_post(it)
     card_path = make_alert_card(it)
     if card_path:
         try:
-            tg_send_photo_file(chat_id, card_path, "")
+            tg_send_photo_file(chat_id, card_path, caption)
             return
         except Exception:
             pass
@@ -926,9 +926,12 @@ def tg_send_item(chat_id, it: Item, idx: int):
             card_path.unlink(missing_ok=True)
     if it.photo:
         try:
-            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo})
+            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
+                             "caption": caption[:1020], "parse_mode": "HTML"})
+            return
         except Exception:
             pass
+    tg_send(chat_id, caption, parse_html=True)
 
 
 def send_daily(chat_id, force: bool = False) -> int:
@@ -1263,7 +1266,7 @@ Your daily dose from the dark side - data breaches, ransomware leak claims and d
 \u26A0\uFE0F Attacker claims are <b>unverified</b> until the company or a regulator confirms. We never share leaked data or credentials - only public threat intelligence.
 
 Open source: github.com/MrAlexander0007/DarkFeed
-By Alexander \U0001F510
+By Data Breach Intel \U0001F510
 
 #DarkFeed #DataBreach #Ransomware #DarkWeb #ThreatIntel #InfoSec"""
 
