@@ -1250,11 +1250,48 @@ def serve():
             time.sleep(5)
 
 
+
+WELCOME_POST = """\U0001F319 <b>WELCOME TO DARKFEED</b> \U0001F6A8
+
+Your daily dose from the dark side - data breaches, ransomware leak claims and dark-web signals, checked <b>every hour</b> from 27+ public sources.
+
+\U0001F1EE\U0001F1F3 India breaches first, then global
+\U0001F3F4\u200D\u2620\uFE0F Ransomware group claims, clearly marked <b>ALLEGED</b> until verified
+\U0001F5BC Every alert with a poster image and company logo
+#\uFE0F\u20E3 Hashtags to find old posts fast - try #India #Ransomware #DataBreach
+
+\u26A0\uFE0F Attacker claims are <b>unverified</b> until the company or a regulator confirms. We never share leaked data or credentials - only public threat intelligence.
+
+Open source: github.com/MrAlexander0007/DarkFeed
+By Alexander \U0001F510
+
+#DarkFeed #DataBreach #Ransomware #DarkWeb #ThreatIntel #InfoSec"""
+
+def welcome_telegram() -> int:
+    """Post + pin the channel welcome message."""
+    if not BOT_TOKEN or not CHANNEL_ID:
+        print("[welcome] Telegram channel not configured")
+        return 2
+    res = tg("sendMessage", {"chat_id": CHANNEL_ID, "text": WELCOME_POST,
+                             "parse_mode": "HTML", "disable_web_page_preview": True})
+    mid = res.get("result", {}).get("message_id")
+    print(f"[welcome] posted welcome message id={mid}")
+    if mid:
+        try:
+            tg("pinChatMessage", {"chat_id": CHANNEL_ID, "message_id": mid,
+                                  "disable_notification": True})
+            print("[welcome] pinned")
+        except Exception as e:
+            print(f"[welcome] pin failed (pin manually): {e}")
+    return 0
+
 # --------------------------------------------------------------------------- #
 def main() -> int:
     ap = argparse.ArgumentParser(description="DarkFeed daily breach/dark-web Telegram bot")
     ap.add_argument("--dry-run", action="store_true", help="build digest, print + save report, send nothing")
     ap.add_argument("--once", action="store_true", help="send today's new items to TELEGRAM_CHAT_ID")
+    ap.add_argument("--welcome", action="store_true",
+                    help="post + pin the channel welcome message")
     ap.add_argument("--test-telegram", action="store_true",
                     help="send one test message + top item to Telegram")
     ap.add_argument("--alerts", action="store_true",
@@ -1267,6 +1304,8 @@ def main() -> int:
 
     if args.serve:
         return serve()
+    if args.welcome:
+        return welcome_telegram()
     if args.test_telegram:
         return test_telegram()
     if args.alerts:
