@@ -16,6 +16,11 @@ on:
   schedule:
     - cron: "30 * * * *"
   workflow_dispatch:
+    inputs:
+      send_test:
+        description: "Send a Telegram test message instead of hourly check"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,7 +50,12 @@ jobs:
           DAILY_TIME: "09:00"
           TIMEZONE: "Asia/Kolkata"
           MAX_ITEMS: "15"
-        run: python3 bot.py --alerts
+        run: |
+          if [ "${{ inputs.send_test }}" = "true" ]; then
+            python3 bot.py --test-telegram
+          else
+            python3 bot.py --alerts
+          fi
 
       - name: Commit report and seen state if changed
         run: |
