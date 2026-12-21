@@ -1,5 +1,7 @@
 ![DarkFeed banner](banner.png)
 
+[![DarkFeed Daily](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml)
+
 # DarkFeed - Daily Dark Web / Data Breach Telegram Bot
 
 Created by **Alexander** - Cyber Security Engineer, Bug Bounty Hunter, SOC Analyst
@@ -51,6 +53,21 @@ freshness. Add companies to `watch_companies` in `sources.json` to boost them.
 A real live run is in
 [samples/sample-daily-feed-2026-12-21.md](samples/sample-daily-feed-2026-12-21.md)
 - 135 items collected from 14 working sources, top items scored and ranked.
+
+## Daily auto-update (GitHub Actions)
+
+This repo updates itself every day. The
+[DarkFeed Daily workflow](.github/workflows/daily-feed.yml) runs at
+**09:00 IST (03:30 UTC)** on GitHub's servers - no laptop or VPS needed -
+collects the feed, and commits `reports/darkfeed-YYYY-MM-DD.md` and `.json`
+back to this repo. You can also run it anytime from the **Actions** tab
+(Run workflow).
+
+To also receive the feed on Telegram from the same daily run, add
+`TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` as repository secrets
+(Settings > Secrets and variables > Actions). The workflow sends new items
+to Telegram only when both secrets exist; otherwise it is report-only.
+Secrets never appear in the repo.
 
 ## Telegram commands
 
