@@ -62,7 +62,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -696,8 +696,16 @@ def tg(method: str, payload: dict) -> dict:
         f"https://api.telegram.org/bot{BOT_TOKEN}/{method}",
         data=json.dumps(payload).encode(),
         headers={"Content-Type": "application/json", "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=35) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=35) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        # Surface Telegram's own error description (never the token)
+        try:
+            detail = json.loads(e.read().decode()).get("description", "")
+        except Exception:
+            detail = ""
+        raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
 
 
 def tg_send(chat_id, text: str):
@@ -767,8 +775,16 @@ def tg_send_photo_file(chat_id, path: Path, caption: str):
         f"https://api.telegram.org/bot{BOT_TOKEN}/sendPhoto", data=body,
         headers={"Content-Type": f"multipart/form-data; boundary={boundary}",
                  "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=35) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=35) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        # Surface Telegram's own error description (never the token)
+        try:
+            detail = json.loads(e.read().decode()).get("description", "")
+        except Exception:
+            detail = ""
+        raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
 
 
 def tg_send_item(chat_id, it: Item, idx: int):
