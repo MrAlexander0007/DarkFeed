@@ -913,25 +913,8 @@ def tg_send_photo_file(chat_id, path: Path, caption: str):
 
 
 def tg_send_item(chat_id, it: Item, idx: int):
-    # One single message: poster image with the channel post as caption
-    caption = format_channel_post(it)
-    card_path = make_alert_card(it)
-    if card_path:
-        try:
-            tg_send_photo_file(chat_id, card_path, caption)
-            return
-        except Exception:
-            pass
-        finally:
-            card_path.unlink(missing_ok=True)
-    if it.photo:
-        try:
-            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
-                             "caption": caption[:1020], "parse_mode": "HTML"})
-            return
-        except Exception:
-            pass
-    tg_send(chat_id, caption, parse_html=True)
+    # Text-only channel post (poster images removed: slow + bad headlines)
+    tg_send(chat_id, format_channel_post(it), parse_html=True)
 
 
 def send_daily(chat_id, force: bool = False) -> int:
@@ -939,8 +922,6 @@ def send_daily(chat_id, force: bool = False) -> int:
     seen = load_seen()
     fresh = items if force else [i for i in items if i.key not in seen]
     top = fresh[:MAX_ITEMS]
-    for it in top:
-        enrich_photo(it)
     today = now_local().strftime("%d %b %Y")
     if not top:
         tg_send(chat_id, f"🌑 DarkFeed Daily - {today}\nNo new breach/ransomware items since last run.")
@@ -974,8 +955,6 @@ def run_alerts(limit: int = 10, min_score: int = 45) -> int:
     fresh = [i for i in items if i.key not in seen and i.score >= min_score]
     fresh = fresh[:limit]
 
-    for it in items[:MAX_ITEMS]:
-        enrich_photo(it)
     digest = build_digest(items, status, MAX_ITEMS)
     save_report(items, status, digest)
 
@@ -1002,7 +981,6 @@ def run_alerts(limit: int = 10, min_score: int = 45) -> int:
             tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
                              "Attacker/social claims are unverified.")
         for n, it in enumerate(fresh, 1):
-            enrich_photo(it)
             if CHAT_ID:
                 tg_send_item(CHAT_ID, it, n)
             if CHANNEL_ID:
@@ -1188,7 +1166,6 @@ def handle_message(msg: dict):
             if not top:
                 tg_send(chat_id, "No matching items in the latest collection.")
             for n, it in enumerate(top, 1):
-                enrich_photo(it)
                 tg_send_item(chat_id, it, n)
         elif cmd == "/search":
             if not arg:
@@ -1198,7 +1175,6 @@ def handle_message(msg: dict):
                 if not items:
                     tg_send(chat_id, f"No recent public items found for '{arg}'.")
                 for n, it in enumerate(items[:10], 1):
-                    enrich_photo(it)
                     tg_send_item(chat_id, it, n)
         elif cmd == "/sources":
             items, status = collect()
@@ -1323,8 +1299,6 @@ def main() -> int:
         return 0
 
     items, status = collect(search=args.search)
-    for it in items[:args.limit]:
-        enrich_photo(it)
     digest = build_digest(items, status, args.limit)
     print(digest)
     report = save_report(items, status, digest)
