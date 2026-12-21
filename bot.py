@@ -63,7 +63,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.4.0"
+VERSION = "1.5.0"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -657,6 +657,81 @@ def format_item(it: Item, idx: int) -> str:
     return "\n".join(lines)
 
 
+
+# --- Daily Dark Web style channel format ---------------------------------- #
+COUNTRY_FLAGS = {
+    "india": "\U0001F1EE\U0001F1F3", "in": "\U0001F1EE\U0001F1F3",
+    "united states": "\U0001F1FA\U0001F1F8", "usa": "\U0001F1FA\U0001F1F8",
+    "us": "\U0001F1FA\U0001F1F8", "united kingdom": "\U0001F1EC\U0001F1E7",
+    "uk": "\U0001F1EC\U0001F1E7", "canada": "\U0001F1E8\U0001F1E6",
+    "australia": "\U0001F1E6\U0001F1FA", "germany": "\U0001F1E9\U0001F1EA",
+    "france": "\U0001F1EB\U0001F1F7", "italy": "\U0001F1EE\U0001F1F9",
+    "spain": "\U0001F1EA\U0001F1F8", "netherlands": "\U0001F1F3\U0001F1F1",
+    "singapore": "\U0001F1F8\U0001F1EC", "uae": "\U0001F1E6\U0001F1EA",
+    "united arab emirates": "\U0001F1E6\U0001F1EA", "japan": "\U0001F1EF\U0001F1F5",
+    "south korea": "\U0001F1F0\U0001F1F7", "brazil": "\U0001F1E7\U0001F1F7",
+    "mexico": "\U0001F1F2\U0001F1FD", "south africa": "\U0001F1FF\U0001F1E6",
+    "israel": "\U0001F1EE\U0001F1F1", "switzerland": "\U0001F1E8\U0001F1ED",
+    "ireland": "\U0001F1EE\U0001F1EA", "sweden": "\U0001F1F8\U0001F1EA",
+    "norway": "\U0001F1F3\U0001F1F4", "denmark": "\U0001F1E9\U0001F1F0",
+    "finland": "\U0001F1EB\U0001F1EE", "poland": "\U0001F1F5\U0001F1F1",
+    "turkey": "\U0001F1F9\U0001F1F7", "indonesia": "\U0001F1EE\U0001F1E9",
+    "malaysia": "\U0001F1F2\U0001F1FE", "thailand": "\U0001F1F9\U0001F1ED",
+    "philippines": "\U0001F1F5\U0001F1ED", "vietnam": "\U0001F1FB\U0001F1F3",
+    "new zealand": "\U0001F1F3\U0001F1FF", "argentina": "\U0001F1E6\U0001F1F7",
+    "chile": "\U0001F1E8\U0001F1F1", "colombia": "\U0001F1E8\U0001F1F4",
+    "peru": "\U0001F1F5\U0001F1EA", "egypt": "\U0001F1EA\U0001F1EC",
+    "nigeria": "\U0001F1F3\U0001F1EC", "kenya": "\U0001F1F0\U0001F1EA",
+    "saudi arabia": "\U0001F1F8\U0001F1E6", "qatar": "\U0001F1F6\U0001F1E6",
+    "kuwait": "\U0001F1F0\U0001F1FC", "bangladesh": "\U0001F1E7\U0001F1E9",
+    "pakistan": "\U0001F1F5\U0001F1F0", "sri lanka": "\U0001F1F1\U0001F1F0",
+    "nepal": "\U0001F1F3\U0001F1F5",
+}
+
+def country_flag(it) -> str:
+    c = (it.country or "").strip().lower()
+    if c in COUNTRY_FLAGS:
+        return COUNTRY_FLAGS[c]
+    text = f"{it.title} {it.summary} {' '.join(it.tags)}".lower()
+    if "india" in text or "indian" in text:
+        return COUNTRY_FLAGS["india"]
+    for name, flag in COUNTRY_FLAGS.items():
+        if len(name) > 3 and name in text:
+            return flag
+    return "\U0001F310"
+
+def format_channel_post(it: Item) -> str:
+    """Daily Dark Web style: flag + siren + ALL-CAPS headline, prose body."""
+    esc = lambda x: html_lib.escape(str(x), quote=True)
+    unverified = "unverified" in it.confidence.lower() or "claim" in it.confidence.lower()
+    headline = it.title.strip().rstrip(".")
+    if unverified and not headline.lower().startswith("alleged"):
+        headline = "ALLEGED: " + headline
+    metric = ""
+    if it.records and it.records.lower() not in headline.lower():
+        metric = f" ({it.records})"
+    lines = [f"{country_flag(it)} \U0001F6A8 <b>{esc(headline.upper())}{esc(metric.upper())}</b>", ""]
+    if it.summary:
+        lines.append(esc(it.summary))
+        lines.append("")
+    profile_bits = []
+    if it.company and it.company.lower() not in ("see headline", "unknown"):
+        profile_bits.append(it.company)
+    if it.country:
+        profile_bits.append(it.country)
+    sector = [t for t in it.tags if t.lower() not in ("india",)]
+    if sector:
+        profile_bits.append(", ".join(sector[:3]))
+    if profile_bits:
+        lines.append(esc(" | ".join(profile_bits)) + f" - {esc(it.category)}, reported {esc(it.date[:10])} via {esc(it.source)}.")
+        lines.append("")
+    if unverified:
+        lines.append("This claim has not been independently verified.")
+        lines.append("")
+    if it.link:
+        lines.append(f'\U0001F517 <a href="{esc(it.link)}">Source</a>')
+    return "\n".join(lines).strip()
+
 def build_digest(items: list[Item], status: list[str], limit: int) -> str:
     today = now_local().strftime("%d %b %Y")
     top = items[:limit]
@@ -814,12 +889,12 @@ def tg_send_photo_file(chat_id, path: Path, caption: str):
 
 
 def tg_send_item(chat_id, it: Item, idx: int):
-    caption = format_item(it, idx)
-    # Generated breach poster first (news-graphic style), then article photo
+    # Channel style: text post first, then caption-less poster image
+    tg_send(chat_id, format_channel_post(it), parse_html=True)
     card_path = make_alert_card(it)
     if card_path:
         try:
-            tg_send_photo_file(chat_id, card_path, caption)
+            tg_send_photo_file(chat_id, card_path, "")
             return
         except Exception:
             pass
@@ -827,12 +902,9 @@ def tg_send_item(chat_id, it: Item, idx: int):
             card_path.unlink(missing_ok=True)
     if it.photo:
         try:
-            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
-                             "caption": caption[:1020], "parse_mode": "HTML"})
-            return
+            tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo})
         except Exception:
             pass
-    tg_send(chat_id, caption, parse_html=True)
 
 
 def send_daily(chat_id, force: bool = False) -> int:
