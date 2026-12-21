@@ -19,9 +19,14 @@ company/article photo.
   Always labelled **"Attacker claim - unverified"**.
 - **Have I Been Pwned** public breaches list - newly added confirmed breaches,
   with record counts.
-- **Security news RSS** - DataBreaches.net, BleepingComputer, The Hacker News,
-  Krebs on Security, SecurityWeek, Infosecurity Magazine, Help Net Security,
-  Dark Reading, Recorded Future, CISA advisories.
+- **Security news RSS (27 feeds)** - DataBreaches.net, BleepingComputer,
+  The Hacker News, Krebs on Security, SecurityWeek, Infosecurity Magazine,
+  Help Net Security, Dark Reading, Recorded Future, CISA advisories,
+  The Record, CyberScoop, Security Affairs, GBHackers, CSO Online,
+  Graham Cluley, Malwarebytes, ESET WeLiveSecurity, Kaspersky Securelist,
+  Unit42, Microsoft Security Blog.
+- **India sources** - The Cyber Express, ET CISO, Inc42, YourStory, plus
+  Google News India breach search.
 - **Google News RSS** - global breach search + India breach search.
 - **Hacker News** (Algolia API) - forum/discussion posts about breaches.
 - **X (Twitter)** - optional, only if you add your own `X_BEARER_TOKEN`.

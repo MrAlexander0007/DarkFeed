@@ -63,7 +63,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -300,6 +300,21 @@ DEFAULT_SOURCES = {
         {"name": "Dark Reading", "url": "https://www.darkreading.com/rss.xml", "filter": True},
         {"name": "Recorded Future", "url": "https://www.recordedfuture.com/feed", "filter": True},
         {"name": "CISA Advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "filter": True},
+        {"name": "The Record", "url": "https://therecord.media/feed", "filter": True},
+        {"name": "CyberScoop", "url": "https://cyberscoop.com/feed/", "filter": True},
+        {"name": "Security Affairs", "url": "https://securityaffairs.com/feed", "filter": True},
+        {"name": "GBHackers", "url": "https://gbhackers.com/feed/", "filter": True},
+        {"name": "The Cyber Express", "url": "https://thecyberexpress.com/feed/", "filter": True},
+        {"name": "ET CISO", "url": "https://ciso.economictimes.indiatimes.com/rss/topstories", "filter": True},
+        {"name": "Inc42", "url": "https://inc42.com/feed/", "filter": True},
+        {"name": "YourStory", "url": "https://yourstory.com/feed", "filter": True},
+        {"name": "CSO Online", "url": "https://www.csoonline.com/feed/", "filter": True},
+        {"name": "Graham Cluley", "url": "https://grahamcluley.com/feed/", "filter": True},
+        {"name": "Malwarebytes Blog", "url": "https://www.malwarebytes.com/blog/feed", "filter": True},
+        {"name": "ESET WeLiveSecurity", "url": "https://www.welivesecurity.com/en/rss/feed/", "filter": True},
+        {"name": "Kaspersky Securelist", "url": "https://securelist.com/feed/", "filter": True},
+        {"name": "Unit42", "url": "https://unit42.paloaltonetworks.com/feed/", "filter": True},
+        {"name": "Microsoft Security Blog", "url": "https://www.microsoft.com/en-us/security/blog/feed/", "filter": True},
         {"name": "Google News - Breaches", "url": "https://news.google.com/rss/search?q=%22data+breach%22+OR+ransomware+leak+OR+%22dark+web%22+leak&hl=en-IN&gl=IN&ceid=IN:en", "filter": False},
         {"name": "Google News - India Breaches", "url": "https://news.google.com/rss/search?q=India+%22data+breach%22+OR+India+ransomware+OR+India+hacked&hl=en-IN&gl=IN&ceid=IN:en", "filter": False},
     ],

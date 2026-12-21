@@ -52,6 +52,81 @@
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml"
     },
     {
+      "name": "The Record",
+      "url": "https://therecord.media/feed",
+      "filter": true
+    },
+    {
+      "name": "CyberScoop",
+      "url": "https://cyberscoop.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "Security Affairs",
+      "url": "https://securityaffairs.com/feed",
+      "filter": true
+    },
+    {
+      "name": "GBHackers",
+      "url": "https://gbhackers.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "The Cyber Express",
+      "url": "https://thecyberexpress.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "ET CISO",
+      "url": "https://ciso.economictimes.indiatimes.com/rss/topstories",
+      "filter": true
+    },
+    {
+      "name": "Inc42",
+      "url": "https://inc42.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "YourStory",
+      "url": "https://yourstory.com/feed",
+      "filter": true
+    },
+    {
+      "name": "CSO Online",
+      "url": "https://www.csoonline.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "Graham Cluley",
+      "url": "https://grahamcluley.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "Malwarebytes Blog",
+      "url": "https://www.malwarebytes.com/blog/feed",
+      "filter": true
+    },
+    {
+      "name": "ESET WeLiveSecurity",
+      "url": "https://www.welivesecurity.com/en/rss/feed/",
+      "filter": true
+    },
+    {
+      "name": "Kaspersky Securelist",
+      "url": "https://securelist.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "Unit42",
+      "url": "https://unit42.paloaltonetworks.com/feed/",
+      "filter": true
+    },
+    {
+      "name": "Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "filter": true
+    },
+    {
       "filter": true,
       "name": "Google News - Breaches",
       "url": "https://news.google.com/rss/search?q=%22data+breach%22+OR+ransomware+leak+OR+%22dark+web%22+leak&hl=en-IN&gl=IN&ceid=IN:en"
