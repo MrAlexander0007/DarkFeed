@@ -556,7 +556,7 @@
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-13T23:34:11+00:00",
+      "date": "2026-12-13T08:00:00+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5",
       "photo": "",
@@ -610,23 +610,6 @@
       "date": "2026-12-17T11:20:00+00:00",
       "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
       "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "The Gentlemen Ransomware Group targets Intel, threatens to leak stolen Data",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T15:46:40+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUhhRENNUmdoUU5mZG8ydVo1Q3pDd2M2STU0Ykt1NTR0X0pRWl90TFl0OUFTbHJuZ2lXdDZ6M2JlZk44Mk5ybUpTMTdNZlJ0TzRWYXBvTTFGZXJPQzZkYUNiQkZ1akRSQUs2akZWbmRJUkpiQkZjemt4M3Y5cnBOY0tCUmx1dXFZM3NCNmZlTy0tN2Vlc2xXb29CbDhzcXJ2bGp4Z2t2SVJHU1puWEhpeVNmTUQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -938,24 +921,6 @@
       "records": "",
       "score": 30,
       "tags": []
-    },
-    {
-      "title": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
-      "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-03T11:30:00+00:00",
-      "summary": "Public bodies and CNI face a ransom payment ban, while medium and large firms must report attacks",
-      "link": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Banking/Payments",
-        "Ransomware"
-      ]
     },
     {
       "title": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
