@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 DarkFeed - Daily Dark Web / Data Breach Threat Intel Telegram Bot
-By Alexander
+By Data Breach Intel
 
 Legitimate, defensive threat-intelligence aggregator. It collects ONLY
 public, clearnet sources:
@@ -773,7 +773,7 @@ def build_digest(items: list[Item], status: list[str], limit: int) -> str:
         body.append(format_item(it, n))
         body.append("")
     footer = ["- Sources checked -"] + [f"• {s}" for s in status] + [
-        "", "DarkFeed by Alexander | Public sources only. No leaked data is downloaded or shared."]
+        "", "DarkFeed by Data Breach Intel | Public sources only. No leaked data is downloaded or shared."]
     return "\n".join(header + body + footer)
 
 

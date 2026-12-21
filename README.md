@@ -4,7 +4,7 @@
 
 # DarkFeed - Daily Dark Web / Data Breach Telegram Bot
 
-Created by **Alexander** - Cyber Security Engineer, Bug Bounty Hunter, SOC Analyst
+By **Data Breach Intel** - daily dark web & data breach threat intelligence
 
 A defensive threat-intelligence bot that builds a daily feed of data breaches,
 ransomware leak-site claims, dark-web signals and social/forum chatter, and
