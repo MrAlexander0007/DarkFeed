@@ -86,6 +86,7 @@ def load_env() -> dict:
 ENV = load_env()
 BOT_TOKEN = ENV.get("TELEGRAM_BOT_TOKEN", "")
 CHAT_ID = ENV.get("TELEGRAM_CHAT_ID", "")
+CHANNEL_ID = ENV.get("TELEGRAM_CHANNEL_ID", "")  # e.g. @darkfeeddaily
 DAILY_TIME = ENV.get("DAILY_TIME", "09:00")          # HH:MM
 TIMEZONE = ENV.get("TIMEZONE", "Asia/Kolkata")
 X_BEARER = ENV.get("X_BEARER_TOKEN", "")
@@ -993,12 +994,16 @@ def run_alerts(limit: int = 10, min_score: int = 45) -> int:
         print(format_item(it, n))
         print()
 
-    if BOT_TOKEN and CHAT_ID:
-        tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
-                         "Attacker/social claims are unverified.")
+    if BOT_TOKEN and (CHAT_ID or CHANNEL_ID):
+        if CHAT_ID:
+            tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
+                             "Attacker/social claims are unverified.")
         for n, it in enumerate(fresh, 1):
             enrich_photo(it)
-            tg_send_item(CHAT_ID, it, n)
+            if CHAT_ID:
+                tg_send_item(CHAT_ID, it, n)
+            if CHANNEL_ID:
+                tg_send_item(CHANNEL_ID, it, n)
         print("[alerts] sent to Telegram")
     else:
         print("[alerts] Telegram not configured - report-only")
@@ -1024,6 +1029,9 @@ def test_telegram() -> int:
     if top:
         enrich_photo(top)
         tg_send_item(CHAT_ID, top, 1)
+        if CHANNEL_ID:
+            tg_send_item(CHANNEL_ID, top, 1)
+            print(f"[test] also sent top item to channel {CHANNEL_ID}")
     print(f"[test] sent test message + top item to chat ({len(items)} collected)")
     return 0
 
