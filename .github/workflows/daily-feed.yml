@@ -21,6 +21,10 @@ on:
         description: "Send a Telegram test message instead of hourly check"
         type: boolean
         default: false
+      send_welcome:
+        description: "Post and pin the channel welcome message"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -52,7 +56,9 @@ jobs:
           TIMEZONE: "Asia/Kolkata"
           MAX_ITEMS: "15"
         run: |
-          if [ "${{ inputs.send_test }}" = "true" ]; then
+          if [ "${{ inputs.send_welcome }}" = "true" ]; then
+            python3 bot.py --welcome
+          elif [ "${{ inputs.send_test }}" = "true" ]; then
             python3 bot.py --test-telegram
           else
             python3 bot.py --alerts
