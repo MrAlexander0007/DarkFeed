@@ -700,6 +700,27 @@ def country_flag(it) -> str:
             return flag
     return "\U0001F310"
 
+
+def hashtags(it: Item) -> str:
+    tags = []
+    cat = it.category.lower()
+    if "ransom" in cat: tags += ["#Ransomware", "#DarkWeb"]
+    elif "breach" in cat: tags += ["#DataBreach", "#CyberAttack"]
+    elif "dark" in cat or "leak" in cat: tags += ["#DarkWeb", "#DataLeak"]
+    else: tags += ["#CyberAttack", "#InfoSec"]
+    for t in it.tags:
+        slug = "".join(w.capitalize() for w in t.replace("/", " ").replace("-", " ").split())
+        if slug and len(slug) > 2:
+            tags.append("#" + slug)
+    if it.country and it.country.lower() not in ("in",):
+        tags.append("#" + "".join(w.capitalize() for w in it.country.split()))
+    tags += ["#ThreatIntel", "#DarkFeed"]
+    seen, out = set(), []
+    for t in tags:
+        if t.lower() not in seen:
+            seen.add(t.lower()); out.append(t)
+    return " ".join(out[:7])
+
 def format_channel_post(it: Item) -> str:
     """Daily Dark Web style: flag + siren + ALL-CAPS headline, prose body."""
     esc = lambda x: html_lib.escape(str(x), quote=True)
@@ -730,6 +751,8 @@ def format_channel_post(it: Item) -> str:
         lines.append("")
     if it.link:
         lines.append(f'\U0001F517 <a href="{esc(it.link)}">Source</a>')
+        lines.append("")
+    lines.append(hashtags(it))
     return "\n".join(lines).strip()
 
 def build_digest(items: list[Item], status: list[str], limit: int) -> str:
