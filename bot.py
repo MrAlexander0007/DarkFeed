@@ -27,6 +27,7 @@ Usage:
   python3 bot.py --dry-run --limit 20
   python3 bot.py --search "CompanyName" # search all sources for a company
   python3 bot.py --once                 # send today's new items to Telegram chat
+  python3 bot.py --alerts               # hourly check, alert only on new items
   python3 bot.py --serve                # run Telegram bot + daily scheduler
 """
 
@@ -61,7 +62,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -812,6 +813,60 @@ def send_daily(chat_id, force: bool = False) -> int:
     return len(top)
 
 
+
+def run_alerts(limit: int = 10, min_score: int = 45) -> int:
+    """Hourly alert check (for GitHub Actions cron).
+
+    Collects all sources, compares against seen.json, and:
+    - first ever run: seeds seen.json with everything collected (no spam),
+      saves today's report, sends nothing
+    - later runs: only NEW items scoring >= min_score are alerted
+      (sent to Telegram if token/chat are configured, otherwise just
+      printed + recorded), today's report is refreshed, and seen.json
+      is updated with everything collected so nothing alerts twice
+    Returns the number of new alert items.
+    """
+    items, status = collect()
+    seen = load_seen()
+    first_run = not seen
+    fresh = [i for i in items if i.key not in seen and i.score >= min_score]
+    fresh = fresh[:limit]
+
+    for it in items[:MAX_ITEMS]:
+        enrich_photo(it)
+    digest = build_digest(items, status, MAX_ITEMS)
+    save_report(items, status, digest)
+
+    # Remember everything collected, not only what we alerted,
+    # so older items never surface as "new" in a later hour.
+    seen.update(i.key for i in items)
+    save_seen(seen)
+
+    if first_run:
+        print(f"[alerts] first run: seeded {len(items)} items, no alerts sent")
+        return 0
+    if not fresh:
+        print(f"[alerts] no new items scoring >= {min_score} "
+              f"({len(items)} collected)")
+        return 0
+
+    print(f"[alerts] {len(fresh)} new item(s):")
+    for n, it in enumerate(fresh, 1):
+        print(format_item(it, n))
+        print()
+
+    if BOT_TOKEN and CHAT_ID:
+        tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
+                         "Attacker/social claims are unverified.")
+        for n, it in enumerate(fresh, 1):
+            enrich_photo(it)
+            tg_send_item(CHAT_ID, it, n)
+        print("[alerts] sent to Telegram")
+    else:
+        print("[alerts] Telegram not configured - report-only")
+    return len(fresh)
+
+
 # --------------------------------------------------------------------------- #
 # Photo analysis (user sends a screenshot/photo to the bot)
 # --------------------------------------------------------------------------- #
@@ -1031,6 +1086,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="DarkFeed daily breach/dark-web Telegram bot")
     ap.add_argument("--dry-run", action="store_true", help="build digest, print + save report, send nothing")
     ap.add_argument("--once", action="store_true", help="send today's new items to TELEGRAM_CHAT_ID")
+    ap.add_argument("--alerts", action="store_true",
+                    help="hourly check: alert only on new items (Telegram if configured), refresh report")
     ap.add_argument("--force", action="store_true", help="with --once, resend even if already seen")
     ap.add_argument("--serve", action="store_true", help="run bot polling + daily scheduler")
     ap.add_argument("--search", default="", help="search collected items for a company/keyword")
@@ -1039,6 +1096,9 @@ def main() -> int:
 
     if args.serve:
         return serve()
+    if args.alerts:
+        run_alerts()
+        return 0
     if args.once:
         if not CHAT_ID:
             print("TELEGRAM_CHAT_ID missing in .env", file=sys.stderr)
