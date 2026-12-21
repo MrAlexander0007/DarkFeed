@@ -1,6 +1,6 @@
 name: DarkFeed Hourly Alerts
 
-# Runs every hour at minute 30 (so one run lands at 09:00 IST) on GitHub's
+# Runs every 30 minutes (minutes 17 and 47 UTC) on GitHub's
 # servers - free for public repos, no laptop or VPS needed. Also runnable
 # manually from the Actions tab (Run workflow).
 # Each run collects the feed, alerts only on NEW items scoring 45+
@@ -14,7 +14,7 @@ name: DarkFeed Hourly Alerts
 
 on:
   schedule:
-    - cron: "30 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
     inputs:
       send_test:
