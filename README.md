@@ -1,6 +1,6 @@
 ![DarkFeed banner](banner.png)
 
-[![DarkFeed Daily](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml)
+[![DarkFeed Hourly Alerts](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/MrAlexander0007/DarkFeed/actions/workflows/daily-feed.yml)
 
 # DarkFeed - Daily Dark Web / Data Breach Telegram Bot
 
@@ -54,20 +54,29 @@ A real live run is in
 [samples/sample-daily-feed-2026-12-21.md](samples/sample-daily-feed-2026-12-21.md)
 - 135 items collected from 14 working sources, top items scored and ranked.
 
-## Daily auto-update (GitHub Actions)
+## Hourly alerts + daily report (GitHub Actions)
 
-This repo updates itself every day. The
-[DarkFeed Daily workflow](.github/workflows/daily-feed.yml) runs at
-**09:00 IST (03:30 UTC)** on GitHub's servers - no laptop or VPS needed -
-collects the feed, and commits `reports/darkfeed-YYYY-MM-DD.md` and `.json`
-back to this repo. You can also run it anytime from the **Actions** tab
-(Run workflow).
+This repo updates itself every hour. The
+[DarkFeed Hourly Alerts workflow](.github/workflows/daily-feed.yml) runs
+**every hour at minute 30** (one run lands at 09:00 IST) on GitHub's
+servers - no laptop or VPS needed. Each run:
 
-To also receive the feed on Telegram from the same daily run, add
-`TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` as repository secrets
-(Settings > Secrets and variables > Actions). The workflow sends new items
-to Telegram only when both secrets exist; otherwise it is report-only.
-Secrets never appear in the repo.
+- collects the feed from all sources
+- alerts only on **new** items scoring 45+ (`seen.json` in the repo
+  prevents repeat alerts; the first run just seeds it, no spam)
+- refreshes today's report `reports/darkfeed-YYYY-MM-DD.md` and `.json`
+  and commits any changes back to this repo
+
+You can also run it anytime from the **Actions** tab (Run workflow).
+GitHub may delay scheduled runs by a few minutes - this is near-live
+hourly alerting, not a 24/7 server, so Telegram commands like `/today`
+only reply while you run `python3 bot.py --serve` yourself.
+
+To receive hourly alerts on Telegram, add `TELEGRAM_BOT_TOKEN` and
+`TELEGRAM_CHAT_ID` as repository secrets (Settings > Secrets and
+variables > Actions). The workflow sends new items to Telegram only when
+both secrets exist; otherwise it is report-only. Secrets never appear in
+the repo.
 
 ## Telegram commands
 
@@ -111,6 +120,7 @@ Optional: install `tesseract` for OCR in photo analysis.
 python3 bot.py --dry-run     # build today's digest, print it, save reports/ - sends nothing
 python3 bot.py --search "Example Bank"
 python3 bot.py --once        # send today's new items to your Telegram chat
+python3 bot.py --alerts      # hourly check, alert only on new items
 python3 bot.py --serve       # run the bot + daily scheduler (DAILY_TIME, default 09:00 IST)
 ```
 
