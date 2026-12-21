@@ -190,13 +190,16 @@ def make_poster(it, out_path):
     # company logo in white box (top-left, balances the stamp)
     logo = fetch_logo(it.company)
     if logo:
-        box = (36, 112, 216, 238)
-        d.rounded_rectangle(box, 20, fill=(255, 255, 255, 255), outline=(255, 255, 255, 160), width=2)
+        # big circled logo, easy to spot
+        cx, cy, r = 140, 212, 96
+        d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill=(215, 25, 32, 255))
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=(255, 255, 255, 255))
         lw, lh = logo.size
-        scale = min(150 / lw, 96 / lh)
+        scale = min(150 / lw, 150 / lh)
         logo = logo.resize((max(1, int(lw * scale)), max(1, int(lh * scale))), Image.LANCZOS)
-        img.paste(logo, (box[0] + (180 - logo.width) // 2, box[1] + (126 - logo.height) // 2), logo)
+        img.paste(logo, (cx - logo.width // 2, cy - logo.height // 2), logo)
         d = ImageDraw.Draw(img, "RGBA")
+        d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], outline=(255, 255, 255, 255), width=5)
     # company name huge
     company = (it.company or "UNKNOWN").upper()
     lines = wrap(d, company, font(118), W - 90, 2)
