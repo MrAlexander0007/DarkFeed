@@ -37,6 +37,108 @@ def center(d, y, text, fnt, fill):
     d.text(((W - w) / 2, y), text, font=fnt, fill=fill)
     return y
 
+
+# --- company logo ---------------------------------------------------------- #
+import io, re, time, urllib.request, urllib.parse
+COMPANY_DOMAINS = {
+    "bank of maharashtra": "bankofmaharashtra.in", "sbi": "sbi.co.in",
+    "state bank of india": "sbi.co.in", "hdfc bank": "hdfcbank.com",
+    "icici bank": "icicibank.com", "axis bank": "axisbank.com",
+    "kotak mahindra bank": "kotak.com", "punjab national bank": "pnbindia.in",
+    "bank of baroda": "bankofbaroda.in", "canara bank": "canarabank.com",
+    "union bank of india": "unionbankofindia.co.in", "yes bank": "yesbank.in",
+    "idfc first bank": "idfcfirstbank.com", "paytm": "paytm.com",
+    "phonepe": "phonepe.com", "razorpay": "razorpay.com", "groww": "groww.in",
+    "zerodha": "zerodha.com", "deloitte": "deloitte.com",
+    "google": "google.com", "microsoft": "microsoft.com", "apple": "apple.com",
+    "amazon": "amazon.com", "meta": "meta.com", "facebook": "facebook.com",
+    "instagram": "instagram.com", "whatsapp": "whatsapp.com",
+    "netflix": "netflix.com", "spotify": "spotify.com", "uber": "uber.com",
+    "air india": "airindia.com", "indigo": "goindigo.in", "irctc": "irctc.co.in",
+    "aadhaar": "uidai.gov.in", "uidai": "uidai.gov.in", "isro": "isro.gov.in",
+    "aiims": "aiims.edu", "apollo hospitals": "apollohospitals.com",
+    "quest diagnostics": "questdiagnostics.com", "guitar center": "guitarcenter.com",
+    "konami": "konami.com", "nestle": "nestle.com", "evolve bank": "getevolved.com",
+    "tata": "tata.com", "infosys": "infosys.com", "wipro": "wipro.com",
+    "tcs": "tcs.com", "hcltech": "hcltech.com", "tech mahindra": "techmahindra.com",
+    "flipkart": "flipkart.com", "zomato": "zomato.com", "swiggy": "swiggy.com",
+    "ola": "olacabs.com", "jio": "jio.com", "airtel": "airtel.in",
+    "vodafone idea": "myvi.in", "bsnl": "bsnl.co.in",
+}
+
+def _fetch_bytes(url, timeout=4):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(600000), r.geturl()
+
+def _img_from(data):
+    try:
+        im = Image.open(io.BytesIO(data)); im.load()
+        # .ico: pick largest frame
+        try:
+            sizes = im.ico.sizes()
+            if sizes: im.size = max(sizes)
+        except Exception: pass
+        if min(im.size) >= 32:
+            return im.convert("RGBA")
+    except Exception:
+        pass
+    return None
+
+def fetch_logo(company):
+    """Best-effort company logo (favicon/touch icon). None if not found."""
+    name = (company or "").strip().lower()
+    if not name or name in ("see headline", "unknown"):
+        return None
+    domains = []
+    if name in COMPANY_DOMAINS:
+        domains.append(COMPANY_DOMAINS[name])
+    slug = re.sub(r"[^a-z0-9]", "", name)
+    if slug and len(slug) >= 3:
+        domains += [slug + ".com", slug + ".in"]
+    deadline = time.time() + 14
+    best = None
+    for di, dom in enumerate(domains):
+        for url in (f"https://{dom}/apple-touch-icon.png",
+                    f"https://icons.duckduckgo.com/ip3/{dom}.ico",
+                    f"https://www.google.com/s2/favicons?domain={dom}&sz=256"):
+            if time.time() > deadline:
+                return best
+            try:
+                data, _ = _fetch_bytes(url)
+                im = _img_from(data)
+                if im:
+                    if min(im.size) >= 64:
+                        return im
+                    if best is None or min(im.size) > min(best.size):
+                        best = im
+            except Exception:
+                continue
+        # homepage apple-touch-icon (largest, first domain only)
+        if di > 0 or time.time() > deadline:
+            continue
+        try:
+            data, final = _fetch_bytes(f"https://{dom}", timeout=5)
+            html = data.decode("utf-8", "ignore")
+            cands = []
+            for tag in re.findall(r"<link[^>]+>", html, re.I):
+                if "apple-touch-icon" in tag or 'rel="icon"' in tag:
+                    href = re.search(r'href="([^"]+)"', tag)
+                    size = re.search(r'sizes="(\d+)x\d+"', tag)
+                    if href: cands.append((int(size.group(1)) if size else 0, href.group(1)))
+            for _, href in sorted(cands, reverse=True)[:3]:
+                try:
+                    d2, _ = _fetch_bytes(urllib.parse.urljoin(final, href))
+                    im = _img_from(d2)
+                    if im:
+                        if min(im.size) >= 64: return im
+                        if best is None or min(im.size) > min(best.size): best = im
+                except Exception:
+                    continue
+        except Exception:
+            continue
+    return best
+
 def make_poster(it, out_path):
     # background: vertical dark gradient + red glow
     img = Image.new("RGB", (W, H), (8, 10, 18))
@@ -85,6 +187,16 @@ def make_poster(it, out_path):
     stamp = stamp.rotate(4, expand=True, resample=Image.BICUBIC)
     img.paste(stamp, (W - 470, 108), stamp)
     d = ImageDraw.Draw(img, "RGBA")
+    # company logo in white box (top-left, balances the stamp)
+    logo = fetch_logo(it.company)
+    if logo:
+        box = (36, 112, 216, 238)
+        d.rounded_rectangle(box, 20, fill=(255, 255, 255, 255), outline=(255, 255, 255, 160), width=2)
+        lw, lh = logo.size
+        scale = min(150 / lw, 96 / lh)
+        logo = logo.resize((max(1, int(lw * scale)), max(1, int(lh * scale))), Image.LANCZOS)
+        img.paste(logo, (box[0] + (180 - logo.width) // 2, box[1] + (126 - logo.height) // 2), logo)
+        d = ImageDraw.Draw(img, "RGBA")
     # company name huge
     company = (it.company or "UNKNOWN").upper()
     lines = wrap(d, company, font(118), W - 90, 2)
