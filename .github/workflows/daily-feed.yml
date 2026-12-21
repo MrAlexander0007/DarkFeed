@@ -1,27 +1,31 @@
-name: DarkFeed Daily
+name: DarkFeed Hourly Alerts
 
-# Runs every day at 09:00 IST (03:30 UTC) on GitHub's servers - free for
-# public repos, no laptop or VPS needed. Also runnable manually from the
-# Actions tab (Run workflow).
-# It collects the feed, commits reports/darkfeed-YYYY-MM-DD.md + .json to
-# this repo, and - only if TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID are set
-# as repository secrets (Settings > Secrets and variables > Actions) -
-# also sends the new items to Telegram. Secrets never appear in the repo.
+# Runs every hour at minute 30 (so one run lands at 09:00 IST) on GitHub's
+# servers - free for public repos, no laptop or VPS needed. Also runnable
+# manually from the Actions tab (Run workflow).
+# Each run collects the feed, alerts only on NEW items scoring 45+
+# (seen.json in the repo prevents repeats), refreshes today's report in
+# reports/, and commits any changes. If TELEGRAM_BOT_TOKEN and
+# TELEGRAM_CHAT_ID are set as repository secrets (Settings > Secrets and
+# variables > Actions), new items are also sent to Telegram. Secrets never
+# appear in the repo. Note: GitHub may delay scheduled runs by a few
+# minutes, and schedules pause after 60 days without repo activity -
+# the daily report commits count as activity.
 
 on:
   schedule:
-    - cron: "30 3 * * *"
+    - cron: "30 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: darkfeed-daily
+  group: darkfeed-hourly
   cancel-in-progress: false
 
 jobs:
-  daily:
+  hourly:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -33,7 +37,7 @@ jobs:
       - name: Install optional Pillow (alert-card photos)
         run: pip install --quiet Pillow
 
-      - name: Collect today's feed (and send to Telegram if secrets are set)
+      - name: Hourly alert check
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -41,23 +45,16 @@ jobs:
           DAILY_TIME: "09:00"
           TIMEZONE: "Asia/Kolkata"
           MAX_ITEMS: "15"
-        run: |
-          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
-            echo "Telegram secrets found - sending new items to Telegram"
-            python3 bot.py --once
-          else
-            echo "No Telegram secrets - report-only run"
-            python3 bot.py --dry-run --limit 15
-          fi
+        run: python3 bot.py --alerts
 
-      - name: Commit today's report to the repo
+      - name: Commit report and seen state if changed
         run: |
           git config user.name "DarkFeed Bot"
           git config user.email "darkfeed-bot@users.noreply.github.com"
           git add -f reports/ seen.json 2>/dev/null || git add -f reports/
           if git diff --cached --quiet; then
-            echo "No new report to commit"
+            echo "Nothing new to commit"
           else
-            git commit -m "DarkFeed daily report $(TZ=Asia/Kolkata date +%F)"
+            git commit -m "DarkFeed hourly update $(TZ=Asia/Kolkata date +'%F %H:%M IST')"
             git push
           fi
