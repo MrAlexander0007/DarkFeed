@@ -34,6 +34,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import html as html_lib
 import hashlib
 import html
 import json
@@ -62,7 +63,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.1.2"
+VERSION = "1.2.0"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -622,21 +623,22 @@ def severity(score: int) -> str:
 
 
 def format_item(it: Item, idx: int) -> str:
+    esc = lambda x: html_lib.escape(str(x), quote=True)
     date = it.date[:10]
     lines = [
-        f"{idx}. {severity(it.score)} [{it.score}/100] {it.title}",
-        f"🏢 Company: {it.company}" + (f" ({it.country})" if it.country else ""),
-        f"🗂 Type: {it.category} | 📅 {date}",
-        f"📰 Source: {it.source} | Confidence: {it.confidence}",
+        f"{idx}. {severity(it.score)} <b>[{it.score}/100] {esc(it.title)}</b>",
+        f"🏢 Company: {esc(it.company)}" + (f" ({esc(it.country)})" if it.country else ""),
+        f"🗂 Type: {esc(it.category)} | 📅  {esc(date)}",
+        f"📰 Source: {esc(it.source)} | Confidence: {esc(it.confidence)}",
     ]
     if it.records:
-        lines.append(f"🧾 Records: {it.records}")
+        lines.append(f"🧾 Records: {esc(it.records)}")
     if it.tags:
-        lines.append(f"🏷 {', '.join(it.tags)}")
+        lines.append('🏷 ' + esc(', '.join(it.tags)))
     if it.summary:
-        lines.append(f"📝 {it.summary}")
+        lines.append('📝 ' + esc(it.summary))
     if it.link:
-        lines.append(f"🔗 {it.link}")
+        lines.append(f'🔗 <a href="{esc(it.link)}">Open source</a>')
     return "\n".join(lines)
 
 
@@ -708,10 +710,13 @@ def tg(method: str, payload: dict) -> dict:
         raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
 
 
-def tg_send(chat_id, text: str):
+def tg_send(chat_id, text: str, parse_html: bool = False):
     for i in range(0, len(text), 3800):
-        tg("sendMessage", {"chat_id": chat_id, "text": text[i:i + 3800],
-                           "disable_web_page_preview": True})
+        payload = {"chat_id": chat_id, "text": text[i:i + 3800],
+                   "disable_web_page_preview": True}
+        if parse_html:
+            payload["parse_mode"] = "HTML"
+        tg("sendMessage", payload)
 
 
 
@@ -765,7 +770,7 @@ def make_alert_card(it: Item) -> Path | None:
 def tg_send_photo_file(chat_id, path: Path, caption: str):
     boundary = "----DarkFeedBoundary7MA4YWxkTrZu0gW"
     body = b""
-    for name, value in (("chat_id", str(chat_id)), ("caption", caption[:1020])):
+    for name, value in (("chat_id", str(chat_id)), ("caption", caption[:1020]), ("parse_mode", "HTML")):
         body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\""
                  f"\r\n\r\n{value}\r\n").encode()
     body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"photo\"; "
@@ -792,7 +797,7 @@ def tg_send_item(chat_id, it: Item, idx: int):
     if it.photo:
         try:
             tg("sendPhoto", {"chat_id": chat_id, "photo": it.photo,
-                             "caption": caption[:1020]})
+                             "caption": caption[:1020], "parse_mode": "HTML"})
             return
         except Exception:
             pass  # fall through to generated card / text
@@ -805,7 +810,7 @@ def tg_send_item(chat_id, it: Item, idx: int):
             pass
         finally:
             card_path.unlink(missing_ok=True)
-    tg_send(chat_id, caption)
+    tg_send(chat_id, caption, parse_html=True)
 
 
 def send_daily(chat_id, force: bool = False) -> int:
