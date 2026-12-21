@@ -62,7 +62,7 @@ BASE = Path(__file__).resolve().parent
 SOURCES_FILE = BASE / "sources.json"
 SEEN_FILE = BASE / "seen.json"
 REPORTS_DIR = BASE / "reports"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 UA = "DarkFeedBot/1.0 (+defensive threat-intel aggregator; public sources only)"
 
 
@@ -867,6 +867,29 @@ def run_alerts(limit: int = 10, min_score: int = 45) -> int:
     return len(fresh)
 
 
+
+def test_telegram() -> int:
+    """Send one test message + today's top item to Telegram.
+    Verifies TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID without waiting
+    for a new hourly alert."""
+    if not BOT_TOKEN or not CHAT_ID:
+        print("[test] Telegram not configured (token/chat ID missing)")
+        return 2
+    me = tg("getMe", {})
+    username = me.get("result", {}).get("username", "?")
+    print(f"[test] bot identity OK: @{username}")
+    items, status = collect()
+    top = items[0] if items else None
+    tg_send(CHAT_ID, "✅ DarkFeed test successful\n"
+                     "Hourly dark web / data breach alerts are now live. "
+                     "New items scoring 45+ will arrive here every hour check.")
+    if top:
+        enrich_photo(top)
+        tg_send_item(CHAT_ID, top, 1)
+    print(f"[test] sent test message + top item to chat ({len(items)} collected)")
+    return 0
+
+
 # --------------------------------------------------------------------------- #
 # Photo analysis (user sends a screenshot/photo to the bot)
 # --------------------------------------------------------------------------- #
@@ -1086,6 +1109,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description="DarkFeed daily breach/dark-web Telegram bot")
     ap.add_argument("--dry-run", action="store_true", help="build digest, print + save report, send nothing")
     ap.add_argument("--once", action="store_true", help="send today's new items to TELEGRAM_CHAT_ID")
+    ap.add_argument("--test-telegram", action="store_true",
+                    help="send one test message + top item to Telegram")
     ap.add_argument("--alerts", action="store_true",
                     help="hourly check: alert only on new items (Telegram if configured), refresh report")
     ap.add_argument("--force", action="store_true", help="with --once, resend even if already seen")
@@ -1096,6 +1121,8 @@ def main() -> int:
 
     if args.serve:
         return serve()
+    if args.test_telegram:
+        return test_telegram()
     if args.alerts:
         run_alerts()
         return 0
