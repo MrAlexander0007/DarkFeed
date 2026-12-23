@@ -9,7 +9,7 @@
     "Krebs on Security: 5 items",
     "SecurityWeek: 7 items",
     "Infosecurity Magazine: 25 items",
-    "Help Net Security: 3 items",
+    "Help Net Security: 2 items",
     "Dark Reading: 15 items",
     "Recorded Future: 15 items",
     "CISA Advisories: 2 items",
@@ -18,7 +18,7 @@
     "Security Affairs: 6 items",
     "GBHackers: 5 items",
     "The Cyber Express: 5 items",
-    "ET CISO: 2 items",
+    "ET CISO: 3 items",
     "Inc42: 0 items",
     "YourStory: 0 items",
     "CSO Online: 5 items",
@@ -27,13 +27,31 @@
     "ESET WeLiveSecurity: 10 items",
     "Kaspersky Securelist: 3 items",
     "Unit42: 6 items",
-    "Microsoft Security Blog: 3 items",
+    "Microsoft Security Blog: 4 items",
     "Google News - Breaches: 25 items",
     "Google News - India Breaches: 25 items",
     "Hacker News forum: 15 items",
     "X search: skipped (set X_BEARER_TOKEN in .env to enable)"
   ],
   "items": [
+    {
+      "title": "Ransomware attacks surge in India, 245 victims recorded in 2026",
+      "company": "See headline",
+      "source": "ET CISO",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T02:48:37+00:00",
+      "summary": "India recorded 245 ransomware and cyber extortion victims through November 2026, up from 67 the previous year. The increase made India Asia and Oceania's most targeted country, with IT and ITES firms prominent targets. Indian IT and ITES companies had 53 listings, while banking and financial services recorded 17...",
+      "link": "https://ciso.economictimes.indiatimes.com/news/cybercrime-fraud/ransomware-attacks-surge-in-india-245-victims-recorded-in-2026/136967584",
+      "photo": "https://etimg.etb2bimg.com/thumb/img-size-1681260/136967584.cms",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Ransomware"
+      ]
+    },
     {
       "title": "Man who tipped off police about ganja sales hacked to death in Tamil Nadu's Villupuram",
       "company": "See headline",
@@ -179,21 +197,37 @@
       ]
     },
     {
-      "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+      "title": "Ransomware Victims List | RansomwareRadar",
       "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-12-20T01:39:54+00:00",
-      "summary": "December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank & Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and...",
-      "link": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+      "date": "2026-12-23T04:12:20+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 60,
+      "score": 55,
       "tags": [
-        "Banking/Payments",
-        "Scale: 1.1 million"
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "Falcon Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T04:11:13+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wNFlrN1VZdmM4b0JKSFFuS21jcGJwT3JGaUkxdFhLYjYtcmFsSFNvU0t2Q2tkVk1ROFVpTE50eGx0UDhJZTRnMXZOSVJlS200YXQ1U2lONTNWQlBVYW5PV0hVUEZCdWlPRTBXRkdscFRvSzdBb0pR?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
       ]
     },
     {
@@ -350,6 +384,23 @@
       ]
     },
     {
+      "title": "Ransomware gang claims Apple data breach, alleging theft of confidential blueprints and thousands of internal records",
+      "company": "Ransomware gang claims Apple",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T09:23:03+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOQ0YwVlVyOEhPT29QM0RrZEFMM3dwS2FUQ3R3eHptSm1oSFVPNm90OXFaLW81dVZBMk5hZzk5bm10a3RHMEdOWV92ZkU2dmtwS0Jjb2tEWThQMURjVS14SFQ0MGdMRlA3MFZTcU1pZkJabzdaRHFsUFMteklVRExESi1Qc2ZNQ1hySzZYRlNxcS00VkE3RTQ1Q0djdlVBeElaSjI1RFBSaWpUYlRXY3BHMXFLbWdqNTA5am15MHR6ZTlPNjdFZnBRN25jN0FCOE5EVng1WlhQci00NWR1dU1SMURUQldDc2lTMnViMWdvUEdfTHNOaE15WnpRTEI?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
       "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -385,40 +436,6 @@
       ]
     },
     {
-      "title": "AT&T to invest $75 million in cybersecurity after 2024 breach exposed data of 109 million customers",
-      "company": "See headline",
-      "source": "ET CISO",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T02:56:58+00:00",
-      "summary": "AT&T will invest $75 million in upgrades and pay $15 million to the Treasury to settle an FCC probe into its 2024 breach, which exposed metadata for 109 million customers. Hackers accessed its Snowflake workspace using stolen credentials, and authorities apprehended them. The company says it had already spent over...",
-      "link": "https://ciso.economictimes.indiatimes.com/news/data-breaches/att-to-invest-75-million-in-cybersecurity-after-2024-breach-exposed-data-of-109-million-customers/136937167",
-      "photo": "https://etimg.etb2bimg.com/thumb/img-size-1943460/136937167.cms",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Scale: 75 million"
-      ]
-    },
-    {
-      "title": "Ransomware Victims List | RansomwareRadar",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T01:12:16+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
       "title": "IMD Hyderabad website hacked? Page redirects to online slots site",
       "company": "IMD Hyderabad",
       "source": "Google News - India Breaches",
@@ -451,6 +468,24 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-20T01:39:54+00:00",
+      "summary": "December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank & Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and...",
+      "link": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 50,
+      "tags": [
+        "Banking/Payments",
+        "Scale: 1.1 million"
       ]
     },
     {
@@ -508,20 +543,37 @@
       ]
     },
     {
-      "title": "Blauer claimed by Global Secret Group",
-      "company": "Blauer",
+      "title": "Little Otter Health claimed by Redwire",
+      "company": "Little Otter Health",
       "source": "Ransomware.live (leak-site tracker)",
       "category": "Ransomware / Extortion",
       "confidence": "Attacker claim - unverified",
-      "date": "2026-12-22T18:53:36.548972+00:00",
-      "summary": "Country: Boston, Massachusetts, US | Website: www.blauer.com | Revenue: $100 Million | Industry: Manufacturing · Massachusetts | Employees: 501-1,000 | Properties: 408 GB (1,509,492 Files, 57,178 Folders) Website: www.blauer.com.",
+      "date": "2026-12-22T21:37:32.970221+00:00",
+      "summary": "Status: Pending | Leak date: 2026-12-24 20:10 UTC Little Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com) We hold over 160,000 patient records covering the complete child and family client base: children's names, dates of birth, together......",
       "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/www.blauer.com",
+      "photo": "https://logo.clearbit.com/littleotterhealth.com",
       "country": "US",
       "records": "",
       "score": 45,
       "tags": [
-        "Scale: 100 million"
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "AT&T to invest $75 million in cybersecurity after 2024 breach exposed data of 109 million customers",
+      "company": "See headline",
+      "source": "ET CISO",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T02:56:58+00:00",
+      "summary": "AT&T will invest $75 million in upgrades and pay $15 million to the Treasury to settle an FCC probe into its 2024 breach, which exposed metadata for 109 million customers. Hackers accessed its Snowflake workspace using stolen credentials, and authorities apprehended them. The company says it had already spent over...",
+      "link": "https://ciso.economictimes.indiatimes.com/news/data-breaches/att-to-invest-75-million-in-cybersecurity-after-2024-breach-exposed-data-of-109-million-customers/136937167",
+      "photo": "https://etimg.etb2bimg.com/thumb/img-size-1943460/136937167.cms",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Scale: 75 million"
       ]
     },
     {
@@ -573,23 +625,6 @@
       "score": 45,
       "tags": [
         "Government"
-      ]
-    },
-    {
-      "title": "WorldLeaks Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-20T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95Y191OFd1RFRtVjA0ZDV6M0hHcnRPeXgwRHBjenpIbkMwYTB2TnppMEdLZ0VHeHFhNTQ2RmpjZG5rSFRhX3VmX2wzdF8ydFhGZ3RRYUFiNzRsdzUxdGFWYk1Ib1gyVVVVT1F1enhGRExBX3NJX0JtQTVMek8?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Ransomware"
       ]
     },
     {
@@ -662,6 +697,53 @@
         "Banking/Payments",
         "Ransomware"
       ]
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "company": "See headline",
+      "source": "Microsoft Security Blog",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T03:35:12+00:00",
+      "summary": "In this article Attack chain overview Campaign timeline Microsoft Perception: protect against AI-powered attacks with agentic security Mitigation and protection guidance Since December 18, 2026, Microsoft Defender Experts investigated a campaign targeting Ivanti’s service principals and application integrations...",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-36.webp",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T00:56:03+00:00",
+      "summary": "Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company’s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer integration...",
+      "link": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "Retail/E-commerce"
+      ]
+    },
+    {
+      "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
+      "company": "Rethinking",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T00:27:24+00:00",
+      "summary": "Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing currently is fundamentally changing the incident response landscape. Organizations are struggling to secure experienced legal counsel, forensic investigators and other critical resources. As organizations rethink how they respond to...",
+      "link": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
@@ -846,21 +928,6 @@
       "summary": "In this article A third-party breach exposed Coinbase customers’ ID details Several companies have reported breaches linked to AU10TIX Watch for impersonation and convincing phishing Coinbase is notifying customers that attackers stole identity verification data from AU10TIX, an outside provider it previously used....",
       "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
       "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/11/phishing-scam-protection-icon-0B73D5.svg?w=1024",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "SafePay Threatens to Leak Apple’s Unreleased Product Designs and Bug Reports",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T13:51:57+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UZ081QWk3MGYwN09RRHdSc3QzSU5VWEFudXh5bmdhNFhHRi1oYXQ3Zm1UVWFRVzMxNnFGVk5RYVBaOV80UXFDbzBfd0ZkR1FEZEdHZlhkQng1a3IyZV9CSXd6YkJKTW5oYlJQelQ2bV8?oc=5",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 40,
@@ -1070,21 +1137,6 @@
       "tags": []
     },
     {
-      "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
-      "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T07:17:13+00:00",
-      "summary": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said....",
-      "link": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings",
       "company": "See headline",
       "source": "The Cyber Express",
@@ -1109,21 +1161,6 @@
       "summary": "Christmas cyber security has a blind spot, and Australia's cyber agency wants organisations to fix it before everyone logs off. Fewer staff and less monitoring over the holidays can leave organisations more exposed, according to the Australian Signals Directorate's Australian Cyber Security Centre (ASD's ACSC)....",
       "link": "https://thecyberexpress.com/christmas-cyber-security-warning/",
       "photo": "https://thecyberexpress.com/wp-content/uploads/Christmas-cyber-security.webp",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-      "company": "See headline",
-      "source": "Microsoft Security Blog",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T02:00:00+00:00",
-      "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue...",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
       "country": "",
       "records": "",
       "score": 40,
@@ -1155,40 +1192,6 @@
       "date": "2026-12-21T19:49:52+00:00",
       "summary": "Discussion started by nobody9999.",
       "link": "https://boingboing.net/2026/12/21/flock-audit-logs-newport-beach-officer.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
-      "title": "Quest Diagnostics breach exposes health data of 2.45M patients",
-      "company": "Quest Diagnostics",
-      "source": "Hacker News (forum)",
-      "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-20T20:34:58+00:00",
-      "summary": "Discussion started by cyanbane.",
-      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Healthcare"
-      ]
-    },
-    {
-      "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-19T20:38:37+00:00",
-      "summary": "Jennifer Keiller reports: The province estimates about 350,000 people may be affected by the recent cyberattack on Alberta government systems. In a news release Saturday, the province said the number could fluctuate as it reviews the leaked data and identifies duplicate records. The province says the exposed personal...",
-      "link": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
       "photo": "",
       "country": "",
       "records": "",
@@ -1249,40 +1252,6 @@
       ]
     },
     {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "company": "See headline",
-      "source": "Krebs on Security",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T03:00:29+00:00",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T01:00:00+00:00",
-      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
       "title": "State Bank of India reports cyberattack involving nearly 3,900 customer records",
       "company": "State Bank of India",
       "source": "Google News - India Breaches",
@@ -1317,6 +1286,21 @@
         "India",
         "Banking/Payments"
       ]
+    },
+    {
+      "title": "HMRC defends decision not to inform 8.5M people of data breach",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-23T04:22:22+00:00",
+      "summary": "Discussion started by nreece.",
+      "link": "https://www.cityam.com/hmrc-defends-decision-not-to-inform-8-5m-people-of-data-breach/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
     },
     {
       "title": "Show HN: Chess with Me – Bridging the gap between engine analysis and learning",
@@ -1379,15 +1363,15 @@
       "tags": []
     },
     {
-      "title": "Ask HN: Has anyone heard about the data breach at UQ?",
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
       "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-22T05:11:22+00:00",
-      "summary": "Has anyone here heard anything about this? How reliable are these kinds of claims in general?",
-      "link": "https://news.ycombinator.com/item?id=51002066",
-      "photo": "",
+      "source": "Microsoft Security Blog",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T02:00:00+00:00",
+      "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue...",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
       "country": "",
       "records": "",
       "score": 30,
@@ -1437,23 +1421,6 @@
       "records": "",
       "score": 30,
       "tags": []
-    },
-    {
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T18:53:31+00:00",
-      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said,...",
-      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "IT/SaaS"
-      ]
     },
     {
       "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
@@ -1640,6 +1607,40 @@
       "records": "",
       "score": 30,
       "tags": []
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "company": "See headline",
+      "source": "Krebs on Security",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-16T03:00:29+00:00",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Government"
+      ]
+    },
+    {
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-16T01:00:00+00:00",
+      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Government"
+      ]
     },
     {
       "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
@@ -1844,6 +1845,21 @@
       "tags": [
         "India"
       ]
+    },
+    {
+      "title": "Ask HN: Has anyone heard about the data breach at UQ?",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-22T05:11:22+00:00",
+      "summary": "Has anyone here heard anything about this? How reliable are these kinds of claims in general?",
+      "link": "https://news.ycombinator.com/item?id=51002066",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
     },
     {
       "title": "Doxed as a Service: making data breaches self-service",
@@ -2122,21 +2138,6 @@
       ]
     },
     {
-      "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T20:43:18+00:00",
-      "summary": "Oracle on Tuesday patched a 9.8 severity authentication hole that would allow an attacker to perform remote code execution (RCE) without using any credentials, which has apparently existed within the default configuration of Oracle Database since 2002. Oracle said the flaw, dubbed Oracle24Shell, was reported to them...",
-      "link": "https://www.csoonline.com/article/4262029/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/08/4209792-0-00672300-1786713139-shutterstock_2200051687.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "Attacker Rigged Bex Log Redactor to Leak Cloud Secrets",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -2231,21 +2232,6 @@
       "tags": []
     },
     {
-      "title": "HashWhisker: A New Windows RAT with 22 Commands",
-      "company": "See headline",
-      "source": "Recorded Future",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T00:00:00+00:00",
-      "summary": "Executive Summary Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate...",
-      "link": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis",
-      "photo": "https://www.recordedfuture.com/media_16e41a233ea92cbd107155540297ef8dd51e1cf7b.png?width=750&format=png&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "Banks’ data breaches: India in constant state of digital pandemic; new vaccine needed regularly, say experts",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -2288,23 +2274,6 @@
       "date": "2026-10-22T07:00:00+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORkU2OHBzT24tdUNaS1VtaE1LTnVUMFpxSHpDV2JkU1BBVl9OSVRjRFZDLVFlQ3dSZ2VXUnM0TUlRYmV5TmZQNzFnYlQxY2VoZDVqOUxhOEs5d0lIaEJOT0s3QWUyNzB6Rlc0V18tOHRqZ3JPSkphYmM4VHljYXBGd0pGczBvN2ZHTmRzeWhJMjhnTW00dEt5ajZPVkFIc044THdiS3c4YTNLMGkwaVdiVldISk5sSmJKZllKbE51NDhmTGJJVU1NQ2NwNUY0a1dLbkNxSdIB2gFBVV95cUxONThrd2gwY1YzTHdqNGhIc1B3UEltWUhFeG4wM0t0b0NqS19OaldRV2RsYkRueGRfZmpjWHJzbFFOVUZEVnM3aG1RNFBnM3JiLS1ZUHhNVUVjeUhBVjJSVS1zVmpCX3VnblBva2NlbDZoYzZCUzhaU2pMejFWYzRoVHRSQU1iYTNlVjR0UWt2OG43MDlfVDF2Nlg2ekRrVVA2R1VTRnUzdjZwV1pQazZmR2RmNE1aZEdoMHdEUU1NWWxGUEpVMmRLQ21kMHFteXpUeDR1QTNYc2pzUQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "CoinDCX Hack Today [LIVE] Updates: Was India’s Crypto Exchange Breached Again?",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-10-22T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2ZTTlBfTXJRc0xoV2M2WmhGYmpuV3dvYUU1WmFnUGVTSXNMOHlLNFVpc1RWLXh6M3Z6ZWV2bEQ0bTNiODJaZFdFdEU1bWZ3UHV6QVlKZmJvMnZ0MXRrM0NiOVQtNlZZeWhVRVl5NExEbUFCZ2cwUmRoWExWbzlBVEFpcGZ1c3lJLWYzVlBTU01QSkp4Y3NqM09uRTQ0S2cwTmZTSVAtc2hlZDFGWFpBWi1ONk5OYUxFUGpWdExyWExHeDF0TWQ5bkFZMmx4UQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -2450,23 +2419,6 @@
       ]
     },
     {
-      "title": "Ransomware attacks on organisations have nearly quintupled in five years",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-01T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEpYZ1VVT1NZV2RzTnNBUGVOVXBmNzBQVkEyVWtobWdzMllOWG5HSklNVTB5UzFhclppLVZmN2R4SmF1d2tWNW9DakROdjhvRDJMLXZZa1VLYW8tMTFkR2VwTEdqSVlNWXFFTnNIXzdMZzhXMjU5NHBFOXR2THVXRjhUY296ZXJ4OVl3aXZEMnQ0UDFOa2NFdGxHYV8xcGpNRVpDU3FHMW0xaDFxaDRv0gG0AUFVX3lxTFBCdzhQYjNrb2dVWDI4QUFNTHdMckhWdW8xdUxJUy1QX2JOZDdaMzNRbDJrVlNZczdMLVBORWwwdTVEclVUYTZjNzhRR3plQUpCNXltYlBaQm54dFdpM1puS3BWckpjY0xrbWhjTDhHLWdQYWx4MzNUczd1YWg1cF8zYllCd1RzZUlSM0xLNHF0T3FZYlRCajZHbUdBRTFGZk53Yng5M2FpLUdlNTJBR0NKNnlrOQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 15,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
       "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
       "company": "See headline",
       "source": "Unit42",
@@ -2534,6 +2486,21 @@
         "Government",
         "Ransomware"
       ]
+    },
+    {
+      "title": "HashWhisker: A New Windows RAT with 22 Commands",
+      "company": "See headline",
+      "source": "Recorded Future",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-16T00:00:00+00:00",
+      "summary": "Executive Summary Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate...",
+      "link": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis",
+      "photo": "https://www.recordedfuture.com/media_16e41a233ea92cbd107155540297ef8dd51e1cf7b.png?width=750&format=png&optimize=medium",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
     },
     {
       "title": "EVE Online breach exposes players’ real names",
@@ -2780,21 +2747,6 @@
       "tags": []
     },
     {
-      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-09T02:00:00+00:00",
-      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "company": "See headline",
       "source": "Krebs on Security",
@@ -2912,6 +2864,21 @@
       "tags": [
         "Ransomware"
       ]
+    },
+    {
+      "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-09T02:00:00+00:00",
+      "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
     },
     {
       "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
@@ -3103,6 +3070,21 @@
       "summary": "The new space race isn't just rockets and lunar bases. From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat. As Earth’s orbit fills with satellites and possibly even AI data centers, securing space matters as much as...",
       "link": "https://www.recordedfuture.com/blog/cyber-threats-space-race",
       "photo": "https://www.recordedfuture.com/media_10e5c4dffc6e0ad285085fcda9119bc58403d4edd.png?width=750&format=png&optimize=medium",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "FBI's criminal database hacked in another cyberattack targeting the agency: Report",
+      "company": "FBI's criminal database",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-11-21T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVkh2MmdjeHVINWtnMzktOVBwcmRUU3lNWGN0NEc0ZmY2M3dTeDZ6OUNBelVKWFdZem9nVzZSSHJqNndrcWJqR2ZGTTRCNy1VT3F3dlh5clhsYXZnZWhuRWlRRHZRSFB2OXMzZEQ4NHNidlhDRVduUm0wZ2ExUG5nOEdSY3FCY3FjSUpPeC1Tbm52bkQ4b1A1eWFmbGNsTG1jTFFlNGRQbURVWlB2VUFzQnBFdzJGeTdaZ2x3eWpELWdHZ3ZHWGJfOG1WcVVSMXNoOXBFdXozSlY5NGd5UEk0VjJiQ2VicXRGeElxdHMyc2g0a2dfSV9fZlFIYTZsemZIQmfSAYcCQVVfeXFMT0ZOUXA1LVhzM09vSkZpbl82OEs3Y0lFYkxINlBnSjU0T0dfM25uM0pOWi1OWjUzeXNDWmtzYlhSbEZKR21URUxHQ1l5c1phR1hRbnhPRlBmOUNyWVVYQnI1VndCdTEwdGFySWdpRWJuWmdCNE5pb2NtVm03Smlhb1F5dFp3bkw1MldxVTJXZy01UG9GdUZMLXRZWFFrdWYtVkdkV3kwZE00eW1PeXd6d3NibElxd1FrWWpVREZlZDNyc3poc01BZkJWZVpNSFFkNnRad1F4VXltbjVQWWNKOXdDb3ZvN0ttWjRreFVtalRfYS1mZUNlWUM2aG9mQkVtODJvYjJGUEE?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 0,
