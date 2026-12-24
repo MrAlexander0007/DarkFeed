@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "sources": [
-    "Ransomware.live: 30 items",
+    "Ransomware.live: FAILED (TimeoutError: The read operation timed out)",
     "Have I Been Pwned: 15 items",
     "DataBreaches.net: 10 items",
     "BleepingComputer: 12 items",
@@ -13,7 +13,7 @@
     "Dark Reading: 15 items",
     "Recorded Future: 15 items",
     "CISA Advisories: 2 items",
-    "The Record: 3 items",
+    "The Record: 4 items",
     "CyberScoop: 3 items",
     "Security Affairs: 6 items",
     "GBHackers: 2 items",
@@ -22,36 +22,18 @@
     "Inc42: 0 items",
     "YourStory: 0 items",
     "CSO Online: 7 items",
-    "Graham Cluley: 11 items",
+    "Graham Cluley: 10 items",
     "Malwarebytes Blog: 8 items",
     "ESET WeLiveSecurity: 10 items",
     "Kaspersky Securelist: 3 items",
-    "Unit42: 6 items",
-    "Microsoft Security Blog: 4 items",
+    "Unit42: 5 items",
+    "Microsoft Security Blog: 3 items",
     "Google News - Breaches: 25 items",
     "Google News - India Breaches: 25 items",
     "Hacker News forum: 15 items",
     "X search: skipped (set X_BEARER_TOKEN in .env to enable)"
   ],
   "items": [
-    {
-      "title": "IP addresses used in Bank of Maharashtra cyberattack flagged a month ago: Probe",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T17:27:57+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUxkbUd4QzRNd1lQVkV6TW5sZHBzdW5Pdkk3WTc2RFcwQjh0YlkzQXhSWi14eW5neV9wTW92cTEwOENDVVpuMFh5QnVQa3FRYVBRcEs3enJlY0hJdkg0QzBHR1ZEcHFsTld2YzVxVjFEMHJ3OHhFRlo4TGhjWW1MNDRVbmtSS1NTb2R4TWlaWE85eGh0ZFFaUGd1YW1OVEczbVgzSWF0TWU1N19qeG5IYlNnOGpGUktwRkJxRDdYNC1sSHVtY1pJaDR0SzF1SV9wQnRHUjEtSdIB3gFBVV95cUxPSDF3dzRSUTdxUUF1aUF3N0U5QVpRaXJzNDgwR2JpalBuSEVBaDNfN1pwa1lub0Fuamp4Nm5uMU9TTExYZ20yUDdNc0QtMEt0VW5Rd1BQY2dhMkN0d1NsNWZBa0lYTkV5NENXWklzTlJab2JMU3BWa0xELVgwRFZnbUoyTkljNW5hMlRMbTJ2ZmJ3WEVVaGpCVEpLVmNhQmZtbFdOa01mdmRrSW02TmI2RGg3enRmcV90RUw3dUN4NnhMb1RpNFdPb0JGVUdMeUh1Qkt4UmdJUHctNmc4V0E?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 80,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
     {
       "title": "Ransomware attacks surge in India, 245 victims recorded in 2026",
       "company": "See headline",
@@ -67,6 +49,60 @@
       "score": 80,
       "tags": [
         "India",
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "IP addresses used in Bank of Maharashtra cyberattack flagged a month ago: Probe",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T01:49:38+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUxkbUd4QzRNd1lQVkV6TW5sZHBzdW5Pdkk3WTc2RFcwQjh0YlkzQXhSWi14eW5neV9wTW92cTEwOENDVVpuMFh5QnVQa3FRYVBRcEs3enJlY0hJdkg0QzBHR1ZEcHFsTld2YzVxVjFEMHJ3OHhFRlo4TGhjWW1MNDRVbmtSS1NTb2R4TWlaWE85eGh0ZFFaUGd1YW1OVEczbVgzSWF0TWU1N19qeG5IYlNnOGpGUktwRkJxRDdYNC1sSHVtY1pJaDR0SzF1SV9wQnRHUjEtSdIB3gFBVV95cUxPSDF3dzRSUTdxUUF1aUF3N0U5QVpRaXJzNDgwR2JpalBuSEVBaDNfN1pwa1lub0Fuamp4Nm5uMU9TTExYZ20yUDdNc0QtMEt0VW5Rd1BQY2dhMkN0d1NsNWZBa0lYTkV5NENXWklzTlJab2JMU3BWa0xELVgwRFZnbUoyTkljNW5hMlRMbTJ2ZmJ3WEVVaGpCVEpLVmNhQmZtbFdOa01mdmRrSW02TmI2RGg3enRmcV90RUw3dUN4NnhMb1RpNFdPb0JGVUdMeUh1Qkt4UmdJUHctNmc4V0E?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "company": "See headline",
+      "source": "The Record",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T21:25:00+00:00",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "photo": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
+      "country": "",
+      "records": "",
+      "score": 70,
+      "tags": [
+        "Banking/Payments",
+        "Scale: 5 million"
+      ]
+    },
+    {
+      "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "company": "City of Omaha",
+      "source": "The Record",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T20:00:00+00:00",
+      "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+      "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "photo": "http://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg",
+      "country": "",
+      "records": "",
+      "score": 70,
+      "tags": [
+        "Government",
         "Ransomware"
       ]
     },
@@ -104,42 +140,6 @@
       "tags": [
         "Banking/Payments",
         "Scale: 220 million"
-      ]
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "company": "Insurance giant Sompo",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T22:32:06+00:00",
-      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "Banking/Payments",
-        "Scale: 27.6 million"
-      ]
-    },
-    {
-      "title": "Yazio Data Breach Impacts 26.5 Million Users",
-      "company": "Yazio",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T20:33:51+00:00",
-      "summary": "A breach at German app Yazio exposed personal and health data of 26.5 million users, including weight, height, dietary goals and contact details. Yazio, the German company behind a calorie-counting, nutrition and intermittent fasting app, has told users that hackers broke into one of its internal data analytics...",
-      "link": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "Healthcare",
-        "Scale: 26.5 million"
       ]
     },
     {
@@ -197,21 +197,39 @@
       ]
     },
     {
-      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-      "company": "Guitar Center",
-      "source": "The Record",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "company": "Insurance giant Sompo",
+      "source": "BleepingComputer",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-22T18:51:00+00:00",
-      "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
-      "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-      "photo": "http://cms.therecord.media/uploads/guitars_1295e766f5.jpg",
+      "date": "2026-12-22T22:32:06+00:00",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 60,
       "tags": [
         "Banking/Payments",
-        "Scale: 4.3 million"
+        "Scale: 27.6 million"
+      ]
+    },
+    {
+      "title": "Yazio Data Breach Impacts 26.5 Million Users",
+      "company": "Yazio",
+      "source": "Security Affairs",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T20:33:51+00:00",
+      "summary": "A breach at German app Yazio exposed personal and health data of 26.5 million users, including weight, height, dietary goals and contact details. Yazio, the German company behind a calorie-counting, nutrition and intermittent fasting app, has told users that hackers broke into one of its internal data analytics...",
+      "link": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 60,
+      "tags": [
+        "Healthcare",
+        "Scale: 26.5 million"
       ]
     },
     {
@@ -248,6 +266,40 @@
       "tags": [
         "Banking/Payments",
         "Scale: 2.45 million"
+      ]
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "company": "Casio",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T20:56:29+00:00",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Scale: 1.35 million"
+      ]
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T20:00:16+00:00",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Government"
       ]
     },
     {
@@ -350,23 +402,6 @@
       "score": 55,
       "tags": [
         "Scale: 27.57 million"
-      ]
-    },
-    {
-      "title": "SafePay ransomware gang claims Apple hack, threatens to leak inside information",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T11:32:48+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGhQWmwxMTYzaWV0YkF4c2Q5RVhGWnZrY2Z6TS1wQ1k4RFBjSHdQYktUUTZUTU00U2thN1ROYVVKdzdxY2xGOFAzZzRDSjM0TDlOQUVIZ2dFNW9sN1VzNFcyQW03U2kwV09sOXdJWkV4bE1kbnpSX1JubkV1aURpZE9qSnljbFowXy1USldzSXpHbjh2aGtOVVFWZXhMU2kwTEk1aUR0bEM?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Ransomware"
       ]
     },
     {
@@ -648,6 +683,21 @@
       ]
     },
     {
+      "title": "Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches",
+      "company": "See headline",
+      "source": "Security Affairs",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T19:42:50+00:00",
+      "summary": "Trellix confirms attacks exploiting three critical HX vulnerabilities, allowing remote access to exposed appliances. Immediate patching advised. Trellix has disclosed three critical vulnerabilities in its HX endpoint security appliances. Attackers exploited the flaws before the company released a fix. This week, the...",
+      "link": "https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
       "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
       "company": "Jacksonville University",
       "source": "DataBreaches.net",
@@ -748,21 +798,6 @@
       "date": "2026-12-23T13:54:39+00:00",
       "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
       "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "OnlyFans data breach notice posted online, impact still unverified",
-      "company": "OnlyFans",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T13:49:03+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWNvZjNWem8xc213U0ZDM2FfSEU0WEF4QzdBbmhlblNQbktCbHJEdTFtMDZNUzVUdERQSm4zY1RDNW5OOFZaRjJuczJMRWtuNld0bEpna1NJUnFOZTgyY3VEaFFlb3FmdVMxaXRZb2I0b1dHZDd6bkxNNUhFNzVsSGhhZ0k?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1086,23 +1121,6 @@
       "tags": []
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T21:25:12+00:00",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
       "title": "India’s banks battle cyber attacks and online scams",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -1224,21 +1242,6 @@
       ]
     },
     {
-      "title": "nh*****c.com claimed by everstake",
-      "company": "nh*****c.com",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-23T15:07:33.264476+00:00",
-      "summary": "Medicine",
-      "link": "https://www.ransomware.live/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "HMRC defends decision not to inform 8.5M people of data breach",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1252,6 +1255,23 @@
       "records": "",
       "score": 30,
       "tags": []
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "company": "See headline",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T21:25:12+00:00",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
     },
     {
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
@@ -1590,23 +1610,6 @@
       ]
     },
     {
-      "title": "IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T11:48:36+00:00",
-      "summary": "A new study by the University of Pegaso’s Cybersecurity Observatory examines exposed industrial devices, known vulnerabilities, threat actors and the growing role of AI in attacks against cyber-physical systems. The University of Pegaso’s Cybersecurity Observatory has published a new study examining the security of...",
-      "link": "https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Education"
-      ]
-    },
-    {
       "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -1646,21 +1649,6 @@
       "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach. It’s ironic...",
       "link": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
       "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263163-0-98440200-1797843797-DC-Studio_shutterstock_2379921221_16z9.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-20T21:03:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SzI3aEJZQ0N5Ui1lRVN2azV4QlpHbTdkRlVxUVFVU0lvYzl5eGFweThIY3M0WDlFN0FYaFVYWFBwbHc2Q192NHRSM1UtRS00UmM3a01RQkxBZE5FRmFybUF2ZWcwM0E?oc=5",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 30,
@@ -2006,6 +1994,21 @@
       "date": "2026-12-21T14:21:51+00:00",
       "summary": "Discussion started by Isonimus.",
       "link": "https://github.com/Isonimus/doxed-as-a-service",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-20T21:03:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SzI3aEJZQ0N5Ui1lRVN2azV4QlpHbTdkRlVxUVFVU0lvYzl5eGFweThIY3M0WDlFN0FYaFVYWFBwbHc2Q192NHRSM1UtRS00UmM3a01RQkxBZE5FRmFybUF2ZWcwM0E?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -2429,23 +2432,6 @@
       ]
     },
     {
-      "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-      "company": "See headline",
-      "source": "Unit42",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-11-30T22:00:04+00:00",
-      "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-      "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-      "photo": "https://unit42.paloaltonetworks.com/wp-content/uploads/2026/11/08_Cybercrime_Category_1920x900-1.jpg",
-      "country": "",
-      "records": "",
-      "score": 15,
-      "tags": [
-        "Energy/Utilities"
-      ]
-    },
-    {
       "title": "New Balance hacked, data of 3.7 million users exposed",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -2654,21 +2640,6 @@
       "tags": []
     },
     {
-      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-      "company": "See headline",
-      "source": "Microsoft Security Blog",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-12T03:20:24+00:00",
-      "summary": "In this article What's happening ARTEX ASP.NET and IIS What to do now Protect against ASP.NET and IIS vulnerabilities Scale protection against AI-powered attacks with agentic security Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX What to do if you've been compromised Act now...",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/image-24.webp",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
       "title": "How we use ML tools to detect lateral movement",
       "company": "See headline",
       "source": "Kaspersky Securelist",
@@ -2678,21 +2649,6 @@
       "summary": "Introduction Lateral movement is a MITRE ATT&CK tactic ( TA0008 ) where attackers move between compromised systems within the same network. At this stage, the attackers already have a valid compromised account, which they use to access other, potentially more interesting hosts in the victim’s infrastructure. To stay...",
       "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
       "photo": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/10123440/lateral-movement-with-ml-featured-image-990x400.jpg",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "A foreign adversary hacked two internal networks used by US Cyber Command, NBC reports; the extent of dis",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-11T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQlRBQkJOeHBOazRLbUZmZzZBYmx6b1BYRXNOQXRTRklkc3NTYXdxZkZFQXJJY1BBNFdmOV9ZOGdySml4U1lKM2gybm9sUHJ2bjhwYXhKeU5vN0ZPR2dkUVZzYXFqV3lJTWQ3QnNvbUdTQlc0UC1sVnJDblN6TmpmRlFMMnE2dDd4ZUt2S2ZpRUxBeFpybEVRY19rMjg4NlNZMG5RWm9oZ2pFSElTcy1mNi1aQkUwaThTdV9MeDgwVENQeXdWblZDNHNqNkgxMVI5N216cTI4clZoZmNqcy1hcTk3M2RUdTU1VVpCdkVtLWdHQTdwM3AycTU3cS04ZmFiX2dRTTg0eTNpVEhZZmJQaDVUSUpUUkxlcklGNkpFTEJFZXdYWUFISXozT1JPcWF6ZFlMeUh3T3pFUXQtazRqVVRYaHI1ZXBSTEtEMU51RkN3RGROU3ZsbTRmN0xncUJGOWdTZHBkWWFaaHPSAfACQVVfeXFMT0hNQm5WaHJsWmxCb3RwYXlCR0FuV3RJOVkxbllxYUVQQUppWE1sUHZSam1MZGZwRTh6Ymx2YU5iM2pkNFE5UTZzN2VmOVByLXo0RHo2V1hyR3RfT1ljeW03djlaS29WV1FJUHhXRmVOZU9BUlI2cTJFM2VnRmM3WnFMejduVEpSOHJTZnpkcXJZZ3I3R2dfbGx3cU1Ndmo0Y2U5ckJFazQ0ZW5YbnV3VWNIX0RFcU91bE12QVpOcEp3VldqWWR6R1NZcDMxbW5wd1Rtb000RGc5bFJJdXpjbWstN0J2RXlkODhWdW5kS0VfUVJiNk1lVnRNSVhNOTVac1RldTJUX0E4ZEJRaHdNd2N2R1ZDRG5DRXVKaWxGOEkxSHVLdUNGSzZyMmxmeGk2UV83VTVFY29xamNWaVdka3dqVFNyLTFWa19rdllpN1U1bHVVVEI1VkMwRkQwYWxfNkU0NndCNE5YQlpxVHFLaVQ?oc=5",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 12,
@@ -2785,21 +2741,6 @@
       "summary": "Your next data leak could start with a helpful AI prompt.",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
       "photo": "",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-      "company": "Fortra",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-09T21:14:07+00:00",
-      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
       "country": "",
       "records": "",
       "score": 12,
@@ -2925,6 +2866,21 @@
       ]
     },
     {
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "company": "Fortra",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-09T21:14:07+00:00",
+      "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
       "title": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -2964,21 +2920,6 @@
       "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
       "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf9a31e03506d8e24/682cf11744afb6bd8a3b90a5/asia-night-lights-kmls-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 0,
-      "tags": []
-    },
-    {
-      "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-08T21:38:32+00:00",
-      "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=720&quality=80&disable=upscale",
       "country": "",
       "records": "",
       "score": 0,
@@ -3120,6 +3061,21 @@
       "tags": []
     },
     {
+      "title": "FIFA hacked, Handsome Boy Hacking Club claims responsibility, confidential data stolen",
+      "company": "FIFA",
+      "source": "Google News - India Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-11-26T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcFVHUTBGRGJNalRLN2R0cHRXRzBIeTB5MnBtT3hiRGt6RkU2bkFqUTkxUVdVLVVaTHJEYjNiY21FLVVBcTJORzAtdjBQU0ZkVnZ5YTh4RS00bVEzdUdjNWZsdW90RzJwRW1YWUlDYS1uT1NjZTJGN3doMnlsbzhrNzdRYTJZNzZMY1J2LUx1RHBBUXVHc0NneE9HTFhucE9Cd1lveVEyWHpwemE1NE5DeEFRN3l3UVpCb0x0OG9jNWZOOHRaYWVxcTFkcEFrTm9MdmtmTHMwMm1WbE5IN2JJbTVRS1dQd9IB6wFBVV95cUxNVkJWQ3E2R1FLa28zVFRHX3MtSWtOUzYwVVJjQUhqNUxSM3VlMm9qblJ0UVEwbzgyZjdGbnpYLWlMMlM0SjJzWDFkVW9iU2I1NDg5Z1J5d2ZweDNVR1BXTHhvRmJGS1JuRjM3d1JIWGxxZmd1SUJwVEY3NEI3VTJpeEZoS1ZId1pGejBINjRyUS1oTGVBY2ZqZC1OLS1MNXlEVGNETi0wQnlMUUUxS3BLZzVNZEs3NDZEN0I5aUw3NEkzNWxjUktwU3FiRTFVX3ZFRzIxc2YzQzhDbEZ5QTdwdGtUOE5aTmV4QnYw?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
       "title": "The Cyber Threats Behind Space Race 2.0",
       "company": "See headline",
       "source": "Recorded Future",
@@ -3159,21 +3115,6 @@
       "summary": "The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks, expand their reach, and improve their effectiveness. GreenJuliett, the group behind operational technology (OT) cyberattacks similar to those in...",
       "link": "https://www.recordedfuture.com/blog/ai-industrial-attack-workflow",
       "photo": "https://www.recordedfuture.com/media_16bb91bc43365f0925db62ddd12407a2746c83680.gif?width=750&format=gif&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 0,
-      "tags": []
-    },
-    {
-      "title": "WhiteArmor gang claims responsibility for latest cyber attack on shipping giant Maersk",
-      "company": "See headline",
-      "source": "Graham Cluley",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-11-12T15:12:29+00:00",
-      "summary": "Shipping giant Maersk has confirmed that one of its systems was broken into by hackers who have stolen data. The WhiteArmor gang has claimed responsbility for the attack. Read more in my article on the Hot for Security blog.",
-      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/whitearmor-gang-cyberattack-maersk",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 0,
