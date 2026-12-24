@@ -4,26 +4,26 @@
     "Ransomware.live: 30 items",
     "Have I Been Pwned: 15 items",
     "DataBreaches.net: 10 items",
-    "BleepingComputer: 12 items",
+    "BleepingComputer: 11 items",
     "The Hacker News: 13 items",
     "Krebs on Security: 5 items",
-    "SecurityWeek: 4 items",
+    "SecurityWeek: 3 items",
     "Infosecurity Magazine: 25 items",
     "Help Net Security: 3 items",
-    "Dark Reading: 15 items",
+    "Dark Reading: 16 items",
     "Recorded Future: 15 items",
     "CISA Advisories: 2 items",
-    "The Record: 4 items",
+    "The Record: 3 items",
     "CyberScoop: 3 items",
-    "Security Affairs: 6 items",
-    "GBHackers: 2 items",
+    "Security Affairs: 5 items",
+    "GBHackers: 1 items",
     "The Cyber Express: 6 items",
     "ET CISO: 0 items",
-    "Inc42: 1 items",
+    "Inc42: 2 items",
     "YourStory: 0 items",
-    "CSO Online: 7 items",
-    "Graham Cluley: 10 items",
-    "Malwarebytes Blog: 8 items",
+    "CSO Online: 6 items",
+    "Graham Cluley: 11 items",
+    "Malwarebytes Blog: 7 items",
     "ESET WeLiveSecurity: 10 items",
     "Kaspersky Securelist: 3 items",
     "Unit42: 5 items",
@@ -34,6 +34,42 @@
     "X search: skipped (set X_BEARER_TOKEN in .env to enable)"
   ],
   "items": [
+    {
+      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+      "company": "See headline",
+      "source": "Inc42",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T13:46:56+00:00",
+      "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain customer accounts. In a filing today, the Thrissur-based bank said its assessment indicated that the transactions may have resulted from a cyber incident. CSB Bank has...",
+      "link": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Cyberattack-ft-1.png",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T06:48:46+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
     {
       "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
       "company": "Bank Of Maharashtra Cyber",
@@ -107,24 +143,6 @@
       ]
     },
     {
-      "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
-      "company": "Sompo Japan",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:29:46+00:00",
-      "summary": "Intelligent CISO reports: Sompo Japan Insurance is investigating the potential exposure of millions of customer records following a cybersecurity incident involving third-party service provider Scala Communications. In an official statement issued on December 21, the Japanese insurer provided an update on its...",
-      "link": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "Banking/Payments",
-        "Scale: 27.6 million"
-      ]
-    },
-    {
       "title": "IP addresses used in Bank of Maharashtra cyberattack flagged a month ago: Probe",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -133,60 +151,6 @@
       "date": "2026-12-23T01:49:38+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOUxkbUd4QzRNd1lQVkV6TW5sZHBzdW5Pdkk3WTc2RFcwQjh0YlkzQXhSWi14eW5neV9wTW92cTEwOENDVVpuMFh5QnVQa3FRYVBRcEs3enJlY0hJdkg0QzBHR1ZEcHFsTld2YzVxVjFEMHJ3OHhFRlo4TGhjWW1MNDRVbmtSS1NTb2R4TWlaWE85eGh0ZFFaUGd1YW1OVEczbVgzSWF0TWU1N19qeG5IYlNnOGpGUktwRkJxRDdYNC1sSHVtY1pJaDR0SzF1SV9wQnRHUjEtSdIB3gFBVV95cUxPSDF3dzRSUTdxUUF1aUF3N0U5QVpRaXJzNDgwR2JpalBuSEVBaDNfN1pwa1lub0Fuamp4Nm5uMU9TTExYZ20yUDdNc0QtMEt0VW5Rd1BQY2dhMkN0d1NsNWZBa0lYTkV5NENXWklzTlJab2JMU3BWa0xELVgwRFZnbUoyTkljNW5hMlRMbTJ2ZmJ3WEVVaGpCVEpLVmNhQmZtbFdOa01mdmRrSW02TmI2RGg3enRmcV90RUw3dUN4NnhMb1RpNFdPb0JGVUdMeUh1Qkt4UmdJUHctNmc4V0E?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Man who tipped off police about ganja sales hacked to death in Tamil Nadu's Villupuram",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T07:02:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZmZWYTFKVUtyaEQ4TVBGakdZazVmZko4bVFGLWRkVV9zRVNSbnR1emlIdFNVSGRNXzB6QWJGd2Q3OG9QcVdDQk4wNm15OXE4WHIwcmVxVWpib0o1cU9UbTNuN2c5all6aHFLTzlsOXFTTGZNdldrLXpGamlENmsxaWg5UU50MHNRcXptYzg3QTBOY2NZYXFGdFJ5XzBDRGxuYk9zWlRxRDV4bFAtTHNxQmhsaFM1YlI0cDhWUFlnd3NKWVViSktlUjM0WElMamZQYk9oMXhLemR0S0xPYXUxc1R1SWJnbGhDalczdE41bXlLd9IB9wFBVV95cUxNMmRGUWRZdWRXZ2NSM1dQSGRnVHkwSVRpMENqdGdldF9xSHFWVGpxSy1hb3NpS0g3YTNVTjRJajc2V2J6VXM4dWNKR1MwLVFMcndqckczMzZJemtQRDZLaVR4V3Y4ODFEd0U0djEwYVJWQ0k4el9jVUc3NlJvTFZLQ00zT3Zsc1hGUVRwMW1fTGdpMW5lUFB4NzJ2RDM4RllNc1ZhUVhXNExUUDB0MFVWY2tqd2JMSHJBb19Jck1KbmhldmJ4V0VjS1llbV9pRFR2Q29yaF94Zk9PTVlpR0J1VlRPNjRCaWtUTnAzQmVYR0xOOXJ4aG9r?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Government"
-      ]
-    },
-    {
-      "title": "Bank of Maharashtra's MahaPay platform hacked, 92.5 crore stolen in 1113 transactions - India Today",
-      "company": "Bank of Maharashtra's MahaPay platform",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T12:38:54+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3A2NjNkdzN2TkZRZndXak1HTnFXbXFjWTFvd2NxTU1lalIweGVxMFFQMDVUQWRLb0ZXRmtkY3poSFpXUFN0MXdXdnVRcC1CX1V1dGV3WjItYnRUMHpCQVVxd2tpYjdrMTZaUmxiaGlIR3RfWlNCajJ4VEZqUlp3UG9HSkVzRDE4bzBmdXFiSEdVM3k2WU04MXpteld0UlBqbXZyelJoVWZyTU5GbUVFTEhaTDlzaUtjVm5FN0hSeG81YVk0N0hrdklHYmJ5Rm1Db0JCWjNvWdIB3AFBVV95cUxQTFo3WGladkttUFoxRTUtSHc5S0tNbV9TUG45R182YmR6bHVZcjk4QWNab1p0OWlwMy1qV1hyemQ3SUNudmV1aWh1YzdMYnJRY0I2YVpXYmtBSGZ4T1FPVzJqeEtiVW43bTIzMlU1Ymp2d0VmcDFzaXRpSTBPdUVkUWcyWmNPc2l4NHhfYW1lb2g2U0tjTHdsalZHS1hqQ044R01CaldGS3hUNEpteElMMUpoWWRXeWRUSjVJUVlVci03Y2xSQzdQLTZlUFJrV1pScE82cUJ5RDIxM1hK?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked",
-      "company": "Bank of Maharashtra",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -211,6 +175,24 @@
       "score": 65,
       "tags": [
         "India"
+      ]
+    },
+    {
+      "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+      "company": "Sompo Japan",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:29:46+00:00",
+      "summary": "Intelligent CISO reports: Sompo Japan Insurance is investigating the potential exposure of millions of customer records following a cybersecurity incident involving third-party service provider Scala Communications. In an official statement issued on December 21, the Japanese insurer provided an update on its...",
+      "link": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 60,
+      "tags": [
+        "Banking/Payments",
+        "Scale: 27.6 million"
       ]
     },
     {
@@ -250,21 +232,73 @@
       ]
     },
     {
-      "title": "Quest Diagnostics breach: 2.45 million patients notified",
-      "company": "Quest Diagnostics",
-      "source": "Malwarebytes Blog",
+      "title": "Bank of Maharashtra's MahaPay platform hacked, 92.5 crore stolen in 1113 transactions - India Today",
+      "company": "Bank of Maharashtra's MahaPay platform",
+      "source": "Google News - India Breaches",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-21T11:59:00+00:00",
-      "summary": "In this article Quest is notifying 2.45 million people affected by its October breach Exposed data may include Social Security numbers, lab results, and insurance details Check your medical bills for unfamiliar services and consider freezing your credit In October, we reported that Quest Diagnostics had confirmed...",
-      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+      "date": "2026-12-21T12:38:54+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3A2NjNkdzN2TkZRZndXak1HTnFXbXFjWTFvd2NxTU1lalIweGVxMFFQMDVUQWRLb0ZXRmtkY3poSFpXUFN0MXdXdnVRcC1CX1V1dGV3WjItYnRUMHpCQVVxd2tpYjdrMTZaUmxiaGlIR3RfWlNCajJ4VEZqUlp3UG9HSkVzRDE4bzBmdXFiSEdVM3k2WU04MXpteld0UlBqbXZyelJoVWZyTU5GbUVFTEhaTDlzaUtjVm5FN0hSeG81YVk0N0hrdklHYmJ5Rm1Db0JCWjNvWdIB3AFBVV95cUxQTFo3WGladkttUFoxRTUtSHc5S0tNbV9TUG45R182YmR6bHVZcjk4QWNab1p0OWlwMy1qV1hyemQ3SUNudmV1aWh1YzdMYnJRY0I2YVpXYmtBSGZ4T1FPVzJqeEtiVW43bTIzMlU1Ymp2d0VmcDFzaXRpSTBPdUVkUWcyWmNPc2l4NHhfYW1lb2g2U0tjTHdsalZHS1hqQ044R01CaldGS3hUNEpteElMMUpoWWRXeWRUSjVJUVlVci03Y2xSQzdQLTZlUFJrV1pScE82cUJ5RDIxM1hK?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 60,
       "tags": [
-        "Banking/Payments",
-        "Scale: 2.45 million"
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP system hacked",
+      "company": "Bank of Maharashtra",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcndINnNfY25zTm5ld0x1THZzUG16eExWck95bkczVmttcjFNTW51X2Fwc1AybFhUd1lPMkZ1eVlIRlN1by1FTE1HUW83a0YyZFlraU5qLUI3T3d0VWw2NHpfaE43dmtEckZzMm1UbWpMZ1JFTWcwaW50NzEweXg0eFRPQ2pXdDYyRjVmVDdXMW1uZklYSGtyNng3dDdjYnE0emFGVGJ1bmktb0xlZXhNYUxQSzhxUld3M054RnBfbklJV1NhODR0RFBOR2gzaW1yM1ZZWW9BUWltWFXSAeIBQVVfeXFMUFRmZ3VsYTVqZ2tpVks5V1htbUw5NUVoc2dJUU5icVJYV0dzTV9qNWc3ZEtqLXU0WjZEZEVncnBKX091Z0xtazZoNnBtV2VvSVVPYjJyS3hOYUEzNndid0w4SjFOd2dRZTVKS1B4VlFTSVp4cm80Qm5LeGRtRTJ0cndBckYxYk4wRDlOWW5DelA2TWZvdF9MV1VoRldCTDA1cmVkdFYtSlpOZkx3WXhPaW9CR0dnSHMxVjNSVDZZSk5Nc0VVQzRJRklGemM2TUQ2Q3Y4c1JoRF9VelhRd3JzbDhiQQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 60,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Bon Group says investigation found no data leak in ransomware attack",
+      "company": "Bon Group",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T07:49:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xQk5qRUV4Z2ZkTmIybU5hY0ozTWZkQnJEcW8yT3liZXZYWUJPVFNQYUFucDlldjJNMEJsOUpLa1ozUVFBb0ZIajdfanIzbmxrQ2p2dXlubFJTVjhQWEppY3ZjRWhyVXJubG10dUtjbml2bC1LVVNCZGpQREJBemvSAZMBQVVfeXFMTVRDcDVOOXYzRFRzWTFULUFmczV1VEJNSW5aaFc2MVlfMHZtWkFSdkZFYW1hTTRabkpLa0NoSGdxQnZ6cTdQYUZwNUsyLWxvSG9NMURKUHl4MmpPRElxZlhjcXJtSVBUTV9MNjl4TVY3SlhjQkhwQUtXRThKU1dMZ0xVRklxNE9lWHNPM0JJWURGRWhz?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T07:02:39+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR2R6SlVLVi1kNnRCSVExdGlZRnNYaU1yRG5TMGNlV1B0T0FxZy1jdlRYR05RZlQ0SnEzMy0ycEdoYjRsOHdXQjRnYUt4R0tPZ0wxNS1oa29OdzZkU1NtVU1FbWJsaXlnZU9WeUlHc1B2c3BPdTZiWm9QVl9uU2FodQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
       ]
     },
     {
@@ -285,15 +319,15 @@
       ]
     },
     {
-      "title": "Casio Warns 1.35 Million Customer Records May Have Been Exposed in Yotpo Data Breach",
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "company": "Casio",
-      "source": "GBHackers",
+      "source": "BleepingComputer",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-24T04:59:12+00:00",
-      "summary": "Casio Computer Co., Ltd. warned that 1,350,867 customer records may have been exposed after an unauthorized party accessed servers operated by Yotpo, an external service provider. The records relate to online stores run by Casio and its group companies in Japan, the United States, and the United Kingdom. Casio did...",
-      "link": "https://gbhackers.com/casio-warns-1-35-million-customer-records-exposed/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-0a59ba3f88-Casio-Warns-1.35-Million-Customer-Records.webp/Featuredimage",
+      "date": "2026-12-23T20:56:29+00:00",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 55,
@@ -370,89 +404,21 @@
       ]
     },
     {
-      "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-      "company": "See headline",
-      "source": "The Record",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T14:33:00+00:00",
-      "summary": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-      "link": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-      "photo": "http://cms.therecord.media/uploads/cegid_44f7111692.jpg",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:31:05+00:00",
-      "summary": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with...",
-      "link": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "company": "See headline",
-      "source": "SecurityWeek",
+      "title": "Quest Diagnostics breach: 2.45 million patients notified",
+      "company": "Quest Diagnostics",
+      "source": "Malwarebytes Blog",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-23T11:49:58+00:00",
-      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
-      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "date": "2026-12-21T11:59:00+00:00",
+      "summary": "In this article Quest is notifying 2.45 million people affected by its October breach Exposed data may include Social Security numbers, lab results, and insurance details Check your medical bills for unfamiliar services and consider freezing your credit In October, we reported that Quest Diagnostics had confirmed...",
+      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 55,
+      "score": 50,
       "tags": [
-        "Scale: 27.57 million"
-      ]
-    },
-    {
-      "title": "Emperador Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T10:54:01+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xMGp5UXVCNGFKWXpvRDBGS0wwZVNOYmZvTE1sSkdvQ3hyX2RTVHBqU25PRUFuV1dkZFRqcExGQ0t6aFJxWWw3Z3ZFYmtrVFhpOFZYeVk3cDkzLXNwd0ktWjZpajBTMDVPSXhyc3ZhMzg5V01iODVTZ0pGbw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
-      "company": "SBI",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUnpWMnZsaTlhcjZNYmVtQUZKWkZWR2JaSVZyaFJrbXQ5cjVxai1rcVFVVFZ1RllyTlE3Y29QQzFmSDlWUGRKSlhXZDRadGJKVFpVNGp5dnhseGlDY2RQRHFVUnJzV2JKODYwNHFNODVDUG5wc09QVno5U25CaTZXM3gyQUxCT1BYVjZqX3Y0Rm5TNmpabFBjTk5ndFZCR254Z3RSLU9UdGJ6TnhMTUt2R1NKQXFaX0tjRXRtZW05ZlZ0X0RXYmVLTFBYWmRvb0ZlS3JrWmxVZWZ5c1lxRTRVaWNpVFdWV0t3enR1WXU4MFg2UlFLVzlOVm96WTAyQmw2cjljM09UMXhIZHRBMG12TEdlbUdFbXYwTjhJb0RKZnhaaTNhMjR1dDJIZ3NlQWdtbFdCd0ZVQXVQQnN3bGd0TWdkX2zSAcoCQVVfeXFMTlJ5ZFd2TjBuLTZiRndSZEo5YzA5eDlxX1dsLTdOTk03WkRPWExkeGY3QlVDUFBIUWJ0UHJWT0dKWE1fcXA0ZVVWa0VkMFpqWW1Ndm5KRl9ic2p0N0hBMzdBckRWMHdvaWhWamxFRVg4c19NallvVVNyUGd4YklSd1lCUjlYZVd3SDgwdTNsQkh3NFVvMV9qaTJ5WWVaTVZ4SWt5Qy1RUThqY2F0Q0hkMEltN1ZGYjVVVURlLXAtb0g3YjRYZEF2Wl9PX1hYajNIdXBjQVZRMmR5MjlSd05lc2RNQjRVUlhLTkd2d2Q5THFzWkFjOGtZRktnOVJMZjMxZ1gzdFJLOVRBVDFKb1B3VWhRcXk1dGpQN1BXeEhwVVNrbG8tR2xxLUZWT0U0eGR0dDRiTVhucEliVTFndTJWbjdMVUNjNUxaT0ZB?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 52,
-      "tags": [
-        "India",
-        "Banking/Payments"
+        "Banking/Payments",
+        "Scale: 2.45 million"
       ]
     },
     {
@@ -507,6 +473,40 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:31:05+00:00",
+      "summary": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with...",
+      "link": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "company": "See headline",
+      "source": "SecurityWeek",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T11:49:58+00:00",
+      "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Scale: 27.57 million"
       ]
     },
     {
@@ -578,23 +578,6 @@
       ]
     },
     {
-      "title": "A week in security (December 14 – December 20)",
-      "company": "See headline",
-      "source": "Malwarebytes Blog",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T08:01:00+00:00",
-      "summary": "Last week on Malwarebytes Labs: A not-so-secret key exposed every Govee smart device on the planet Booking.com data breach puts customers’ passports and IDs at risk US states sue AI giants to force stronger safety measures Holiday shopping? Don’t let scammers spoil the fun Warning: Scammers plan a wave of fake bank...",
-      "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
-      "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/04/CNET_Editors_Choice.png?w=819",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "company": "See headline",
       "source": "Dark Reading",
@@ -613,22 +596,98 @@
       ]
     },
     {
-      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
       "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Ransomware / Extortion",
+      "source": "Dark Reading",
+      "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-10T11:45:00+00:00",
-      "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
-      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+      "date": "2026-12-24T14:00:33+00:00",
+      "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "KEPCO Data Breach: 6 Military Files, 1.52M Exposed",
+      "company": "KEPCO",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T12:52:53+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM1RPNFdlWVVfRGFicTF5OWs2QU5GMEpwYm9WRndHQ0lVOXBIanh6a2VSQ25OUUszM3RMMlA4ZGUzZElubTNZUEhIUW5ZallVWklteTRodVVhNWNJQUM1X0ZCQXhJRkNwQkxKWlZvRndIZDdRUHJGemFSa01ja25va0ExNjJxMGpkVEFYdFZ2NklKZDVIQkNr?oc=5",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 42,
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "company": "ScyllaDB Cloud",
+      "source": "SecurityWeek",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T12:19:04+00:00",
+      "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
       "tags": [
-        "Banking/Payments",
-        "Ransomware"
+        "IT/SaaS"
       ]
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "company": "See headline",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T10:50:25+00:00",
+      "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Fake Muse apps kicked out of App Store over Facebook hijacking scheme",
+      "company": "See headline",
+      "source": "Graham Cluley",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T08:58:37+00:00",
+      "summary": "Apple has kicked five fake Meta apps out of the iPhone App Store, after a researcher exposed a scheme to hijack Facebook accounts. Read more in my article on the Hot for Security blog.",
+      "link": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-muse-apps-app-store-facebook-hijacking",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "Retail/E-commerce"
+      ]
+    },
+    {
+      "title": "2026 IN REVIEW | They ‘got married’, went rogue and hacked computers. Welcome to the world of AI agents",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T04:59:13+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGV0M0gxRTBxQUFxX291ZnNzUjUtUHB6ZTNIZ3VXcWVqYmNrcHFCSGNsWGctZWMyY1MwWlViMzdNZlgwQ292UjBnYXBRNkxZUWNPczZWdlJBN2QtZWlsRkJwOFMtNVIycFRtY2l4SXBjZVpPTzdPR0Nmcklod3VzQkgtTTJ6MENUQmVSQnZRdUFZRmlqYi15UFotVzFuWjRpYTdrSXVEQXM4RURvckJNZDdSUVlXcWlnSmVEaVpjV1lpdlAzbFo2SnpHUkcwb0F5TVE?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
     },
     {
       "title": "South Korea power company data breach exposes 460 documents, including confidential military blueprints",
@@ -783,289 +842,21 @@
       "tags": []
     },
     {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "company": "Game marketplace itch.io",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T13:54:39+00:00",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:56:50+00:00",
-      "summary": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and...",
-      "link": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:30:31+00:00",
-      "summary": "Henry Chandonnet and Madeline Berg report: Allstate’s cyber nightmare started November 18. Over the next several weeks, AI tools tried almost constantly to break into the company’s technology systems, the company’s CEO later said. Rolling system outages disabled customers’ access to their accounts on Allstate’s...",
-      "link": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
-      "company": "CloudSEK allegedly",
-      "source": "DataBreaches.net",
-      "category": "Dark Web Claim",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:30:05+00:00",
-      "summary": "IANS reports that a new group known as WhiteArmor launched a cyberattack against cybersecurity firm CloudSEK days after the firm released a report on the hackers. The group’s claims about what they acquired, which have not been confirmed, were posted on their darkweb leak site. At the time of this reporting, that...",
-      "link": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:29:35+00:00",
-      "summary": "From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of...",
-      "link": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:29:14+00:00",
-      "summary": "Sergiu Gatlan reports: Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the...",
-      "link": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "company": "Redis",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T12:09:21+00:00",
-      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the...",
-      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "W3C’s HTML checker checked hackers into its internal network",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T11:46:38+00:00",
-      "summary": "The World Wide Web Consortium (W3C), which is responsible for developing web standards, is replacing credentials across its infrastructure after hackers exploited a critical vulnerability in its public HTML validator to break into its internal network. “On 19 and 20 December 2026, an attacker gained unauthorized...",
-      "link": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/09/4217534-0-10111200-1788351894-Hacker-1.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T11:01:12+00:00",
-      "summary": "A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. The compromised release version PyMilvus 3.0.6...",
-      "link": "https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/10/4242724-0-39723600-1793375827-shutterstock_2149502033.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack",
-      "company": "IKEA",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T10:46:46+00:00",
-      "summary": "The latest IKEA data breach has exposed personal information belonging to some customers who reviewed the retailer's products. The cyberattack did not hit IKEA's online store. It struck an outside provider that manages customer ratings and reviews. In a notice to IKEA Family members dated December 19, 2026, the...",
-      "link": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/IKEA-data-breach.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "Retail/E-commerce"
-      ]
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "company": "Financial services giant Voya",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T10:40:05+00:00",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T10:00:46+00:00",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still...",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
-      "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T09:58:27+00:00",
-      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy...",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "company": "ServiceNow",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T09:34:17+00:00",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "AI is compounding security debt and orgs will pay for it in breaches",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T08:26:49+00:00",
-      "summary": "With LLMs driving record surges in vulnerability disclosures, most organizations have struggled to patch fast enough, resulting in increasing security debt at a time when attackers are beginning to employ autonomous AI frameworks to exploit weaknesses at machine speed. In its 2026 State of Software Security,...",
-      "link": "https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263346-0-86316300-1798014408-towfiqu-barbhuiya-M8z2SwSwpbg-unsplash.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "Defending against agentic attacks without replacing your security stack",
-      "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T08:08:56+00:00",
-      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses...",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T08:06:55+00:00",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The...",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "India’s banks battle cyber attacks and online scams",
-      "company": "See headline",
+      "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
+      "company": "SBI",
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-13T08:00:00+00:00",
+      "date": "2026-12-10T08:00:00+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUnpWMnZsaTlhcjZNYmVtQUZKWkZWR2JaSVZyaFJrbXQ5cjVxai1rcVFVVFZ1RllyTlE3Y29QQzFmSDlWUGRKSlhXZDRadGJKVFpVNGp5dnhseGlDY2RQRHFVUnJzV2JKODYwNHFNODVDUG5wc09QVno5U25CaTZXM3gyQUxCT1BYVjZqX3Y0Rm5TNmpabFBjTk5ndFZCR254Z3RSLU9UdGJ6TnhMTUt2R1NKQXFaX0tjRXRtZW05ZlZ0X0RXYmVLTFBYWmRvb0ZlS3JrWmxVZWZ5c1lxRTRVaWNpVFdWV0t3enR1WXU4MFg2UlFLVzlOVm96WTAyQmw2cjljM09UMXhIZHRBMG12TEdlbUdFbXYwTjhJb0RKZnhaaTNhMjR1dDJIZ3NlQWdtbFdCd0ZVQXVQQnN3bGd0TWdkX2zSAcoCQVVfeXFMTlJ5ZFd2TjBuLTZiRndSZEo5YzA5eDlxX1dsLTdOTk03WkRPWExkeGY3QlVDUFBIUWJ0UHJWT0dKWE1fcXA0ZVVWa0VkMFpqWW1Ndm5KRl9ic2p0N0hBMzdBckRWMHdvaWhWamxFRVg4c19NallvVVNyUGd4YklSd1lCUjlYZVd3SDgwdTNsQkh3NFVvMV9qaTJ5WWVaTVZ4SWt5Qy1RUThqY2F0Q0hkMEltN1ZGYjVVVURlLXAtb0g3YjRYZEF2Wl9PX1hYajNIdXBjQVZRMmR5MjlSd05lc2RNQjRVUlhLTkd2d2Q5THFzWkFjOGtZRktnOVJMZjMxZ1gzdFJLOVRBVDFKb1B3VWhRcXk1dGpQN1BXeEhwVVNrbG8tR2xxLUZWT0U0eGR0dDRiTVhucEliVTFndTJWbjdMVUNjNUxaT0ZB?oc=5",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 37,
+      "score": 40,
       "tags": [
-        "India"
+        "India",
+        "Banking/Payments"
       ]
     },
     {
@@ -1086,20 +877,20 @@
       ]
     },
     {
-      "title": "SSC data breach: Commission issues alert amid alleged info leak of 25 million candidates",
-      "company": "SSC",
-      "source": "Google News - Breaches",
+      "title": "A week in security (December 14 – December 20)",
+      "company": "See headline",
+      "source": "Malwarebytes Blog",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-18T15:35:01+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHhaSEtSQks2RHY5QjlDdmJBckJOQzB3Z0JOR200MWJaT0FSa3hDVExESl9rLTFDYnc1V2Zab1JMOUdIQzJtRFIzazJxdjZPNE9jRTVTa1BaV2phcDZKX0ZmUVJNUWdBWk81S3RnSlA3UEdzM3lhVDdBUUFkTnBOVkFfaEprekw2ZkxQSlpSYTdIRmg3ckF1TzQtMlpvdFViUHY4eXI1R0EzOGdjQTdjdmE0RDJ5SkxCdWFlcXE3UXVoelBzU19ZcUQyRkZ1VVVGTm8wVEhHdGc2Y1c5alo0ZGMyNllvTWhkS0lXeHJfd9IB9AFBVV95cUxPenJsd3ItODNTVDdWSTMtbW9vdENqV2ZJOVo4cEFLYlkzdmQ1dFIwTWFMVF9iaklsZ1dCa3h6MWstNkVMeUZ1Mlo2ZmhraWV0NE9SUm9aWFh2VEt5QlUyMHc0amVKYnJWblF3RElHOWxmVnpxQVRLTkdnNE5GODd1WkM5UGt4Qk1mVEZtYVhWUkF1QlNSOTRUQXNyRDE2Z2wzZm9wcnlZMnNWUWV5eFNVaGsxLXJZWEgtMk9tU2lHRDdGLW1zTGNlYUtuZGttQTZFanl3T3JEOWpXQmxjSFpZQ2tWX3ZxaTVURFcyMkRqT1V1bms5?oc=5",
-      "photo": "",
+      "date": "2026-12-21T08:01:00+00:00",
+      "summary": "Last week on Malwarebytes Labs: A not-so-secret key exposed every Govee smart device on the planet Booking.com data breach puts customers’ passports and IDs at risk US states sue AI giants to force stronger safety measures Holiday shopping? Don’t let scammers spoil the fun Warning: Scammers plan a wave of fake bank...",
+      "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2",
+      "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/04/CNET_Editors_Choice.png?w=819",
       "country": "",
       "records": "",
       "score": 35,
       "tags": [
-        "Scale: 25 million"
+        "Banking/Payments"
       ]
     },
     {
@@ -1156,6 +947,21 @@
       ]
     },
     {
+      "title": "Company #10 claimed by OBSOFT",
+      "company": "Company #10",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-24T08:31:00+00:00",
+      "summary": "Status: Pending Deadline: 2026-12-26T21:00:00.000Z",
+      "link": "https://www.ransomware.live/",
+      "photo": "",
+      "country": "KR",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Ask HN: Can there ever be too much encryption?",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1171,19 +977,273 @@
       "tags": []
     },
     {
-      "title": "CNC Catastrophe & National Claims claimed by everest",
-      "company": "CNC Catastrophe & National Claims",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-24T00:37:04.399966+00:00",
-      "summary": "[AI generated] N/A I don't have reliable, verified information about a company specifically named \"CNC Catastrophe & National Claims.\" I don't want to fabricate details about its operations, industry specifics, or country of operation, as this could provide inaccurate threat intelligence. If you have additional...",
-      "link": "https://www.ransomware.live/",
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "company": "Game marketplace itch.io",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T13:54:39+00:00",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "photo": "",
       "country": "",
       "records": "",
       "score": 30,
       "tags": []
+    },
+    {
+      "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:56:50+00:00",
+      "summary": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and...",
+      "link": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:30:31+00:00",
+      "summary": "Henry Chandonnet and Madeline Berg report: Allstate’s cyber nightmare started November 18. Over the next several weeks, AI tools tried almost constantly to break into the company’s technology systems, the company’s CEO later said. Rolling system outages disabled customers’ access to their accounts on Allstate’s...",
+      "link": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+      "company": "CloudSEK allegedly",
+      "source": "DataBreaches.net",
+      "category": "Dark Web Claim",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:30:05+00:00",
+      "summary": "IANS reports that a new group known as WhiteArmor launched a cyberattack against cybersecurity firm CloudSEK days after the firm released a report on the hackers. The group’s claims about what they acquired, which have not been confirmed, were posted on their darkweb leak site. At the time of this reporting, that...",
+      "link": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:29:35+00:00",
+      "summary": "From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of...",
+      "link": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:29:14+00:00",
+      "summary": "Sergiu Gatlan reports: Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the...",
+      "link": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "company": "Redis",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T12:09:21+00:00",
+      "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the...",
+      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "W3C’s HTML checker checked hackers into its internal network",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T11:46:38+00:00",
+      "summary": "The World Wide Web Consortium (W3C), which is responsible for developing web standards, is replacing credentials across its infrastructure after hackers exploited a critical vulnerability in its public HTML validator to break into its internal network. “On 19 and 20 December 2026, an attacker gained unauthorized...",
+      "link": "https://www.csoonline.com/article/4264889/w3cs-html-checker-checked-hackers-into-its-internal-network.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/09/4217534-0-10111200-1788351894-Hacker-1.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "PyMilvus release hijacked to target cloud and AI developer credentials",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T11:01:12+00:00",
+      "summary": "A malicious version of PyMilvus, the official Python SDK for Zilliz’s open-source Milvus vector database, put cloud, source code and AI tool credentials at risk after attackers published it through the project’s own release pipeline, security researchers have warned. The compromised release version PyMilvus 3.0.6...",
+      "link": "https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/10/4242724-0-39723600-1793375827-shutterstock_2149502033.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "IKEA Data Breach: Customer Review Data Copied in Third-Party Cyberattack",
+      "company": "IKEA",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T10:46:46+00:00",
+      "summary": "The latest IKEA data breach has exposed personal information belonging to some customers who reviewed the retailer's products. The cyberattack did not hit IKEA's online store. It struck an outside provider that manages customer ratings and reviews. In a notice to IKEA Family members dated December 19, 2026, the...",
+      "link": "https://thecyberexpress.com/ikea-data-breach-customer-reviews/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/IKEA-data-breach.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "Retail/E-commerce"
+      ]
+    },
+    {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "company": "Financial services giant Voya",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T10:40:05+00:00",
+      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T10:00:46+00:00",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still...",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T09:58:27+00:00",
+      "summary": "Two Frenchmen accused of hacking companies under the ShinyHunters name and founding BreachForums have been charged in the US. Adel Zohair El Mainy, 23, of Bolbec, and Rafael Lenoir, 27, of Valdalliere, were indicted by a grand jury in December 2025, and the indictment was unsealed on Monday. Prosecutors say El Mainy...",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "company": "ServiceNow",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T09:34:17+00:00",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "AI is compounding security debt and orgs will pay for it in breaches",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T08:26:49+00:00",
+      "summary": "With LLMs driving record surges in vulnerability disclosures, most organizations have struggled to patch fast enough, resulting in increasing security debt at a time when attackers are beginning to employ autonomous AI frameworks to exploit weaknesses at machine speed. In its 2026 State of Software Security,...",
+      "link": "https://www.csoonline.com/article/4263346/ai-is-compounding-security-debt-and-orgs-will-pay-for-it-in-breaches.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263346-0-86316300-1798014408-towfiqu-barbhuiya-M8z2SwSwpbg-unsplash.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Defending against agentic attacks without replacing your security stack",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T08:08:56+00:00",
+      "summary": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weaknesses...",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T08:06:55+00:00",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The...",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
     },
     {
       "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -1312,21 +1372,6 @@
       ]
     },
     {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T16:32:08+00:00",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -1351,38 +1396,6 @@
       "summary": "In this article A third-party breach exposed Coinbase customers’ ID details Several companies have reported breaches linked to AU10TIX Watch for impersonation and convincing phishing Coinbase is notifying customers that attackers stole identity verification data from AU10TIX, an outside provider it previously used....",
       "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
       "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/11/phishing-scam-protection-icon-0B73D5.svg?w=1024",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-      "company": "Australia",
-      "source": "SecurityWeek",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T13:33:46+00:00",
-      "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Retail/E-commerce"
-      ]
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Dark Web Claim",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T12:17:34+00:00",
-      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 30,
@@ -1601,49 +1614,22 @@
       ]
     },
     {
-      "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
       "company": "See headline",
       "source": "Infosecurity Magazine",
-      "category": "Cyber Incident",
+      "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-12-21T10:10:00+00:00",
-      "summary": "Konami says hackers stole millions of customer registration and shipping records",
-      "link": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
+      "date": "2026-12-10T11:45:00+00:00",
+      "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+      "link": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
       "photo": "",
       "country": "",
       "records": "",
       "score": 30,
-      "tags": []
-    },
-    {
-      "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
-      "company": "ICO",
-      "source": "Infosecurity Magazine",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T09:15:00+00:00",
-      "summary": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
-      "link": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "From privilege creep to cyber breach",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T09:03:18+00:00",
-      "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach. It’s ironic...",
-      "link": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263163-0-98440200-1797843797-DC-Studio_shutterstock_2379921221_16z9.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
+      "tags": [
+        "Banking/Payments",
+        "Ransomware"
+      ]
     },
     {
       "title": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
@@ -1851,40 +1837,6 @@
       ]
     },
     {
-      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmQyOHl5Z0ZfcjFUT2ZfTmpZbFRpVDBXWnVzVV9vODUxTEs3cE5yRmdPU1h0RjR0QTFVdFU3bTNfa182MEl2blh6dGxsc1BPdkdSVkFvalg0UVlkdVNhNzVkVS1wbWI0aTMxWUZrb1hIcUp0ajB6akNmZzNNY2xvVm9ESDJOazVmSlZQT3JZU3N1aVdQdHNMMURxNlRUaDFiZ0ZrYm9SYU1pcFBXZ1JlbkhuNlRzZw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "Nestlé hacked: Company confirms ransomware attack, here is how much hackers are demanding",
-      "company": "Nestlé hacked: Company",
-      "source": "Google News - India Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTA4Q1lUYWhfUnluMHpEcm95U2xQYXlpaUZoMGExSTdHU0hWeU10RFBCOVdVeEU2S2tEWFF6NFFDRm5IZ0xGUGpvcV9GbTdEN09lQVktWGpYMFhuUTJEY0lsVk9pY3dFMTBXQTEtaFhtUEJNR2phUG5NaGhwRzVINjd1eXR4OVlhQXI5bm5kRkd2eHI5RG52U0xsSm9rY0JMejE2Y2Q3UENhMWxPZUFwV1M3Ql9HaHdwVGNKbzJINHJ6T1Q2OUhYalE0cGczbFNEa3ZkWGVZVGlfdGdGQzkwSHZnLXV5Z0p2TzNZeHdXbWRlakRoclJ4SldnTW51Z9IBgwJBVV95cUxPUjBpYlJMZmw0aHRaN2JUMThHMkdJeng0SUpXZ181MDBKS2ZLbzRFelJrRVlsRFJPM2VZNDBiSkxfTHRZRDVNaXdVVllpMU5zYmhocTViLWV5XzFSV1dmeEJMSjVYNjd4SUZaTkIzeG5zek54ZU5hc2FZbmY0ZGpmeE9BTEpKTV9ndHRGWjZ4WG9qQmpPdXBpdVBwa2htbGR0UkdSYVdVMUhYdUlEZ0tGZkZQRm42R0N2aERtTnlDLVJvN1dEZWE5LVNWRHh1YUhqU2t5Ni1QVUdxYktkci1aaUVESi1qbmIxSF9aRVV1RXVTT3duTkhjRWtTMTdMbnBpVEVv?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
       "title": "What 700 hacked European supermarkets reveal about India’s cyber security blind spots",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -1992,6 +1944,66 @@
       "tags": []
     },
     {
+      "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T10:10:00+00:00",
+      "summary": "Konami says hackers stole millions of customer registration and shipping records",
+      "link": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+      "company": "ICO",
+      "source": "Infosecurity Magazine",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T09:15:00+00:00",
+      "summary": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
+      "link": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "From privilege creep to cyber breach",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T09:03:18+00:00",
+      "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach. It’s ironic...",
+      "link": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263163-0-98440200-1797843797-DC-Studio_shutterstock_2379921221_16z9.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-20T21:03:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SzI3aEJZQ0N5Ui1lRVN2azV4QlpHbTdkRlVxUVFVU0lvYzl5eGFweThIY3M0WDlFN0FYaFVYWFBwbHc2Q192NHRSM1UtRS00UmM3a01RQkxBZE5FRmFybUF2ZWcwM0E?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "Australia's Home Affairs department hit by cyberattack amid nationwide hacking spree",
       "company": "Australia's Home Affairs department",
       "source": "Google News - India Breaches",
@@ -2001,21 +2013,6 @@
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWpqSWV4RUtjYm55NmczMlcyaFVTWGlybEpWLVJGX09ZT0VQY3owMmpGSDZSWUhvaVF2eTcyc3lqb3pHenhabjRqSEJibE0ybklIOXY3bS1sek9qME9mdkgyUHhyTWEwNGR6eFdZVGItWFlSSk42eUFkOHRST2gwTkpvelZvM0RkNEQ2dTdCQ0stY1V4ZXUxRzdKWWtoY3JvaFBSM0t1RWFjeGNBcVI5eENtSWluSFpIZURQSXhkVEhHYnVQQnRjNHRJNmNWck5nY25Dbl9n0gHbAUFVX3lxTE5tT3Z0RjA3NkYzV1B3Y0tPZHpmUGVCUk1TTUl4Z0pla2VIYW0ycDBaUXVlNkVDM25hRkYwc0QxQm1WV1JOSHVPOV80RlBaRjY0X2oyd3RmenFkdXhCVTRxVEVlUk5xcE9OVnk4THpUT09adU9TZzFGYXJPZTF3amYtYmhDZVNZT2hya0J0NmpiaE5IRzExeHB5d0Rub2FhdjVCck5ycVFUTkd0UkRNcFNubVhGQVIyaUpmYmlPRl91aldtdDlwZC01S0ZLUkRCWklhaFlLMFJzUTNmYw?oc=5",
       "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Barracuda email gateways are under attack again; this time, attackers can erase the logs",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-18T23:49:24+00:00",
-      "summary": "The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right. Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance. If exploited, it could allow a remote, unauthenticated...",
-      "link": "https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/11/4247162-0-30791500-1794372920-shutterstock_530331409.jpg?quality=50&strip=all",
       "country": "",
       "records": "",
       "score": 20,
@@ -2129,98 +2126,6 @@
       "tags": []
     },
     {
-      "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
-      "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T14:00:00+00:00",
-      "summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
-      "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "company": "See headline",
-      "source": "CISA Advisories",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected:...",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "OFFIS DCMTK",
-      "company": "See headline",
-      "source": "CISA Advisories",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor...",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
-      "company": "See headline",
-      "source": "Malwarebytes Blog",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T11:51:00+00:00",
-      "summary": "In this article A Hostelworld breach exposed travelers’ personal and booking details Scammers are using stolen data to send convincing WhatsApp messages Verify booking requests directly with your hostel Hostelworld, a platform that lists about 16,500 hostels in more than 180 countries, has confirmed a data breach....",
-      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-      "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/11/phishing-scam-protection-icon-0B73D5.svg?w=1024",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "What to do if your email is hacked",
-      "company": "See headline",
-      "source": "ESET WeLiveSecurity",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T08:00:00+00:00",
-      "summary": "Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?",
-      "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
-      "company": "See headline",
-      "source": "Graham Cluley",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T07:27:23+00:00",
-      "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping in AI-generated goth girls. Danny...",
-      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
       "title": "Banks’ data breaches: India in constant state of digital pandemic; new vaccine needed regularly, say experts",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -2320,6 +2225,23 @@
       "score": 20,
       "tags": [
         "India"
+      ]
+    },
+    {
+      "title": "Nestlé hacked: Company confirms ransomware attack, here is how much hackers are demanding",
+      "company": "Nestlé hacked: Company",
+      "source": "Google News - India Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYTA4Q1lUYWhfUnluMHpEcm95U2xQYXlpaUZoMGExSTdHU0hWeU10RFBCOVdVeEU2S2tEWFF6NFFDRm5IZ0xGUGpvcV9GbTdEN09lQVktWGpYMFhuUTJEY0lsVk9pY3dFMTBXQTEtaFhtUEJNR2phUG5NaGhwRzVINjd1eXR4OVlhQXI5bm5kRkd2eHI5RG52U0xsSm9rY0JMejE2Y2Q3UENhMWxPZUFwV1M3Ql9HaHdwVGNKbzJINHJ6T1Q2OUhYalE0cGczbFNEa3ZkWGVZVGlfdGdGQzkwSHZnLXV5Z0p2TzNZeHdXbWRlakRoclJ4SldnTW51Z9IBgwJBVV95cUxPUjBpYlJMZmw0aHRaN2JUMThHMkdJeng0SUpXZ181MDBKS2ZLbzRFelJrRVlsRFJPM2VZNDBiSkxfTHRZRDVNaXdVVllpMU5zYmhocTViLWV5XzFSV1dmeEJMSjVYNjd4SUZaTkIzeG5zek54ZU5hc2FZbmY0ZGpmeE9BTEpKTV9ndHRGWjZ4WG9qQmpPdXBpdVBwa2htbGR0UkdSYVdVMUhYdUlEZ0tGZkZQRm42R0N2aERtTnlDLVJvN1dEZWE5LVNWRHh1YUhqU2t5Ni1QVUdxYktkci1aaUVESi1qbmIxSF9aRVV1RXVTT3duTkhjRWtTMTdMbnBpVEVv?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Ransomware"
       ]
     },
     {
@@ -2457,6 +2379,98 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T14:00:00+00:00",
+      "summary": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
+      "link": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "company": "See headline",
+      "source": "CISA Advisories",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected:...",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "OFFIS DCMTK",
+      "company": "See headline",
+      "source": "CISA Advisories",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor...",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
+      "company": "See headline",
+      "source": "Malwarebytes Blog",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T11:51:00+00:00",
+      "summary": "In this article A Hostelworld breach exposed travelers’ personal and booking details Scammers are using stolen data to send convincing WhatsApp messages Verify booking requests directly with your hostel Hostelworld, a platform that lists about 16,500 hostels in more than 180 countries, has confirmed a data breach....",
+      "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
+      "photo": "https://www.malwarebytes.com/wp-content/uploads/sites/2/2024/11/phishing-scam-protection-icon-0B73D5.svg?w=1024",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "What to do if your email is hacked",
+      "company": "See headline",
+      "source": "ESET WeLiveSecurity",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T08:00:00+00:00",
+      "summary": "Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?",
+      "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "Smashing Security podcast #497: How Tetris and Frogger can slow down an AI hacker",
+      "company": "See headline",
+      "source": "Graham Cluley",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T07:27:23+00:00",
+      "summary": "Researchers hid Tetris, Frogger, and NetHack inside a hacked cloud account and promised the password to any AI hacker who could win. Some agents ignored the data it was sent in to steal and spent hours gaming instead. Meanwhile, scammers are stealing women's videos and swapping in AI-generated goth girls. Danny...",
+      "link": "https://grahamcluley.com/smashing-security-podcast-497/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": [
+        "IT/SaaS"
       ]
     },
     {
@@ -2633,81 +2647,6 @@
       ]
     },
     {
-      "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
-      "company": "See headline",
-      "source": "ESET WeLiveSecurity",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T13:37:53+00:00",
-      "summary": "From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.",
-      "link": "https://www.eset.com/blog/en/research/predictions-2027/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
-      "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T12:45:00+00:00",
-      "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
-      "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T11:20:00+00:00",
-      "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
-      "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T10:51:00+00:00",
-      "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
-      "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Shadow AI: When employees become the IT department",
-      "company": "See headline",
-      "source": "ESET WeLiveSecurity",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T10:00:00+00:00",
-      "summary": "Your next data leak could start with a helpful AI prompt.",
-      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "company": "See headline",
       "source": "Krebs on Security",
@@ -2793,6 +2732,23 @@
       ]
     },
     {
+      "title": "Teenager suspected of leading KillSec ransomware group as law enforcement seizes servers and leak site",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-10-01T07:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTnNvT1lkQW9IbUhmSW01TVBOZE5Ca2llTzE0cktpdEczTm1GMGt3eHJ2OUlWY1M1SFN6V2h6NHB5OTZwN08zNWJudzFRRVFFREYxMDRjZlhuMHdlUTdTQ0xabzlSaGNZQnJQcVBRR0lIZ0daMVR5czFieVM0TXZIWDJac01TRERNOGJzM1U0WXVlZkZvWG1TRjNLcndkd0gtUmZhUUZsTFdqcFhPQ05FZE55U0F5aFhzQXpObVZpNjhPWkFvR01mVnAwN0wxaTNvQ0RpaEpDMGRBREJySFdlNEFha2s2TldmbVBz?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 10,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
       "title": "Using Threat Intelligence to Stop Ransomware Attacks",
       "company": "See headline",
       "source": "Recorded Future",
@@ -2808,6 +2764,81 @@
       "tags": [
         "Ransomware"
       ]
+    },
+    {
+      "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+      "company": "See headline",
+      "source": "ESET WeLiveSecurity",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T13:37:53+00:00",
+      "summary": "From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.",
+      "link": "https://www.eset.com/blog/en/research/predictions-2027/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T12:45:00+00:00",
+      "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price",
+      "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T11:20:00+00:00",
+      "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfb67640466aa7629/6afe1c578275d8830ac0236b/CGM-miodrag_ignjatovic-Getty.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T10:51:00+00:00",
+      "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
+      "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Shadow AI: When employees become the IT department",
+      "company": "See headline",
+      "source": "ESET WeLiveSecurity",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T10:00:00+00:00",
+      "summary": "Your next data leak could start with a helpful AI prompt.",
+      "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
     },
     {
       "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
@@ -3168,23 +3199,6 @@
       "records": "",
       "score": 0,
       "tags": []
-    },
-    {
-      "title": "Teenager suspected of leading KillSec ransomware group",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-10-04T09:40:50+00:00",
-      "summary": "Discussion started by jruohonen.",
-      "link": "https://www.europol.europa.eu/media-press/newsroom/news/teenager-suspected-of-leading-killsec-ransomware-group-law-enforcement-seizes-servers-and-leak-site",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 0,
-      "tags": [
-        "Ransomware"
-      ]
     },
     {
       "title": "ShinyHunters hacks Clop leak site, threatens to extort ransomware gang",
