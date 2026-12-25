@@ -5,7 +5,7 @@
     "Have I Been Pwned: 15 items",
     "DataBreaches.net: 10 items",
     "BleepingComputer: 11 items",
-    "The Hacker News: 14 items",
+    "The Hacker News: 15 items",
     "Krebs on Security: 5 items",
     "SecurityWeek: 3 items",
     "Infosecurity Magazine: 25 items",
@@ -19,7 +19,7 @@
     "GBHackers: 1 items",
     "The Cyber Express: 6 items",
     "ET CISO: 0 items",
-    "Inc42: 2 items",
+    "Inc42: 3 items",
     "YourStory: 0 items",
     "CSO Online: 5 items",
     "Graham Cluley: 11 items",
@@ -34,6 +34,61 @@
     "X search: skipped (set X_BEARER_TOKEN in .env to enable)"
   ],
   "items": [
+    {
+      "title": "After Rs 92 crore Bank of Maharashtra hack, Bank of Baroda faces alleged 5TB data leak",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T04:55:52+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 95,
+      "tags": [
+        "India",
+        "Banking/Payments",
+        "Scale: 5tb"
+      ]
+    },
+    {
+      "title": "Bank of India suspends internet, mobile banking and QR payments after cyberattack attempts: Here’s what t",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T05:13:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNN0tfbExhZFVfbnBXOWQtS014VWVWWnZXekE1S211Z2h3d1Y0NVBlekp5ZXBBeDdGX0NRdG5QTFlFdE4tQ3lGRjlGTklhQjVHVHNiZnNVcXhEeGpsYlpLWUVESWtWSFh6MjFWaGtUemVQdk5BN0hMdHJfUVMtRmN6cWg3dGhweVlWaWh0c0VwVnZmTWkzdS1Sc3NjNmFBX0kwYnptZUkxRm1kNy0xQXdvMjdobWRFRHZhUzVSV21PanZicmk1Qy1EcHk5WEUwUWVrbFIyLWV5UU5QZmFZZEJKdW52MUlDekg5TWpyZjdycGhrRFZQT3lVZzZXaEpIekd1Qk4ydnllWUQtQTdia0ROZWUxaGo0RVctTTZldTQ1N1FsaVRTMWdtaU5admE5VENSaDZoTdIBugJBVV95cUxPeVgta2s4MTkzTzQtTV9PVzlqVTZhX3J3NXU5Yng2SDUxZ08zZVczS2RaRU9xbnBaZmFjaEhQcHlBZllLME9fYjhaNXJFdExnN1BZemxtV2NHUlRFVUVWeVVqSkFkd29CdzVOUGx2UFNjUlJMTFJhb3ltSEgwRjYzVUE5N0FzZFlrTVNkTUo5OFVKb05nZ3plQWwtNE1sdERvb2ZkVElkZWV2LW9obGt4ZFZMdXdDQ05QMEFIeEthT1ZFUUdKa21QbFhBazNOVlpKSng1bFhqUnVkbzNtWDZabEFkdXczcEhoamtBTjQyWnExcGllRTF4bUMwSVZPa3BfR3BKbUZGNV9fTlFadlhxOWhNTHZKZloyWkdjU1VPWlVJbnNvZjBfVHo5bjZab1lYc29JRksxQWtudw?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T03:43:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
     {
       "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
       "company": "See headline",
@@ -53,50 +108,14 @@
       ]
     },
     {
-      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T06:48:46+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 80,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
-      "company": "Bank Of Maharashtra Cyber",
-      "source": "Inc42",
+      "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+      "company": "Singapore Healthcare",
+      "source": "Security Affairs",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-24T06:02:22+00:00",
-      "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared with financial institutions a month earlier. Investigators traced the addresses to China and Hong Kong. They were among those discussed at a November 19 meeting chaired by Deputy National Security...",
-      "link": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
-      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/ai-fraud-featured.png",
-      "country": "",
-      "records": "",
-      "score": 80,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "company": "Singapore healthcare",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T20:35:45+00:00",
-      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-25T01:45:20+00:00",
+      "summary": "Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration. NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information...",
+      "link": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html",
       "photo": "",
       "country": "",
       "records": "",
@@ -125,21 +144,39 @@
       ]
     },
     {
-      "title": "Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards",
+      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026",
       "company": "See headline",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-24T06:34:43+00:00",
-      "summary": "CheckerCCV, a criminal card-checking-as-a-service (CCaaS) platform hosted in Finland, left its entire backend online without a login. Cyble Research and Intelligence Labs (CRIL) found 7,718,281 unique, Luhn-valid payment cards exposed, spanning 9,726 issuers and 210 countries and territories. An unrelated criminal,...",
-      "link": "https://thecyberexpress.com/checkerccv-leak-stolen-payment-cards/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/CheckerCCV.jpg",
+      "date": "2026-12-24T06:48:46+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 70,
       "tags": [
-        "Banking/Payments",
-        "Scale: 7.7 million"
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+      "company": "Bank Of Maharashtra Cyber",
+      "source": "Inc42",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T06:02:22+00:00",
+      "summary": "Some IP addresses used in the cybersecurity breach at Bank of Maharashtra had been flagged by central agencies and shared with financial institutions a month earlier. Investigators traced the addresses to China and Hong Kong. They were among those discussed at a November 19 meeting chaired by Deputy National Security...",
+      "link": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/11/ai-fraud-featured.png",
+      "country": "",
+      "records": "",
+      "score": 70,
+      "tags": [
+        "India",
+        "Banking/Payments"
       ]
     },
     {
@@ -161,38 +198,21 @@
       ]
     },
     {
-      "title": "Man who tipped off police about ganja sales hacked to death in Tamil Nadu's Villupuram",
+      "title": "Unsecured CheckerCCV Backend Exposes 7.7 Million Payment Cards",
       "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-22T07:02:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZmZWYTFKVUtyaEQ4TVBGakdZazVmZko4bVFGLWRkVV9zRVNSbnR1emlIdFNVSGRNXzB6QWJGd2Q3OG9QcVdDQk4wNm15OXE4WHIwcmVxVWpib0o1cU9UbTNuN2c5all6aHFLTzlsOXFTTGZNdldrLXpGamlENmsxaWg5UU50MHNRcXptYzg3QTBOY2NZYXFGdFJ5XzBDRGxuYk9zWlRxRDV4bFAtTHNxQmhsaFM1YlI0cDhWUFlnd3NKWVViSktlUjM0WElMamZQYk9oMXhLemR0S0xPYXUxc1R1SWJnbGhDalczdE41bXlLd9IB9wFBVV95cUxNMmRGUWRZdWRXZ2NSM1dQSGRnVHkwSVRpMENqdGdldF9xSHFWVGpxSy1hb3NpS0g3YTNVTjRJajc2V2J6VXM4dWNKR1MwLVFMcndqckczMzZJemtQRDZLaVR4V3Y4ODFEd0U0djEwYVJWQ0k4el9jVUc3NlJvTFZLQ00zT3Zsc1hGUVRwMW1fTGdpMW5lUFB4NzJ2RDM4RllNc1ZhUVhXNExUUDB0MFVWY2tqd2JMSHJBb19Jck1KbmhldmJ4V0VjS1llbV9pRFR2Q29yaF94Zk9PTVlpR0J1VlRPNjRCaWtUTnAzQmVYR0xOOXJ4aG9r?oc=5",
-      "photo": "",
+      "date": "2026-12-24T06:34:43+00:00",
+      "summary": "CheckerCCV, a criminal card-checking-as-a-service (CCaaS) platform hosted in Finland, left its entire backend online without a login. Cyble Research and Intelligence Labs (CRIL) found 7,718,281 unique, Luhn-valid payment cards exposed, spanning 9,726 issuers and 210 countries and territories. An unrelated criminal,...",
+      "link": "https://thecyberexpress.com/checkerccv-leak-stolen-payment-cards/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/CheckerCCV.jpg",
       "country": "",
       "records": "",
-      "score": 70,
+      "score": 60,
       "tags": [
-        "India",
-        "Government"
-      ]
-    },
-    {
-      "title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
-      "company": "Is your WhatsApp",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T05:59:30+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnBMeV9IQVZwQkNubEJyc3BodmpKTk9tV3RzUlhRZ3hEbjh4MEpTcnppR1VUakhUR1YwYzlTOGttZWI5UlgyWlcwTFpNcnA5WWZOc0tQQkZ1cWtNbm9FbDU3dWcxWGZPTkh3YWhpUnlWREdxbS1ZSjVCck5JbVQ4SVFzUTNndDZsMEluZEVpblJvYk5fUjY0anowd1J1OWNkSHpheTA1NFpBc0s5YmQzMW5yN2xWVzFUZ3RZMjlnUWRIMjl6VzdkYzc5X1ViT0I5RlVXR1dRY05keENCN2g0MDQ4X3hiSi1VblcxSzlCbzjSAfYBQVVfeXFMTkxpOF9rdkpCWnU0cUJZYzRNZlVnOGd0QklOcnZDQVZ6WTdoX3VjenZRWFN4QTVYMEh6TTVJZHdqS0V6UnR1d2hwNFpnUXJMNkJTVDh5YmliVF9pa2hnWXhZVXU5UW5iWk5oRjhpc2ExNXZET0szNnVzNU85ZGEzWFdjV014eWJjSDZ2LVNxdWtURURseF9MNVRnMWtjRDVfeUhMczFYR1lya2lhNmctRUpva2RWeGlINU5zMDY0ODBDY08wWkZKMUd5a0tTMUlGV0JsUFBMTXNTLTVzM215UG5MS1ZDRkZEb09wd0xvSjJmZ244bXh3?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
+        "Banking/Payments",
+        "Scale: 7.7 million"
       ]
     },
     {
@@ -286,21 +306,21 @@
       ]
     },
     {
-      "title": "Bank of Maharashtra's MahaPay platform hacked, 92.5 crore stolen in 1113 transactions - India Today",
-      "company": "Bank of Maharashtra's MahaPay platform",
+      "title": "Man who tipped off police about ganja sales hacked to death in Tamil Nadu's Villupuram",
+      "company": "See headline",
       "source": "Google News - India Breaches",
-      "category": "Data Breach",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-21T12:38:54+00:00",
+      "date": "2026-12-22T07:02:00+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS3A2NjNkdzN2TkZRZndXak1HTnFXbXFjWTFvd2NxTU1lalIweGVxMFFQMDVUQWRLb0ZXRmtkY3poSFpXUFN0MXdXdnVRcC1CX1V1dGV3WjItYnRUMHpCQVVxd2tpYjdrMTZaUmxiaGlIR3RfWlNCajJ4VEZqUlp3UG9HSkVzRDE4bzBmdXFiSEdVM3k2WU04MXpteld0UlBqbXZyelJoVWZyTU5GbUVFTEhaTDlzaUtjVm5FN0hSeG81YVk0N0hrdklHYmJ5Rm1Db0JCWjNvWdIB3AFBVV95cUxQTFo3WGladkttUFoxRTUtSHc5S0tNbV9TUG45R182YmR6bHVZcjk4QWNab1p0OWlwMy1qV1hyemQ3SUNudmV1aWh1YzdMYnJRY0I2YVpXYmtBSGZ4T1FPVzJqeEtiVW43bTIzMlU1Ymp2d0VmcDFzaXRpSTBPdUVkUWcyWmNPc2l4NHhfYW1lb2g2U0tjTHdsalZHS1hqQ044R01CaldGS3hUNEpteElMMUpoWWRXeWRUSjVJUVlVci03Y2xSQzdQLTZlUFJrV1pScE82cUJ5RDIxM1hK?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZmZWYTFKVUtyaEQ4TVBGakdZazVmZko4bVFGLWRkVV9zRVNSbnR1emlIdFNVSGRNXzB6QWJGd2Q3OG9QcVdDQk4wNm15OXE4WHIwcmVxVWpib0o1cU9UbTNuN2c5all6aHFLTzlsOXFTTGZNdldrLXpGamlENmsxaWg5UU50MHNRcXptYzg3QTBOY2NZYXFGdFJ5XzBDRGxuYk9zWlRxRDV4bFAtTHNxQmhsaFM1YlI0cDhWUFlnd3NKWVViSktlUjM0WElMamZQYk9oMXhLemR0S0xPYXUxc1R1SWJnbGhDalczdE41bXlLd9IB9wFBVV95cUxNMmRGUWRZdWRXZ2NSM1dQSGRnVHkwSVRpMENqdGdldF9xSHFWVGpxSy1hb3NpS0g3YTNVTjRJajc2V2J6VXM4dWNKR1MwLVFMcndqckczMzZJemtQRDZLaVR4V3Y4ODFEd0U0djEwYVJWQ0k4el9jVUc3NlJvTFZLQ00zT3Zsc1hGUVRwMW1fTGdpMW5lUFB4NzJ2RDM4RllNc1ZhUVhXNExUUDB0MFVWY2tqd2JMSHJBb19Jck1KbmhldmJ4V0VjS1llbV9pRFR2Q29yaF94Zk9PTVlpR0J1VlRPNjRCaWtUTnAzQmVYR0xOOXJ4aG9r?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 60,
       "tags": [
         "India",
-        "Banking/Payments"
+        "Government"
       ]
     },
     {
@@ -319,6 +339,57 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Hackers Compromise 300+ Payment Pages Across 8 Countries to Steal Credit Card Data",
+      "company": "See headline",
+      "source": "GBHackers",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T05:49:18+00:00",
+      "summary": "Hackers planted a credit card skimmer on more than 300 payment pages across eight countries, targeting portals people use to pay parking fines, utility bills and property taxes. Guardio Labs named the operation PartyLine and linked it to PaperCut. This November 2026 compromise exposed about 80 US newspaper checkouts...",
+      "link": "https://gbhackers.com/hackers-compromise-300-payment-pages/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-9addee3443-Hackers-Compromise-300_-Payment-Pages-Across-8-Countries-to-Steal-Credit-Card-Data-_1_.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T04:41:06+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxU3p6Tmw4bkRxX3FTY0I0VzN3RjRVelJtXy1RMFppTVFIaWpzUUJuOTZ4M3BQeVlBRVc2OEtWY19KWndoVFI5Z29iV2l3SkJNZmRNRG5pV2tPTzhIRzk2dnZhUG40RGQ5LWwteWNVaFN6QTQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+      "company": "See headline",
+      "source": "Inc42",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T01:17:38+00:00",
+      "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a post on LinkedIn, CloudSEK cofounder and CEO Rahul Sasi said that the platform was facing a “massive AI attack campaign” from WhiteArmor after publishing an...",
+      "link": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-35-1.jpg",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
       ]
     },
     {
@@ -425,37 +496,20 @@
       ]
     },
     {
-      "title": "Direwolf Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
+      "title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
+      "company": "Is your WhatsApp",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-24T10:11:07+00:00",
+      "date": "2026-12-24T05:59:30+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4talU4OHlqVER1aDY5aDlOeG8tNmlFVWZod3dITUh3UHhaZE5mQThaelpIVHcxMnEwRWZYYXAwQkdIbHNTd0lUUWJzLU1INHJzX0p6WVZ2TmZOeDhuaEs0eGhGekVUaklJZmRkZXlIT2FKNUVqOGo2U2FR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnBMeV9IQVZwQkNubEJyc3BodmpKTk9tV3RzUlhRZ3hEbjh4MEpTcnppR1VUakhUR1YwYzlTOGttZWI5UlgyWlcwTFpNcnA5WWZOc0tQQkZ1cWtNbm9FbDU3dWcxWGZPTkh3YWhpUnlWREdxbS1ZSjVCck5JbVQ4SVFzUTNndDZsMEluZEVpblJvYk5fUjY0anowd1J1OWNkSHpheTA1NFpBc0s5YmQzMW5yN2xWVzFUZ3RZMjlnUWRIMjl6VzdkYzc5X1ViT0I5RlVXR1dRY05keENCN2g0MDQ4X3hiSi1VblcxSzlCbzjSAfYBQVVfeXFMTkxpOF9rdkpCWnU0cUJZYzRNZlVnOGd0QklOcnZDQVZ6WTdoX3VjenZRWFN4QTVYMEh6TTVJZHdqS0V6UnR1d2hwNFpnUXJMNkJTVDh5YmliVF9pa2hnWXhZVXU5UW5iWk5oRjhpc2ExNXZET0szNnVzNU85ZGEzWFdjV014eWJjSDZ2LVNxdWtURURseF9MNVRnMWtjRDVfeUhMczFYR1lya2lhNmctRUpva2RWeGlINU5zMDY0ODBDY08wWkZKMUd5a0tTMUlGV0JsUFBMTXNTLTVzM215UG5MS1ZDRkZEb09wd0xvSjJmZ244bXh3?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 55,
       "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "Microsoft Finds Agentic AI Attackers Exfiltrated 19.25 Million Financial Records in Minutes",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T06:13:46+00:00",
-      "summary": "Research has exposed how threat actors running Agentic Offensive Frameworks (AOFs) left their servers open to the internet. The exposed work files, configurations, and agent conversations show how operators delegate tasks, what they target, and what the operations cost. One recovered ARTEX task summary describes an...",
-      "link": "https://gbhackers.com/agentic-ai-attack/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261224-6d9b6e8c6a-Agentic-AI-Attack.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Scale: 19.25 million"
+        "India"
       ]
     },
     {
@@ -513,21 +567,20 @@
       ]
     },
     {
-      "title": "N0n (n0n) Ransomware Group: Tactics and Defense",
-      "company": "See headline",
-      "source": "Google News - Breaches",
+      "title": "AAR CORP claimed by Falcon",
+      "company": "AAR CORP",
+      "source": "Ransomware.live (leak-site tracker)",
       "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-18T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dWM2S1JCR2lfd1lMT2huV3hqNkZDVW1jaURDZVlPUHZ6V211OE4tN29SMUZnQWxxNjhQX0RVM3l5cmxudDUzRlZYUzRTWHNHS2VaMkRYQjYtM3JvQVJNSjZUV2tDMUF4WktPUDVPaFJEWmFJ?oc=5",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-24T23:22:22.563245+00:00",
+      "summary": "Aerospace & Defense - (NYSE: AIR) - You have now been given a final deadline to reach out to our Tox. Failure to respond will result in the publication of your data.Consider this your final warning.",
+      "link": "https://www.ransomware.live/",
       "photo": "",
-      "country": "",
+      "country": "US",
       "records": "",
-      "score": 50,
+      "score": 45,
       "tags": [
-        "Government",
-        "Ransomware"
+        "Government"
       ]
     },
     {
@@ -702,6 +755,36 @@
       ]
     },
     {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T06:09:38+00:00",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's...",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T17:04:17+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPck53c1VlN3hRS1ZyVEdxQXgzQWhYQXRxODcwTVZCTVBSSzY4WmtkcnpmVlNuNVo2SjFqVktCVG9aM0pxWUlKSnBvakozR3RCZE9ucHRoX09OZTV2Z2d1OGFlSE5ybGFpM0hxTkxPSHdnLWhvNlhkTnJUVWNJVWxKRm1qbzZBT3NZWjFZZ0x3YU1Kdl9IVGpqeTgxS2ZaSm5ZVk94dVpTRUh1b3M1NkItRllNbXlBb2tHc0J2dWRQNmNiWUZRcEw2YQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "company": "See headline",
       "source": "The Hacker News",
@@ -783,66 +866,6 @@
       ]
     },
     {
-      "title": "2026 IN REVIEW | They ‘got married’, went rogue and hacked computers. Welcome to the world of AI agents",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T04:59:13+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGV0M0gxRTBxQUFxX291ZnNzUjUtUHB6ZTNIZ3VXcWVqYmNrcHFCSGNsWGctZWMyY1MwWlViMzdNZlgwQ292UjBnYXBRNkxZUWNPczZWdlJBN2QtZWlsRkJwOFMtNVIycFRtY2l4SXBjZVpPTzdPR0Nmcklod3VzQkgtTTJ6MENUQmVSQnZRdUFZRmlqYi15UFotVzFuWjRpYTdrSXVEQXM4RURvckJNZDdSUVlXcWlnSmVEaVpjV1lpdlAzbFo2SnpHUkcwb0F5TVE?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "South Korea power company data breach exposes 460 documents, including confidential military blueprints",
-      "company": "South Korea power company",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T04:15:35+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNR1FmdE5id2pEWHZXd1l4R3VQRTNvRVRMdWNHWU45QmxyRHJxa1VMbEl6aXgweFBMbU9EdW9CaDRUNjRzemZjTHRISml5SmJhUDdaNXZ0QzdhOS1JYUJFbzNyU1N1MlhUNjllTnQ3SGc2ZEJXZGwzVndMTEM3NUxrRXNoZDJnQ0JuWHRqS19IQTdmVEdWNFJ0SWhzWUNRV0JzWEZmdjdtYWRSUTNld3BrTHYwZTREWmIxc1dCRjVDRHdubEhKempaWW1wVUZoNC15eHZmY0c0Mm1Pdnp0UE90ZEdheFQzU3VUOHJ3c1JIZ9IB9AFBVV95cUxPcDRCUl9iTjNsZVFuU29BeUp1X05naklmOS1aamdCdWNock9EaGU2YnhpaVFfSUlxN3J4dTdpR3paSnFxQ0RidEJuUHBnVWZkWGRUNGhZV2xpN0Ryb25TYXhwN1A3LUNFSURmdVVFc1RUVUxFbVJiV2s4dW9nWXJRd2RnS1ZsTmZiSHVCUjhwMmU5N2RRa0FtRjEwY25qVTctQWtSQnVpNjFPb05YYS1iR2RJLXRHT2pqN3MzLU1vQlowNkhsMUFTTWg1TWJ2ZnM3eTJmZ2ZuNENlWHM5dlFPVkg1WXdNOWxKOHVQVzN6ZEw3eWtU?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Cloudflare sees 3,000% surge in cyberattack calls in December as AI hacking takes over",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T03:48:22+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVNVbE9jbm1wS0F0OTE3a0tSOFdsRDhrU0lXd01Mc0c1ZEY3SlM3Vy04SXFLMEZTWkxkMFNmVzZPNnZlclNPTUJvTHo0ZS01RldWbFdRVmFiZDgxQV9yUng2Q1RLVkdrVFNBMjJ0TkMtek0xQU1La0dLUFMwMTVnVWNNLWlDVGZNRFVvbHhKTVJtWnhTclVoajZpUkYzdUgwUDJScGRhUDVoMlY4ajJSNElyQVFLQzVETFduRGYyR29Od3hJN3B1TjVkNXFlMXMwQmZlQmFFNjlHY1dfemVEaVZNUmhhUdIB6wFBVV95cUxPZU1BYVM5bkFuTVpxM1RSV2lIcHRYOW5sbWlza0pkVjBJQzBGMGZyZFljYzh3OXpQZTN3b2x2RExhUDRfNTVlUGVuaWxzWXZCcF9HZ09aZWdDMktGMm9OVXVvQUpYUHFKOWNZcHNsUHQyb0NJQW10Yll4M2NLMEM3elNweUFtXzQyVmFXNzZjdXVGVzQ0T3hxbGktVGhneXYzQ2tBbEs5SVpSSHZNdUZzWk14em9pMmI2WmJlM0xUeGxaQUJ1c3B6VnhHbTYtWExVZzcwbEliRU5NdEkxdTMzNFQyb1o3WG41bVRn?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T02:43:51+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWp4LTRIUjNndlVNamxXbFFqTmd4elBqd1BramlYZ25LcV9IdTU2aF9QaW16b3hYRmVsZjJRTnN1NDFYY3ByWUtrdjJTV2xadnpHbUdBa0YwRjhDNlVWaVhWeldSU045YkdrQ2NvYXBHMTd4aVF4U0dOYnczLW52V1RCbEVjWmg4alBGXzhjMmxoaVZHWGNoYzAzX2tqY2RiX2tNbF9MLXJvTGI1QnIyQTFKVHRDZXNJNGRlVzNRSWZubnBnbUZmWllBandVdU5hVFdpMTNhbi1CbHVPTTIzNm9QRHZlZE400gHvAUFVX3lxTE1aZ3Item5lNmZfeUMzTTJWTVNabzJtYjBxT00yaEdXc3lEY3V2Q2s0M3MwcHZCVjN0amRtX21YNUlXMWp1ZjlDNTdqQWZRTVVoWGJkWk1RVml2MEUyLU1NTV9NeHhrbWNoeG1oRlE1Q1JILWk5M3BIZzQyT21HSWs4UW9jUFBmT2dvTW93Mm9nWTJJeVk0M29YZEJnbWk5R0pKbmxLUU5pSzFiMDZXQzB2RnU2NmJEUEFjOVNaRTM1ZWRrcDhlSXQ0ZzhLelJFZ0puNzZjMVd3aU03Yk9OU0plMHV0NXNHcmtTWmJSVVlr?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
       "company": "SBI",
       "source": "Google News - India Breaches",
@@ -861,6 +884,23 @@
       ]
     },
     {
+      "title": "India’s banks battle cyber attacks and online scams",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-13T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 37,
+      "tags": [
+        "India"
+      ]
+    },
+    {
       "title": "A week in security (December 14 – December 20)",
       "company": "See headline",
       "source": "Malwarebytes Blog",
@@ -875,6 +915,23 @@
       "score": 35,
       "tags": [
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "SSC data breach: Commission issues alert amid alleged info leak of 25 million candidates",
+      "company": "SSC",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-18T15:35:01+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHhaSEtSQks2RHY5QjlDdmJBckJOQzB3Z0JOR200MWJaT0FSa3hDVExESl9rLTFDYnc1V2Zab1JMOUdIQzJtRFIzazJxdjZPNE9jRTVTa1BaV2phcDZKX0ZmUVJNUWdBWk81S3RnSlA3UEdzM3lhVDdBUUFkTnBOVkFfaEprekw2ZkxQSlpSYTdIRmg3ckF1TzQtMlpvdFViUHY4eXI1R0EzOGdjQTdjdmE0RDJ5SkxCdWFlcXE3UXVoelBzU19ZcUQyRkZ1VVVGTm8wVEhHdGc2Y1c5alo0ZGMyNllvTWhkS0lXeHJfd9IB9AFBVV95cUxPenJsd3ItODNTVDdWSTMtbW9vdENqV2ZJOVo4cEFLYlkzdmQ1dFIwTWFMVF9iaklsZ1dCa3h6MWstNkVMeUZ1Mlo2ZmhraWV0NE9SUm9aWFh2VEt5QlUyMHc0amVKYnJWblF3RElHOWxmVnpxQVRLTkdnNE5GODd1WkM5UGt4Qk1mVEZtYVhWUkF1QlNSOTRUQXNyRDE2Z2wzZm9wcnlZMnNWUWV5eFNVaGsxLXJZWEgtMk9tU2lHRDdGLW1zTGNlYUtuZGttQTZFanl3T3JEOWpXQmxjSFpZQ2tWX3ZxaTVURFcyMkRqT1V1bms5?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Scale: 25 million"
       ]
     },
     {
@@ -913,22 +970,19 @@
       ]
     },
     {
-      "title": "Cyberattack Hits India’s Largest Bank, Exposes Customer Records",
+      "title": "IKEA customers' data exposed in 'breach' at third-party provider",
       "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-10-20T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkxrd0FBbDVtbFF0WFZ1aE96V21qSGlHcmhoeU0xUVhFOVZFUm8zdWdPNGJRVWNuQTlKemZfNzdMaWsxNjFMYUZDVFlaWWVuZUJrVHpuR1JkS1VaMDZNT2FfYWRPZXFJRVJjbDhZNVZZWjFqak1IZE9ka1ZEREVXTHRNcXltTzBtQUZrY0dyb1lSZmcyc3ljMDRPVXdoTnNIRGctdENadXl1RFNUak1PUVU2UQ?oc=5",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-25T04:34:30+00:00",
+      "summary": "Discussion started by jaboutboul.",
+      "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 35,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
+      "score": 30,
+      "tags": []
     },
     {
       "title": "What to Do After a Data Breach: Protect Yourself from Identity Theft [video]",
@@ -946,23 +1000,6 @@
       "tags": []
     },
     {
-      "title": "DeQueen Public School claimed by interlock",
-      "company": "DeQueen Public School",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-24T18:10:25.692936+00:00",
-      "summary": "DeQueen Public Schools claims to serve the interests of its students. But in reality, it serves only itself. The DeQueen School District was compromised, and student and teacher data was stolen. Those responsible had a peaceful solution that would have preserved student privacy and the district's reputation. But...",
-      "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/dequeenleopards.org",
-      "country": "US",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Education"
-      ]
-    },
-    {
       "title": "Show HN: Token Gobbler, the arcade game where you're an AI",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -971,6 +1008,36 @@
       "date": "2026-12-24T15:59:05+00:00",
       "summary": "I made a casual game where you're an AI eating tokens. You fly through training, data centers, cyberattacks and deployment. Your goal is to reach the Singularity. It's fun and a little satirical. Plus, there's a Holiday Special. Controls are simple, just flying up and down while you collect tokens and dodge hazards....",
       "link": "https://tokengobbler.vercel.app/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "2026 IN REVIEW | They ‘got married’, went rogue and hacked computers. Welcome to the world of AI agents",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T04:59:13+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRGV0M0gxRTBxQUFxX291ZnNzUjUtUHB6ZTNIZ3VXcWVqYmNrcHFCSGNsWGctZWMyY1MwWlViMzdNZlgwQ292UjBnYXBRNkxZUWNPczZWdlJBN2QtZWlsRkJwOFMtNVIycFRtY2l4SXBjZVpPTzdPR0Nmcklod3VzQkgtTTJ6MENUQmVSQnZRdUFZRmlqYi15UFotVzFuWjRpYTdrSXVEQXM4RURvckJNZDdSUVlXcWlnSmVEaVpjV1lpdlAzbFo2SnpHUkcwb0F5TVE?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Cloudflare sees 3,000% surge in cyberattack calls in December as AI hacking takes over",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T03:48:22+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVNVbE9jbm1wS0F0OTE3a0tSOFdsRDhrU0lXd01Mc0c1ZEY3SlM3Vy04SXFLMEZTWkxkMFNmVzZPNnZlclNPTUJvTHo0ZS01RldWbFdRVmFiZDgxQV9yUng2Q1RLVkdrVFNBMjJ0TkMtek0xQU1La0dLUFMwMTVnVWNNLWlDVGZNRFVvbHhKTVJtWnhTclVoajZpUkYzdUgwUDJScGRhUDVoMlY4ajJSNElyQVFLQzVETFduRGYyR29Od3hJN3B1TjVkNXFlMXMwQmZlQmFFNjlHY1dfemVEaVZNUmhhUdIB6wFBVV95cUxPZU1BYVM5bkFuTVpxM1RSV2lIcHRYOW5sbWlza0pkVjBJQzBGMGZyZFljYzh3OXpQZTN3b2x2RExhUDRfNTVlUGVuaWxzWXZCcF9HZ09aZWdDMktGMm9OVXVvQUpYUHFKOWNZcHNsUHQyb0NJQW10Yll4M2NLMEM3elNweUFtXzQyVmFXNzZjdXVGVzQ0T3hxbGktVGhneXYzQ2tBbEs5SVpSSHZNdUZzWk14em9pMmI2WmJlM0xUeGxaQUJ1c3B6VnhHbTYtWExVZzcwbEliRU5NdEkxdTMzNFQyb1o3WG41bVRn?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1401,21 +1468,6 @@
       "tags": []
     },
     {
-      "title": "ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T18:56:55+00:00",
-      "summary": "US prosecutors charge two alleged ShinyHunters members with data theft, extortion and running BreachForums, a major hacking forum. On December 21, US prosecutors put names to two members of ShinyHunters , one of the best-known hacking groups of the past few years. A grand jury indictment unsealed in the US District...",
-      "link": "https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
       "company": "USPS",
       "source": "CyberScoop",
@@ -1508,66 +1560,6 @@
       "tags": []
     },
     {
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T07:33:08+00:00",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael...",
-      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings",
-      "company": "See headline",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T06:40:01+00:00",
-      "summary": "Eurostar data breach notices have reached passengers just as the Christmas travel rush begins . The cross-Channel rail operator says it detected unauthorised activity on a supplier app on 17 December. Names, email addresses and details of trips booked for December, including booking references and seat numbers, may...",
-      "link": "https://thecyberexpress.com/eurostar-data-breach-exposes-traveller-booking/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/Eurostar-data-breach.webp",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist",
-      "company": "See headline",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T06:05:21+00:00",
-      "summary": "Christmas cyber security has a blind spot, and Australia's cyber agency wants organisations to fix it before everyone logs off. Fewer staff and less monitoring over the holidays can leave organisations more exposed, according to the Australian Signals Directorate's Australian Cyber Security Centre (ASD's ACSC)....",
-      "link": "https://thecyberexpress.com/christmas-cyber-security-warning/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/Christmas-cyber-security.webp",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-      "company": "See headline",
-      "source": "Microsoft Security Blog",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T02:00:00+00:00",
-      "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue...",
-      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
-      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
       "company": "See headline",
       "source": "Infosecurity Magazine",
@@ -1600,6 +1592,23 @@
       "score": 30,
       "tags": [
         "Banking/Payments",
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T11:20:00+00:00",
+      "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+      "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
         "Ransomware"
       ]
     },
@@ -1757,23 +1766,6 @@
       ]
     },
     {
-      "title": "Emperador ransomware: What you need to know",
-      "company": "See headline",
-      "source": "Graham Cluley",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-11T07:22:31+00:00",
-      "summary": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog.",
-      "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
       "title": "What 700 hacked European supermarkets reveal about India’s cyber security blind spots",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -1821,21 +1813,6 @@
       "tags": []
     },
     {
-      "title": "Show HN: Chess with Me – Bridging the gap between engine analysis and learning",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-22T16:08:57+00:00",
-      "summary": "What do we have now? Stockfish - good at chess Maia - know what people play Geometry detector - detect tactics on one quiet step Then we mixed it up. Then we got a tactic detector that know whether the move good or bad with popularity(does human play like that). Then still, we don't know how to teach, because it's...",
-      "link": "https://chess-with-me.com/welcome",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "Tell HN: Box.com Support Breach",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1875,6 +1852,66 @@
       "summary": "Discussion started by Brajeshwar.",
       "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
       "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T07:33:08+00:00",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael...",
+      "link": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Hackers Hit Eurostar Supplier Days Before Christmas, Exposing Passenger Bookings",
+      "company": "See headline",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T06:40:01+00:00",
+      "summary": "Eurostar data breach notices have reached passengers just as the Christmas travel rush begins . The cross-Channel rail operator says it detected unauthorised activity on a supplier app on 17 December. Names, email addresses and details of trips booked for December, including booking references and seat numbers, may...",
+      "link": "https://thecyberexpress.com/eurostar-data-breach-exposes-traveller-booking/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/Eurostar-data-breach.webp",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Before You Log Off for Christmas, Australia’s Cyber Agency Has a Checklist",
+      "company": "See headline",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T06:05:21+00:00",
+      "summary": "Christmas cyber security has a blind spot, and Australia's cyber agency wants organisations to fix it before everyone logs off. Fewer staff and less monitoring over the holidays can leave organisations more exposed, according to the Australian Signals Directorate's Australian Cyber Security Centre (ASD's ACSC)....",
+      "link": "https://thecyberexpress.com/christmas-cyber-security-warning/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/Christmas-cyber-security.webp",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+      "company": "See headline",
+      "source": "Microsoft Security Blog",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-22T02:00:00+00:00",
+      "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue...",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
       "country": "",
       "records": "",
       "score": 20,
@@ -2080,23 +2117,6 @@
       ]
     },
     {
-      "title": "Banks’ data breaches: India in constant state of digital pandemic; new vaccine needed regularly, say experts",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-11-14T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOE9DVFpFVzVHR1c4d3JqNzdDcURpUjVTM1dtbUVzeVZyZzc4c3FnVUdjNUVmVXJ4NXpWMjNIMWRfVjFVM3hDS3RwbWZJdjBvQWtsZk9TS0tOY1NfYnE0REtZX3FuSlV6M1NLN2JxVjcwdDliMm1sN2tjNzBEXy1pSUN4RTZYX25DWXZZU0VCNGE3b0dLNGJKd1hWa0Q1aHBudEJZOHRrTWxadlpOdHVVdjVoVUVUT2g2UnZBQmFidHMzQnhGWl9pVTFZeGJydkVMNjZTWXAxRWJQWENkcW10aEFCOEdIbnU0ZEHSAfcBQVVfeXFMTUVFOTY5UUpsNFlRREduSGw3V2tfT2ZyNGYyanZqY0NwUkpkUjYtcGV0X0Eydi04RXRoY29MMVlDQTR6ZWFCVVpDV2NXdHhENjkwbzlBTlN0NFBDaWoxTXlaN2wxb0dPRDItb0RVQWZmOVZWV0R5MXRuX3BpLWRqdkdSOGZsV3dvR0p5V3JMX1V1SWxfTk82Yk5oQllwNVlPYjVqZ0RFaktsRjlqR0tXZVFIOVJJYllFSU5za3FwTHV5Q0lpTVVMQ3RzdENrcTZ2ZWpKOHNLY1JiM1VLQ3Q3T2I4QV9Uc1h2ZmNVaDZudUJ5WlMxZnlnaw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
-      ]
-    },
-    {
       "title": "Car Cybersecurity In India: Can Connected Cars Be Hacked?",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -2131,54 +2151,20 @@
       ]
     },
     {
-      "title": "CoinDCX Hack Today [LIVE] Updates: Was India’s Crypto Exchange Breached Again?",
+      "title": "Emperador ransomware: What you need to know",
       "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
+      "source": "Graham Cluley",
+      "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-10-22T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2ZTTlBfTXJRc0xoV2M2WmhGYmpuV3dvYUU1WmFnUGVTSXNMOHlLNFVpc1RWLXh6M3Z6ZWV2bEQ0bTNiODJaZFdFdEU1bWZ3UHV6QVlKZmJvMnZ0MXRrM0NiOVQtNlZZeWhVRVl5NExEbUFCZ2cwUmRoWExWbzlBVEFpcGZ1c3lJLWYzVlBTU01QSkp4Y3NqM09uRTQ0S2cwTmZTSVAtc2hlZDFGWFpBWi1ONk5OYUxFUGpWdExyWExHeDF0TWQ5bkFZMmx4UQ?oc=5",
+      "date": "2026-12-11T07:22:31+00:00",
+      "summary": "Emperador ransomware has claimed 60+ victims, including a reported $80M Nestlé demand. Learn how its SystemKiller tool works and how to defend your business in my article on the Fortra blog.",
+      "link": "https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 20,
+      "score": 15,
       "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "Data breach: SBI admits exposure of its customer data on the Dark Web",
-      "company": "Data",
-      "source": "Google News - India Breaches",
-      "category": "Dark Web Claim",
-      "confidence": "Confirmed news",
-      "date": "2026-10-21T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNUI2YWRjb0MwZWZGZHFSVVNmaWtidENEWW5lTldibzFxNEpWRHlETWdPUzhRVVNOTjRBR0l3X3Z3eE5pRVNBc25nVEFxUlZIalJ5ZWFURWppa1N1czZHSmFscEdhN01IN2JESi1WcHZQQmJvclhoaGs2WWVVQUFFeW1GOVdMMnZFUUF6WlBnY1EwbW85a09ud2ttM0U2YXRRQzlDQ3NWUnM3MTUxVzlVcXNHbzZNd2FDaGtxMGFVODhGV0ZIcEM4Z1BVc2t0a3c5dHh5S1p5RdIB3gFBVV95cUxNUTJUTXUxNnRHeWd6RGpmcTNrT3FxZzFjQUVOMXFMdzU4Q0JGWWxtbTJPbUx1c0M0YlFwZjRZb3RuZlRoTmhEQ0xaSGVLTThYeGNhUy1GbGNQWmZNNnl1aEtIbm8wWFhZTjVZd1RIcWxhbVVYMk1mWlcyYlQwcjhkRXlFQ1pPY1RQVmlxenpmczV6UkhPcmwybnp0emhnMV9pVV93VUtEM28za09UcUNFUkFobEE1US1jNEV0T3dxQkNvd2VYTmxvTjFQNXFLTVhyajBibWE0OEZQMkQyVXc?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "Data breach reportedly targets India’s Kudankulam nuclear power plant",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-07-16T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOellwQm5kUFUxRkZnckExczZ2Q3otcnoyVUdwellTcWdoQWwyQTNBMVJteDRNc0lGcHJXb1pFNTh4ZDlSOU0yMFVyeDFOQTRMelpUcHNpSGNabkZvd210eWVpYll1RUVJY3Y4QkI3UFJTaDRoYzNTaXRFT2x6SGQ3V0ROeTNlRmNLS2h4dDNWRWxsS2ItZ1QzQWg4ckQ1WTdVdjdoOWpPYmhraThtc3fSAbMBQVVfeXFMTTB4UzdhcG5jRnRNbHo4NUpqbExtN1RmZExEYXZScVpZeFhqaDhLUFIxVU9xN2l3T0ZrZTNnVTRLcmJaZDdCYm4yVU9FY1dBNkh6X2JuTE1pbTk5Y0o3UzBiQ3hESFNLODJmeVcwR1dzVE9QMHotVVVZcFloeDRab3FxaTRNMkhmNndCQnR5cm9DaE5VVmhEek94Ml9ic2hWVmhJMHJBdUpFNlE4VS1RbS13M0k?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
+        "Ransomware"
       ]
     },
     {
@@ -2191,6 +2177,23 @@
       "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
+      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmQyOHl5Z0ZfcjFUT2ZfTmpZbFRpVDBXWnVzVV9vODUxTEs3cE5yRmdPU1h0RjR0QTFVdFU3bTNfa182MEl2blh6dGxsc1BPdkdSVkFvalg0UVlkdVNhNzVkVS1wbWI0aTMxWUZrb1hIcUp0ajB6akNmZzNNY2xvVm9ESDJOazVmSlZQT3JZU3N1aVdQdHNMMURxNlRUaDFiZ0ZrYm9SYU1pcFBXZ1JlbkhuNlRzZw?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 15,
@@ -2298,6 +2301,23 @@
       "score": 15,
       "tags": [
         "Ransomware"
+      ]
+    },
+    {
+      "title": "New Balance hacked, data of 3.7 million users exposed",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-11-30T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmdQSEpBcmR6RTBpZ3UxdTl0Z1IxOGVCd0Y3dWp5b2ZGeHBUbjNtUHBiSldMY1M0VjlxdVRxQVN3UGFGdVBmeVhtVWUxVVcybE1SY1NkNVRoQjFjY1hwVEFEYTlMRGpKZEtPWUsycG5VSHVmbWFYajdWS2dEYm1MU1N3NEh2TkJObWFSQXhUcjZBNUFpZW02RENyNG1xSXNHMnlWcE5IYjFRSXdlNFBaYTdxV1hnY3BSM1HSAb8BQVVfeXFMUGwwQ0dLb2g4dFJiakNfY1VCWVNhbk5faDNjQXpMdk5Tai1Renc2NWwxd3Znc0V5aExSOThwc3lYdE5JUVFmbEdyVHBSQmdvSDNuYWdOd3FsVHczeWo2VDhHVU9wVG9CUzM4dHRZZlZDU2dZTHdUa3lvZ0FKN0dSWU9zdktRMU1tdlIySnZSMlhmUlVBQnA1dkpUdldpSUFVXzB5eEtmZVUwS0JoVTBTa2c1QklmYjJEeWY1a2M2T1k?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Scale: 3.7 million"
       ]
     },
     {
@@ -2623,6 +2643,21 @@
       "summary": "Introduction Lateral movement is a MITRE ATT&CK tactic ( TA0008 ) where attackers move between compromised systems within the same network. At this stage, the attackers already have a valid compromised account, which they use to access other, potentially more interesting hosts in the victim’s infrastructure. To stay...",
       "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
       "photo": "https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2026/12/10123440/lateral-movement-with-ml-featured-image-990x400.jpg",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "A foreign adversary hacked two internal networks used by US Cyber Command, NBC reports; the extent of dis",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQlRBQkJOeHBOazRLbUZmZzZBYmx6b1BYRXNOQXRTRklkc3NTYXdxZkZFQXJJY1BBNFdmOV9ZOGdySml4U1lKM2gybm9sUHJ2bjhwYXhKeU5vN0ZPR2dkUVZzYXFqV3lJTWQ3QnNvbUdTQlc0UC1sVnJDblN6TmpmRlFMMnE2dDd4ZUt2S2ZpRUxBeFpybEVRY19rMjg4NlNZMG5RWm9oZ2pFSElTcy1mNi1aQkUwaThTdV9MeDgwVENQeXdWblZDNHNqNkgxMVI5N216cTI4clZoZmNqcy1hcTk3M2RUdTU1VVpCdkVtLWdHQTdwM3AycTU3cS04ZmFiX2dRTTg0eTNpVEhZZmJQaDVUSUpUUkxlcklGNkpFTEJFZXdYWUFISXozT1JPcWF6ZFlMeUh3T3pFUXQtazRqVVRYaHI1ZXBSTEtEMU51RkN3RGROU3ZsbTRmN0xncUJGOWdTZHBkWWFaaHPSAfACQVVfeXFMT0hNQm5WaHJsWmxCb3RwYXlCR0FuV3RJOVkxbllxYUVQQUppWE1sUHZSam1MZGZwRTh6Ymx2YU5iM2pkNFE5UTZzN2VmOVByLXo0RHo2V1hyR3RfT1ljeW03djlaS29WV1FJUHhXRmVOZU9BUlI2cTJFM2VnRmM3WnFMejduVEpSOHJTZnpkcXJZZ3I3R2dfbGx3cU1Ndmo0Y2U5ckJFazQ0ZW5YbnV3VWNIX0RFcU91bE12QVpOcEp3VldqWWR6R1NZcDMxbW5wd1Rtb000RGc5bFJJdXpjbWstN0J2RXlkODhWdW5kS0VfUVJiNk1lVnRNSVhNOTVac1RldTJUX0E4ZEJRaHdNd2N2R1ZDRG5DRXVKaWxGOEkxSHVLdUNGSzZyMmxmeGk2UV83VTVFY29xamNWaVdka3dqVFNyLTFWa19rdllpN1U1bHVVVEI1VkMwRkQwYWxfNkU0NndCNE5YQlpxVHFLaVQ?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 12,
@@ -3029,21 +3064,6 @@
       "summary": "The new space race isn't just rockets and lunar bases. From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat. As Earth’s orbit fills with satellites and possibly even AI data centers, securing space matters as much as...",
       "link": "https://www.recordedfuture.com/blog/cyber-threats-space-race",
       "photo": "https://www.recordedfuture.com/media_10e5c4dffc6e0ad285085fcda9119bc58403d4edd.png?width=750&format=png&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 0,
-      "tags": []
-    },
-    {
-      "title": "FBI's criminal database hacked in another cyberattack targeting the agency: Report",
-      "company": "FBI's criminal database",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-11-21T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVkh2MmdjeHVINWtnMzktOVBwcmRUU3lNWGN0NEc0ZmY2M3dTeDZ6OUNBelVKWFdZem9nVzZSSHJqNndrcWJqR2ZGTTRCNy1VT3F3dlh5clhsYXZnZWhuRWlRRHZRSFB2OXMzZEQ4NHNidlhDRVduUm0wZ2ExUG5nOEdSY3FCY3FjSUpPeC1Tbm52bkQ4b1A1eWFmbGNsTG1jTFFlNGRQbURVWlB2VUFzQnBFdzJGeTdaZ2x3eWpELWdHZ3ZHWGJfOG1WcVVSMXNoOXBFdXozSlY5NGd5UEk0VjJiQ2VicXRGeElxdHMyc2g0a2dfSV9fZlFIYTZsemZIQmfSAYcCQVVfeXFMT0ZOUXA1LVhzM09vSkZpbl82OEs3Y0lFYkxINlBnSjU0T0dfM25uM0pOWi1OWjUzeXNDWmtzYlhSbEZKR21URUxHQ1l5c1phR1hRbnhPRlBmOUNyWVVYQnI1VndCdTEwdGFySWdpRWJuWmdCNE5pb2NtVm03Smlhb1F5dFp3bkw1MldxVTJXZy01UG9GdUZMLXRZWFFrdWYtVkdkV3kwZE00eW1PeXd6d3NibElxd1FrWWpVREZlZDNyc3poc01BZkJWZVpNSFFkNnRad1F4VXltbjVQWWNKOXdDb3ZvN0ttWjRreFVtalRfYS1mZUNlWUM2aG9mQkVtODJvYjJGUEE?oc=5",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 0,
