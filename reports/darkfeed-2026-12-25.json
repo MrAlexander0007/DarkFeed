@@ -21,7 +21,7 @@
     "ET CISO: 0 items",
     "Inc42: 2 items",
     "YourStory: 0 items",
-    "CSO Online: 6 items",
+    "CSO Online: 5 items",
     "Graham Cluley: 11 items",
     "Malwarebytes Blog: 7 items",
     "ESET WeLiveSecurity: 10 items",
@@ -89,6 +89,24 @@
       ]
     },
     {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "company": "Singapore healthcare",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T20:35:45+00:00",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 70,
+      "tags": [
+        "Healthcare",
+        "Scale: 1.1 million"
+      ]
+    },
+    {
       "title": "Singapore Health Group Investigates Cyberattack",
       "company": "See headline",
       "source": "DataBreaches.net",
@@ -122,24 +140,6 @@
       "tags": [
         "Banking/Payments",
         "Scale: 7.7 million"
-      ]
-    },
-    {
-      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-      "company": "See headline",
-      "source": "The Record",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T21:25:00+00:00",
-      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-      "photo": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "Banking/Payments",
-        "Scale: 5 million"
       ]
     },
     {
@@ -193,6 +193,24 @@
       "score": 65,
       "tags": [
         "India"
+      ]
+    },
+    {
+      "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "company": "See headline",
+      "source": "The Record",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T21:25:00+00:00",
+      "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+      "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "photo": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg",
+      "country": "",
+      "records": "",
+      "score": 60,
+      "tags": [
+        "Banking/Payments",
+        "Scale: 5 million"
       ]
     },
     {
@@ -441,40 +459,6 @@
       ]
     },
     {
-      "title": "Fnac, Back Market, Salt: their insurance specialist targeted by a leak of 450,000 records",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T02:07:57+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcHE0emRkZ2dDRURUVE9DcktwWWZyNmFHcTJ3WXI5MFFVX01UeW1KLUxxeEx0VmF5bHdZMXYxS2hYamdzS0Fqb3E0dGNzUXdTRXdxdU9uLXZSTW9Mc2YtVHFoRGx5cHZZN21RUGJWOURDY0k4X19iZXZQSGJFTTFoaDFBUUFEMXc?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "company": "Casio",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T20:56:29+00:00",
-      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Scale: 1.35 million"
-      ]
-    },
-    {
       "title": "Quest Diagnostics breach: 2.45 million patients notified",
       "company": "Quest Diagnostics",
       "source": "Malwarebytes Blog",
@@ -544,6 +528,23 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "company": "Casio",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T20:56:29+00:00",
+      "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Scale: 1.35 million"
       ]
     },
     {
@@ -930,6 +931,38 @@
       ]
     },
     {
+      "title": "What to Do After a Data Breach: Protect Yourself from Identity Theft [video]",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-24T21:35:20+00:00",
+      "summary": "Discussion started by mooreds.",
+      "link": "https://www.youtube.com/watch?v=WnO2zuqa6ew",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "DeQueen Public School claimed by interlock",
+      "company": "DeQueen Public School",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-24T18:10:25.692936+00:00",
+      "summary": "DeQueen Public Schools claims to serve the interests of its students. But in reality, it serves only itself. The DeQueen School District was compromised, and student and teacher data was stolen. Those responsible had a peaceful solution that would have preserved student privacy and the district's reputation. But...",
+      "link": "https://www.ransomware.live/",
+      "photo": "https://logo.clearbit.com/dequeenleopards.org",
+      "country": "US",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "Education"
+      ]
+    },
+    {
       "title": "Show HN: Token Gobbler, the arcade game where you're an AI",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -938,36 +971,6 @@
       "date": "2026-12-24T15:59:05+00:00",
       "summary": "I made a casual game where you're an AI eating tokens. You fly through training, data centers, cyberattacks and deployment. Your goal is to reach the Singularity. It's fun and a little satirical. Plus, there's a Holiday Special. Controls are simple, just flying up and down while you collect tokens and dodge hazards....",
       "link": "https://tokengobbler.vercel.app/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "GKSS Limited claimed by interlock",
-      "company": "GKSS Limited",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-24T15:10:15.737093+00:00",
-      "summary": "Despite its excellent reputation in the community prior to the incident, the management of GKSS Limited chose to disregard cybersecurity measures and acted negligently in protecting the personal data of customers, employees, and suppliers. As a result, the personal data of customers, employees, and suppliers was......",
-      "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/oseyo.co.uk",
-      "country": "GB",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Ask HN: Can there ever be too much encryption?",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-24T00:38:50+00:00",
-      "summary": "I'm hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don't want to be responsible for a data breach. The data includes account numbers but no login names or...",
-      "link": "https://news.ycombinator.com/item?id=51031290",
       "photo": "",
       "country": "",
       "records": "",
@@ -1383,23 +1386,6 @@
       ]
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-22T21:25:12+00:00",
-      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
       "company": "See headline",
       "source": "CyberScoop",
@@ -1576,36 +1562,6 @@
       "summary": "Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue...",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
       "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-1.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-      "company": "See headline",
-      "source": "Krebs on Security",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T23:05:56+00:00",
-      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was...",
-      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/trihash-yurosh.png",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T21:48:37+00:00",
-      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale",
       "country": "",
       "records": "",
       "score": 30,
@@ -1835,6 +1791,21 @@
       ]
     },
     {
+      "title": "Ask HN: Can there ever be too much encryption?",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Cyber Incident",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-24T00:38:50+00:00",
+      "summary": "I'm hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don't want to be responsible for a data breach. The data includes account numbers but no login names or...",
+      "link": "https://news.ycombinator.com/item?id=51031290",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "HMRC defends decision not to inform 8.5M people of data breach",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1910,15 +1881,30 @@
       "tags": []
     },
     {
-      "title": "Ask HN: Has anyone heard about the data breach at UQ?",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "company": "See headline",
-      "source": "Hacker News (forum)",
+      "source": "Krebs on Security",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T23:05:56+00:00",
+      "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters , a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was...",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/trihash-yurosh.png",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "company": "See headline",
+      "source": "Dark Reading",
       "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-22T05:11:22+00:00",
-      "summary": "Has anyone here heard anything about this? How reliable are these kinds of claims in general?",
-      "link": "https://news.ycombinator.com/item?id=51002066",
-      "photo": "",
+      "confidence": "Confirmed news",
+      "date": "2026-12-21T21:48:37+00:00",
+      "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=720&quality=80&disable=upscale",
       "country": "",
       "records": "",
       "score": 20,
@@ -2017,21 +2003,6 @@
       "tags": []
     },
     {
-      "title": "From privilege creep to cyber breach",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-21T09:03:18+00:00",
-      "summary": "When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach. It’s ironic...",
-      "link": "https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/12/4263163-0-98440200-1797843797-DC-Studio_shutterstock_2379921221_16z9.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "Australia's Home Affairs department hit by cyberattack amid nationwide hacking spree",
       "company": "Australia's Home Affairs department",
       "source": "Google News - India Breaches",
@@ -2107,51 +2078,6 @@
       "tags": [
         "IT/SaaS"
       ]
-    },
-    {
-      "title": "How to Build a Threat Actor Profile for Your Organization",
-      "company": "See headline",
-      "source": "Recorded Future",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-18T00:00:00+00:00",
-      "summary": "Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how? Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of...",
-      "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
-      "photo": "https://www.recordedfuture.com/blog/media_17daf9c77d16386eb682e0f24cd55c2a58e37aa59.png?width=1200&format=pjpg&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "company": "Abbott Suffers 14M+",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T22:35:32+00:00",
-      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T21:30:07+00:00",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
     },
     {
       "title": "Banks’ data breaches: India in constant state of digital pandemic; new vaccine needed regularly, say experts",
@@ -2375,23 +2301,6 @@
       ]
     },
     {
-      "title": "New Balance hacked, data of 3.7 million users exposed",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-11-30T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmdQSEpBcmR6RTBpZ3UxdTl0Z1IxOGVCd0Y3dWp5b2ZGeHBUbjNtUHBiSldMY1M0VjlxdVRxQVN3UGFGdVBmeVhtVWUxVVcybE1SY1NkNVRoQjFjY1hwVEFEYTlMRGpKZEtPWUsycG5VSHVmbWFYajdWS2dEYm1MU1N3NEh2TkJObWFSQXhUcjZBNUFpZW02RENyNG1xSXNHMnlWcE5IYjFRSXdlNFBaYTdxV1hnY3BSM1HSAb8BQVVfeXFMUGwwQ0dLb2g4dFJiakNfY1VCWVNhbk5faDNjQXpMdk5Tai1Renc2NWwxd3Znc0V5aExSOThwc3lYdE5JUVFmbEdyVHBSQmdvSDNuYWdOd3FsVHczeWo2VDhHVU9wVG9CUzM4dHRZZlZDU2dZTHdUa3lvZ0FKN0dSWU9zdktRMU1tdlIySnZSMlhmUlVBQnA1dkpUdldpSUFVXzB5eEtmZVUwS0JoVTBTa2c1QklmYjJEeWY1a2M2T1k?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 15,
-      "tags": [
-        "Scale: 3.7 million"
-      ]
-    },
-    {
       "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
       "company": "See headline",
       "source": "Recorded Future",
@@ -2425,6 +2334,51 @@
         "Government",
         "Ransomware"
       ]
+    },
+    {
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "company": "See headline",
+      "source": "Recorded Future",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-18T00:00:00+00:00",
+      "summary": "Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how? Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of...",
+      "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "photo": "https://www.recordedfuture.com/blog/media_17daf9c77d16386eb682e0f24cd55c2a58e37aa59.png?width=1200&format=pjpg&optimize=medium",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "company": "Abbott Suffers 14M+",
+      "source": "Dark Reading",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T22:35:32+00:00",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T21:30:07+00:00",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
     },
     {
       "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
@@ -2939,6 +2893,21 @@
       "date": "2026-12-08T14:30:00+00:00",
       "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed",
       "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "JPMorgan investigating alleged data breach, finds no evidence of leak",
+      "company": "JPMorgan investigating alleged",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-08T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5",
       "photo": "",
       "country": "",
       "records": "",
