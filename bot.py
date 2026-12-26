@@ -808,20 +808,31 @@ def save_seen(keys: set):
 def tg(method: str, payload: dict) -> dict:
     if not BOT_TOKEN:
         raise RuntimeError("TELEGRAM_BOT_TOKEN missing in .env")
-    req = urllib.request.Request(
-        f"https://api.telegram.org/bot{BOT_TOKEN}/{method}",
-        data=json.dumps(payload).encode(),
-        headers={"Content-Type": "application/json", "User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=35) as r:
-            return json.loads(r.read().decode())
-    except urllib.error.HTTPError as e:
-        # Surface Telegram's own error description (never the token)
+    data = json.dumps(payload).encode()
+    last_err = None
+    for attempt in range(4):
+        req = urllib.request.Request(
+            f"https://api.telegram.org/bot{BOT_TOKEN}/{method}",
+            data=data,
+            headers={"Content-Type": "application/json", "User-Agent": UA})
         try:
-            detail = json.loads(e.read().decode()).get("description", "")
-        except Exception:
-            detail = ""
-        raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
+            with urllib.request.urlopen(req, timeout=35) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            # Surface Telegram's own error description (never the token)
+            try:
+                detail = json.loads(e.read().decode()).get("description", "")
+            except Exception:
+                detail = ""
+            if e.code not in (429, 500, 502, 503, 504):
+                raise RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip()) from None
+            last_err = RuntimeError(f"Telegram {method} failed: HTTP {e.code} {detail}".strip())
+        except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
+            # Transient runner network errors (reset/unreachable) - retry
+            last_err = e
+        if attempt < 3:
+            time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"Telegram {method} failed after retries: {last_err}") from None
 
 
 def tg_send(chat_id, text: str, parse_html: bool = False):
@@ -977,15 +988,23 @@ def run_alerts(limit: int = 10, min_score: int = 45) -> int:
         print()
 
     if BOT_TOKEN and (CHAT_ID or CHANNEL_ID):
+        sent = failed = 0
+        targets = [c for c in (CHAT_ID, CHANNEL_ID) if c]
         if CHAT_ID:
-            tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
-                             "Attacker/social claims are unverified.")
+            try:
+                tg_send(CHAT_ID, f"🚨 DarkFeed hourly alert - {len(fresh)} new item(s)\n"
+                                 "Attacker/social claims are unverified.")
+            except Exception as e:
+                print(f"[alerts] header send failed: {e}")
         for n, it in enumerate(fresh, 1):
-            if CHAT_ID:
-                tg_send_item(CHAT_ID, it, n)
-            if CHANNEL_ID:
-                tg_send_item(CHANNEL_ID, it, n)
-        print("[alerts] sent to Telegram")
+            for chat in targets:
+                try:
+                    tg_send_item(chat, it, n)
+                    sent += 1
+                except Exception as e:
+                    failed += 1
+                    print(f"[alerts] send failed for item {n}: {e}")
+        print(f"[alerts] sent to Telegram: {sent} ok, {failed} failed")
     else:
         print("[alerts] Telegram not configured - report-only")
     return len(fresh)
