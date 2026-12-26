@@ -15,11 +15,11 @@
     "CISA Advisories: 2 items",
     "The Record: 3 items",
     "CyberScoop: 3 items",
-    "Security Affairs: 6 items",
+    "Security Affairs: 5 items",
     "GBHackers: 7 items",
     "The Cyber Express: 7 items",
     "ET CISO: 0 items",
-    "Inc42: 3 items",
+    "Inc42: 2 items",
     "YourStory: 1 items",
     "CSO Online: 5 items",
     "Graham Cluley: 11 items",
@@ -87,59 +87,6 @@
       "tags": [
         "India",
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Bank of India suspends internet, mobile banking and QR payments after cyberattack attempts: Here’s what t",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T05:13:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNN0tfbExhZFVfbnBXOWQtS014VWVWWnZXekE1S211Z2h3d1Y0NVBlekp5ZXBBeDdGX0NRdG5QTFlFdE4tQ3lGRjlGTklhQjVHVHNiZnNVcXhEeGpsYlpLWUVESWtWSFh6MjFWaGtUemVQdk5BN0hMdHJfUVMtRmN6cWg3dGhweVlWaWh0c0VwVnZmTWkzdS1Sc3NjNmFBX0kwYnptZUkxRm1kNy0xQXdvMjdobWRFRHZhUzVSV21PanZicmk1Qy1EcHk5WEUwUWVrbFIyLWV5UU5QZmFZZEJKdW52MUlDekg5TWpyZjdycGhrRFZQT3lVZzZXaEpIekd1Qk4ydnllWUQtQTdia0ROZWUxaGo0RVctTTZldTQ1N1FsaVRTMWdtaU5admE5VENSaDZoTdIBugJBVV95cUxPeVgta2s4MTkzTzQtTV9PVzlqVTZhX3J3NXU5Yng2SDUxZ08zZVczS2RaRU9xbnBaZmFjaEhQcHlBZllLME9fYjhaNXJFdExnN1BZemxtV2NHUlRFVUVWeVVqSkFkd29CdzVOUGx2UFNjUlJMTFJhb3ltSEgwRjYzVUE5N0FzZFlrTVNkTUo5OFVKb05nZ3plQWwtNE1sdERvb2ZkVElkZWV2LW9obGt4ZFZMdXdDQ05QMEFIeEthT1ZFUUdKa21QbFhBazNOVlpKSng1bFhqUnVkbzNtWDZabEFkdXczcEhoamtBTjQyWnExcGllRTF4bUMwSVZPa3BfR3BKbUZGNV9fTlFadlhxOWhNTHZKZloyWkdjU1VPWlVJbnNvZjBfVHo5bjZab1lYc29JRksxQWtudw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
-      "company": "See headline",
-      "source": "Inc42",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T13:46:56+00:00",
-      "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain customer accounts. In a filing today, the Thrissur-based bank said its assessment indicated that the transactions may have resulted from a cyber incident. CSB Bank has...",
-      "link": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
-      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/Cyberattack-ft-1.png",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "All India Architects Website hacked by XrosFerZ (XrosFerZ Hacking Unit)",
-      "company": "All India Architects",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T22:36:47+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjA0bXI1X3I5LWtabjJzSk9GSmhUamdzNXlTa1FCdnBhTTBmY05CeV9uZUN0cWhsOTdUUU9LMU16QjZmbzBsc3J6bzhTTWJzNWlzUVRDODlFeDFEd0hPUmsyMXI4TGxfRFBNcklyOFREUkx4MEFtNDVNZDR3TExxX1I3RGFPbUo2c1FxenR4Z3A?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
       ]
     },
     {
@@ -233,6 +180,57 @@
       ]
     },
     {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "company": "Orlando Health",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T16:49:38+00:00",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Healthcare"
+      ]
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "company": "See headline",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T15:32:34+00:00",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Scale: 80 million"
+      ]
+    },
+    {
+      "title": "A Christmas card hacked an iPhone 18 Pro over AirDrop, and Apple's iOS 27.3.1 fix does not stop every att",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T13:12:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZVdtT3doSGYyWFlkXzM0YWV0WGYzLXZnbnF1S2Z2VEdNSTc3b0dNMUJqNzE3MXgwMUtDTlNORWxBcmxTbWM3eU95Smg1M25ZZWN0Z3Z0dE9pbHdSNjlWajJKQlJ1b2tFNUJRbG9GNW1FMnZaVWRrZmlybFB1dUxva2loQm9mcURQWjdKN3BlM1lqMkZsdnBHQkpjY1BaTmlnNkQ0R01PRHp0cjV1Ty01MmZoaThDaW5GSEU5R2FMV25XclNMRDVhN21ibVd1d2FjRkg3c3VQYkFUX2xyLVh5U01wV1hRUVlrZXNxaFdxR0pGNlZQOVRxVWFxUFc2TEpyYllZR18yWWJucTBOd3RmZzhoclBHZWdmVndYUC1BbGFET1VRTzdaZkNaTWNTa1NyUVpPWkZaaUFucmVWa0hIUDJBWFFKMjhVOVVn0gHQAkFVX3lxTE1icV93MmFydFkxaThfcTF1cGVhSjc0YXNYS1AxZG5aUnQzU2ptSzdCWjZhZWRINlVDTE82M0ZTOGFqTU5yakV2VUstcl9SV3JsU0k0eU5XLW1HUFlFTmNNakFYUXRpdjJZVlRyaVZsaW9yUzV1aF8xRTlueUFuWVJtd0tvNktiVXFNODhwOGFEZ0RQNjRPeGFHQ05UOFJnaHhCRVFxVGY3c3o4WGVyZFpOU2ZMMGJ4QTJHWEtOWjFWMTZ0UnZaOXZTNE1XdDJXR21IXzlsXzBTOEhMektKSFhxR3A4NEJWeWdYR3Fyb3FLRzhJSWYxRy1zTnVMWEE1UUZJTGhueVEwTkhQNjJEeE5wMGZaYjdKSTZRS3RDdnd5OEdlZDEtOGdONWtCTmFoUURfSEdfNlNSTlRPUW1pSTZmQV9PMWlFLU5DVHJKemhqWQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "company": "Nexi",
       "source": "The Hacker News",
@@ -247,23 +245,6 @@
       "score": 55,
       "tags": [
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "arkade.in claimed by blackout",
-      "company": "arkade.in",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-26T08:46:38.624383+00:00",
-      "summary": "Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC Website: arkade.in.",
-      "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/arkade.in",
-      "country": "IN",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "India"
       ]
     },
     {
@@ -318,75 +299,6 @@
       ]
     },
     {
-      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
-      "company": "Nexi",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T17:35:40+00:00",
-      "summary": "Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected. Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group...",
-      "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-      "company": "Seoul National University Hospital payment agency",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T15:39:06+00:00",
-      "summary": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the...",
-      "link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-      "company": "See headline",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T13:56:59+00:00",
-      "summary": "From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX...",
-      "link": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
-      "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
-      "company": "KFC Japan",
-      "source": "GBHackers",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T13:48:49+00:00",
-      "summary": "KFC Japan is investigating a potential data breach involving up to 17.45 million app members after an unauthorized third party accessed a cloud analytics service operated by an external vendor. The figure represents the number of members whose information is under review, not a confirmed count of people whose data...",
-      "link": "https://gbhackers.com/kfc-japan-data-breach/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-5b21b88f08-KFC-Japan-Data-Breach.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "IT/SaaS",
-        "Scale: 17.45 million"
-      ]
-    },
-    {
       "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
       "company": "India's Banks Under",
       "source": "Google News - India Breaches",
@@ -436,6 +348,75 @@
       "tags": [
         "Banking/Payments",
         "Scale: 2.45 million"
+      ]
+    },
+    {
+      "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+      "company": "Nexi",
+      "source": "Security Affairs",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T17:35:40+00:00",
+      "summary": "Nexi confirms a breach exposed payment card details, including some CVVs, but says only a small fraction of cards were affected. Nexi has confirmed that attackers gained unauthorized access to one of its systems and stole payment transaction data, including details linked to payment cards. The Italian payments group...",
+      "link": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+      "company": "Seoul National University Hospital payment agency",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T15:39:06+00:00",
+      "summary": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the...",
+      "link": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T13:56:59+00:00",
+      "summary": "From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX...",
+      "link": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Government"
+      ]
+    },
+    {
+      "title": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
+      "company": "KFC Japan",
+      "source": "GBHackers",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T13:48:49+00:00",
+      "summary": "KFC Japan is investigating a potential data breach involving up to 17.45 million app members after an unauthorized third party accessed a cloud analytics service operated by an external vendor. The figure represents the number of members whose information is under review, not a confirmed count of people whose data...",
+      "link": "https://gbhackers.com/kfc-japan-data-breach/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-5b21b88f08-KFC-Japan-Data-Breach.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "IT/SaaS",
+        "Scale: 17.45 million"
       ]
     },
     {
@@ -593,23 +574,6 @@
       ]
     },
     {
-      "title": "Cyberattack on France’s Interior Ministry Exposes Sensitive Police Data",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T14:41:37+00:00",
-      "summary": "France’s Interior Ministry confirms a cyberattack exposed police email accounts and access codes, allowing attackers to reach sensitive files. France’s Interior Ministry has confirmed a cyberattack that gave attackers access to files used by the police. Interior Minister Laurent Nuñez said the attack targeted email...",
-      "link": "https://securityaffairs.com/206335/data-breach/cyberattack-on-frances-interior-ministry-exposes-sensitive-police-data.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "company": "Casio",
       "source": "BleepingComputer",
@@ -641,40 +605,6 @@
       "score": 45,
       "tags": [
         "Government"
-      ]
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "company": "DigiCert, Barnes & Noble sites",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T17:40:49+00:00",
-      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T17:05:31+00:00",
-      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
-      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Banking/Payments"
       ]
     },
     {
@@ -729,6 +659,38 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T17:13:17+00:00",
+      "summary": "Ariana King reports: Personal information from approximately 300,000 people might have been leaked in a cyberattack on Mynaportal, Japan’s official online portal for personal administrative services authenticated with My Number personal identification cards, the Digital Agency announced Friday. The data is mainly...",
+      "link": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+      "company": "See headline",
+      "source": "DataBreaches.net",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T17:08:16+00:00",
+      "summary": "David M. Higgins II reports: Families and others who used certain contact or enrollment forms on Charles County Public Schools websites are learning that an outside party got into the forms section of the school system’s website platform. The school system reviewed 16 submissions and found that none contained...",
+      "link": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "Education"
       ]
     },
     {
@@ -824,66 +786,6 @@
       ]
     },
     {
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T15:21:32+00:00",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T14:05:39+00:00",
-      "summary": "The Cabal, a data extortion group that surfaced in November 2026, claims it used the ARTEX artificial intelligence framework and stolen AI tokens in an attack on DoorDash. In a December 22 threat intelligence report, KELA identified two suspected teenage operators and assessed that AI automation and purchased access...",
-      "link": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-fa9f075e69-The-Cabal-Hackers-Abuse-ARTEX.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "The Cyber Express Weekly Roundup: Nadella’s AI Warning, Eurostar and IKEA Supplier Breaches, and More",
-      "company": "See headline",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T14:03:51+00:00",
-      "summary": "In this weekly roundup, two household names spent the run-up to Christmas explaining breaches that began with someone else's systems. Eurostar and IKEA both warned customers about exposed data this week, and both incidents trace back to outside providers. Elsewhere, Microsoft's chief executive questioned whether...",
-      "link": "https://thecyberexpress.com/weekly-roundup-eurostar-ikea-breaches/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/weekly-roundup-December-25.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
-      "company": "South Korea",
-      "source": "DataBreaches.net",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T13:57:11+00:00",
-      "summary": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on...",
-      "link": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
       "company": "SBI",
       "source": "Google News - India Breaches",
@@ -916,6 +818,40 @@
       "score": 37,
       "tags": [
         "India"
+      ]
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "company": "DigiCert, Barnes & Noble sites",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T17:40:49+00:00",
+      "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T17:05:31+00:00",
+      "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Banking/Payments"
       ]
     },
     {
@@ -1022,6 +958,39 @@
       ]
     },
     {
+      "title": "Cyberattack Hits India’s Largest Bank, Exposes Customer Records",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-10-20T07:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkxrd0FBbDVtbFF0WFZ1aE96V21qSGlHcmhoeU0xUVhFOVZFUm8zdWdPNGJRVWNuQTlKemZfNzdMaWsxNjFMYUZDVFlaWWVuZUJrVHpuR1JkS1VaMDZNT2FfYWRPZXFJRVJjbDhZNVZZWjFqak1IZE9ka1ZEREVXTHRNcXltTzBtQUZrY0dyb1lSZmcyc3ljMDRPVXdoTnNIRGctdENadXl1RFNUak1PUVU2UQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Cognex Corporation claimed by takahashi",
+      "company": "Cognex Corporation",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-26T11:12:07.259515+00:00",
+      "summary": "462 partners · 1,257 employees · 108,198 end-user companies · 15,474 buyer contacts · 129,957 orders · 5,978-SKU price book · sample public | Publication deadline: 2027-01-16T23:59:59Z Website: cognex.com.",
+      "link": "https://www.ransomware.live/",
+      "photo": "https://logo.clearbit.com/cognex.com",
+      "country": "US",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1052,14 +1021,14 @@
       "tags": []
     },
     {
-      "title": "Hackers steal KLM employees' personal information in data breach",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-25T16:38:48+00:00",
-      "summary": "Discussion started by Ayandjk.",
-      "link": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T15:21:32+00:00",
+      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "photo": "",
       "country": "",
       "records": "",
@@ -1067,14 +1036,44 @@
       "tags": []
     },
     {
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "title": "The Cabal Hackers Abuse ARTEX and Stolen AI Tokens to Breach Enterprises",
       "company": "See headline",
-      "source": "Hacker News (forum)",
+      "source": "GBHackers",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T14:05:39+00:00",
+      "summary": "The Cabal, a data extortion group that surfaced in November 2026, claims it used the ARTEX artificial intelligence framework and stolen AI tokens in an attack on DoorDash. In a December 22 threat intelligence report, KELA identified two suspected teenage operators and assessed that AI automation and purchased access...",
+      "link": "https://gbhackers.com/the-cabal-hackers-abuse-artex/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261225-fa9f075e69-The-Cabal-Hackers-Abuse-ARTEX.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "The Cyber Express Weekly Roundup: Nadella’s AI Warning, Eurostar and IKEA Supplier Breaches, and More",
+      "company": "See headline",
+      "source": "The Cyber Express",
       "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-25T15:19:36+00:00",
-      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
-      "link": "https://news.ycombinator.com/item?id=51050386",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T14:03:51+00:00",
+      "summary": "In this weekly roundup, two household names spent the run-up to Christmas explaining breaches that began with someone else's systems. Eurostar and IKEA both warned customers about exposed data this week, and both incidents trace back to outside providers. Elsewhere, Microsoft's chief executive questioned whether...",
+      "link": "https://thecyberexpress.com/weekly-roundup-eurostar-ikea-breaches/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/weekly-roundup-December-25.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+      "company": "South Korea",
+      "source": "DataBreaches.net",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T13:57:11+00:00",
+      "summary": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on...",
+      "link": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
       "photo": "",
       "country": "",
       "records": "",
@@ -1253,23 +1252,6 @@
       "tags": []
     },
     {
-      "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
-      "company": "Jacksonville University",
-      "source": "DataBreaches.net",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T18:48:06+00:00",
-      "summary": "Over on SuspectFile, Marco A. De Felice reports: Jacksonville University (JU) is an independent private university located in Jacksonville, Florida, United States. Founded in 1934, the institution offers more than 100 academic programs, including undergraduate degrees, master’s degrees, and doctoral programs. Its...",
-      "link": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Education"
-      ]
-    },
-    {
       "title": "W3C resets all account passwords after hackers breach its systems",
       "company": "See headline",
       "source": "BleepingComputer",
@@ -1278,81 +1260,6 @@
       "date": "2026-12-23T18:33:14+00:00",
       "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
       "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T16:50:51+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending...",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Fidelity becomes latest UK investment platform to report data breach",
-      "company": "See headline",
-      "source": "The Record",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T16:30:00+00:00",
-      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
-      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-      "photo": "http://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "company": "InfraTrust",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T15:00:10+00:00",
-      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
-      "company": "See headline",
-      "source": "Infosecurity Magazine",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T15:00:00+00:00",
-      "summary": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
-      "link": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "company": "Game marketplace itch.io",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T13:54:39+00:00",
-      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "photo": "",
       "country": "",
       "records": "",
@@ -1618,6 +1525,36 @@
       ]
     },
     {
+      "title": "Hackers steal KLM employees' personal information in data breach",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-25T16:38:48+00:00",
+      "summary": "Discussion started by Ayandjk.",
+      "link": "https://nltimes.nl/2026/12/25/hackers-steal-klm-employees-personal-information-data-breach",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-25T15:19:36+00:00",
+      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
+      "link": "https://news.ycombinator.com/item?id=51050386",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "IKEA customers' data exposed in 'breach' at third-party provider",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1678,21 +1615,79 @@
       "tags": []
     },
     {
-      "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
       "company": "See headline",
-      "source": "DataBreaches.net",
+      "source": "The Hacker News",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T16:50:51+00:00",
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending...",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "company": "See headline",
+      "source": "The Record",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-23T12:56:50+00:00",
-      "summary": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and...",
-      "link": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+      "date": "2026-12-23T16:30:00+00:00",
+      "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "photo": "http://cms.therecord.media/uploads/fidelity_international_logo_50bcaf9a66.jpg",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "company": "InfraTrust",
+      "source": "BleepingComputer",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T15:00:10+00:00",
+      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "photo": "",
       "country": "",
       "records": "",
       "score": 20,
-      "tags": [
-        "IT/SaaS"
-      ]
+      "tags": []
+    },
+    {
+      "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+      "company": "See headline",
+      "source": "Infosecurity Magazine",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T15:00:00+00:00",
+      "summary": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
+      "link": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "company": "Game marketplace itch.io",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T13:54:39+00:00",
+      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
     },
     {
       "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
@@ -1759,21 +1754,6 @@
       ]
     },
     {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "company": "Financial services giant Voya",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T10:40:05+00:00",
-      "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
       "company": "See headline",
       "source": "The Hacker News",
@@ -1806,21 +1786,6 @@
       "tags": []
     },
     {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "company": "ServiceNow",
-      "source": "BleepingComputer",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T09:34:17+00:00",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
       "company": "See headline",
       "source": "Help Net Security",
@@ -1836,6 +1801,21 @@
       "tags": [
         "IT/SaaS"
       ]
+    },
+    {
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "company": "Voya Financial",
+      "source": "SecurityWeek",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T09:15:10+00:00",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
     },
     {
       "title": "AI is compounding security debt and orgs will pay for it in breaches",
