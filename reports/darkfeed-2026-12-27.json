@@ -15,11 +15,11 @@
     "CISA Advisories: 2 items",
     "The Record: 3 items",
     "CyberScoop: 3 items",
-    "Security Affairs: 5 items",
+    "Security Affairs: 6 items",
     "GBHackers: 7 items",
     "The Cyber Express: 7 items",
     "ET CISO: 0 items",
-    "Inc42: 2 items",
+    "Inc42: 3 items",
     "YourStory: 1 items",
     "CSO Online: 5 items",
     "Graham Cluley: 11 items",
@@ -51,6 +51,24 @@
         "India",
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+      "company": "Now, Jio Payments Bank",
+      "source": "Inc42",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-27T00:47:07+00:00",
+      "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to a Times of India report, hackers compromised the computer system of a third-party software provider, which handled transactions for the payments bank’s business correspondent agents. The attackers...",
+      "link": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/ftr-36-1.jpg",
+      "country": "",
+      "records": "",
+      "score": 80,
+      "tags": [
+        "India",
+        "Banking/Payments"
       ]
     },
     {
@@ -87,23 +105,6 @@
       "tags": [
         "India",
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "All India Architects Website hacked by XrosFerZ (XrosFerZ Hacking Unit)",
-      "company": "All India Architects",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T22:36:47+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjA0bXI1X3I5LWtabjJzSk9GSmhUamdzNXlTa1FCdnBhTTBmY05CeV9uZUN0cWhsOTdUUU9LMU16QjZmbzBsc3J6bzhTTWJzNWlzUVRDODlFeDFEd0hPUmsyMXI4TGxfRFBNcklyOFREUkx4MEFtNDVNZDR3TExxX1I3RGFPbUo2c1FxenR4Z3A?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
       ]
     },
     {
@@ -158,6 +159,23 @@
       "tags": [
         "Banking/Payments",
         "Scale: 7.7 million"
+      ]
+    },
+    {
+      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+      "company": "See headline",
+      "source": "Security Affairs",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-27T00:02:40+00:00",
+      "summary": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing...",
+      "link": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Banking/Payments"
       ]
     },
     {
@@ -263,6 +281,23 @@
       ]
     },
     {
+      "title": "All India Architects Website hacked by XrosFerZ (XrosFerZ Hacking Unit)",
+      "company": "All India Architects",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T22:36:47+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjA0bXI1X3I5LWtabjJzSk9GSmhUamdzNXlTa1FCdnBhTTBmY05CeV9uZUN0cWhsOTdUUU9LMU16QjZmbzBsc3J6bzhTTWJzNWlzUVRDODlFeDFEd0hPUmsyMXI4TGxfRFBNcklyOFREUkx4MEFtNDVNZDR3TExxX1I3RGFPbUo2c1FxenR4Z3A?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "India"
+      ]
+    },
+    {
       "title": "India's Banks Under Cyberattack: How Hackers Are Targeting Your Money",
       "company": "India's Banks Under",
       "source": "Google News - India Breaches",
@@ -348,6 +383,40 @@
       "tags": [
         "Banking/Payments",
         "Scale: 2.45 million"
+      ]
+    },
+    {
+      "title": "Ask HN: How to avoid ID.me? (for security concerns)",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Cyber Incident",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-26T23:28:56+00:00",
+      "summary": "I have some concerns with security at Id.me and am trying to avoid using them for government interactions, but am having a hard time. Its hard to trust that the personal information they are handling is being treated with the seriousness required to avoid a breech and/or having our personal info end up in the wrong...",
+      "link": "https://news.ycombinator.com/item?id=51068144",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Government"
+      ]
+    },
+    {
+      "title": "Blue Cross Blue Shield of North Dakota claimed by Redwire",
+      "company": "Blue Cross Blue Shield of North Dakota",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-26T20:29:03.881980+00:00",
+      "summary": "Status: Pending | Leak date: 2026-12-28 20:03 UTC Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue) We hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+ contract and...",
+      "link": "https://www.ransomware.live/",
+      "photo": "https://logo.clearbit.com/bcbsnd.com",
+      "country": "US",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Healthcare"
       ]
     },
     {
@@ -958,16 +1027,16 @@
       ]
     },
     {
-      "title": "FIBONA GmbH claimed by payload",
-      "company": "FIBONA GmbH",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-26T17:47:23.016175+00:00",
-      "summary": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, operates the LÉGÈRE hotel brand, and provides event management services. Website: fibona.de.",
-      "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/fibona.de",
-      "country": "DE",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Cyber Incident",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-26T22:31:58+00:00",
+      "summary": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year)...",
+      "link": "https://news.ycombinator.com/item?id=51067587",
+      "photo": "",
+      "country": "",
       "records": "",
       "score": 30,
       "tags": []
@@ -1524,21 +1593,6 @@
       "tags": []
     },
     {
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-25T15:19:36+00:00",
-      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts/apps?",
-      "link": "https://news.ycombinator.com/item?id=51050386",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
       "title": "IKEA customers' data exposed in 'breach' at third-party provider",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1577,21 +1631,6 @@
       "date": "2026-12-24T15:59:05+00:00",
       "summary": "I made a casual game where you're an AI eating tokens. You fly through training, data centers, cyberattacks and deployment. Your goal is to reach the Singularity. It's fun and a little satirical. Plus, there's a Holiday Special. Controls are simple, just flying up and down while you collect tokens and dodge hazards....",
       "link": "https://tokengobbler.vercel.app/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Ask HN: Can there ever be too much encryption?",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-24T00:38:50+00:00",
-      "summary": "I'm hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don't want to be responsible for a data breach. The data includes account numbers but no login names or...",
-      "link": "https://news.ycombinator.com/item?id=51031290",
       "photo": "",
       "country": "",
       "records": "",
@@ -2787,14 +2826,14 @@
       ]
     },
     {
-      "title": "HMRC defends decision not to inform 8.5M people of data breach",
+      "title": "Ask HN: Can there ever be too much encryption?",
       "company": "See headline",
       "source": "Hacker News (forum)",
-      "category": "Data Breach",
+      "category": "Cyber Incident",
       "confidence": "Social/forum - unverified",
-      "date": "2026-12-23T04:22:22+00:00",
-      "summary": "Discussion started by nreece.",
-      "link": "https://www.cityam.com/hmrc-defends-decision-not-to-inform-8-5m-people-of-data-breach/",
+      "date": "2026-12-24T00:38:50+00:00",
+      "summary": "I'm hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don't want to be responsible for a data breach. The data includes account numbers but no login names or...",
+      "link": "https://news.ycombinator.com/item?id=51031290",
       "photo": "",
       "country": "",
       "records": "",
