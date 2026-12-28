@@ -15,7 +15,7 @@
     "CISA Advisories: 2 items",
     "The Record: 3 items",
     "CyberScoop: 3 items",
-    "Security Affairs: 2 items",
+    "Security Affairs: 3 items",
     "GBHackers: 7 items",
     "The Cyber Express: 7 items",
     "ET CISO: 0 items",
@@ -180,6 +180,23 @@
       ]
     },
     {
+      "title": "Ransomware group WhiteArmor claims attack on chemical giant LyondellBasell, trackers report",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-27T22:23:35+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTnJQQWVoMXVNVzlJTzJhZjZOckg4anp0Uks1Qk9DV3VfdkwtMmZ5b0JnUUNzMWxWZWJ3bE5mVjVKX05YY291VjZMTkVwUXhQNkJBeThkcVBJMHpOcnFXQkJRaWJSZktHMFhlSEdqZUlnVW1LS3p5SV9NTmRFRE5pREkydU5PY19HX0xvVHdPY3AyVTRMY0ItNWdLS19wOUxOT1BJ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "company": "Vodafone",
       "source": "BleepingComputer",
@@ -266,20 +283,20 @@
       ]
     },
     {
-      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
+      "title": "One of the biggest Florida healthcare systems hacked by same AI tool that targeted 51 US government websi",
       "company": "See headline",
-      "source": "Security Affairs",
+      "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-27T00:02:40+00:00",
-      "summary": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing...",
-      "link": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "date": "2026-12-27T09:27:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOdmY2anFlN09BcG0xcFM3d1Q0TnhBTHZVRUR2V18wYXlxZXhPYTZDZWNxR2xFVFNiVXZreHVCVkJTbkktMW96UGxTMkZYSTQtLUVodzJ1YXM5ZWpHUHM5SHlrZ3prMHlhd3BzSi1oeGtUVVduM3Z2bVJKUXdhVHFhVkUxRThrNC1ITUtudW1ueG1jUjd6TjM2OEpEcmtyWXBZN0pVVjBpT1had2g4bVA4VGxUUU1KLThLbDViWFNhS3d3T3A2NDFBNlVCQ1FhT01jVmlpMHJMWFRQdEdBMXFONndDR0RwMDFLek5jNWVRQ2RDR1dsUC1tSVd3cGZPdk5vaGhzS0Zfb3dFN1Y5ZXNZZ1dJb0xCaGxNVVlYdTl0a24zM0tQZEZsTFFGSk9BbG54cFhjNlQyQUY4MF9wRUZoX2wwejE3QWNKeEtsYW5pd2NabjNnenVDRl9vN1F6WlRYMGJMVUVmSGx6Z0FY0gHyAkFVX3lxTE9idFZfMGxyN2ZlZkpjNzl5cXhDU2V4VUpmVXlZdnExZk5NNEtZRTVEY0txZW9ncHVCRTZNeW1mT1pRZWVZOTFJeHNqQ3pZSFVuS3dFYkQ3NDVnbHZWMU1lMzViaVFZeHhOVGxMemh4RHBCSjNIb2FQSkdiQU55bDg4OV8xeVQyVGdiV2t0YWxXb0ZyanZRMHVDYTV4Ukp3Smdwd2drWFd6bXVEUzZJSVctVERpbVNkQWpRMWNXYllMRFBDTjN2Z2ZZTHBndlptbF9zdy0tMjZGSGdpVFVzNGJveW81dFZZVDJlUENGeFJwRko0THczSy1OSDByTlk2cVlzOG9mYk54dXFYNkgzMmU2MTVRV0pCYTV6UncteGFtTXZjYzNwZ28wM0FyQWkyZHBhLVRCd3JwLVZNT29nRk53YUN4Y21faVljM3lrMU5WV3M3NVFyZEFENW9xQnpzTkNvM2dYdExIdzFVMXFfU0Z6bUE?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 55,
       "tags": [
-        "Banking/Payments"
+        "Government"
       ]
     },
     {
@@ -443,20 +460,20 @@
       ]
     },
     {
-      "title": "Ask HN: How to avoid ID.me? (for security concerns)",
+      "title": "AI-Powered Cyberattacks Hit More Than 50 Chinese Payment Firms",
       "company": "See headline",
-      "source": "Hacker News (forum)",
+      "source": "Security Affairs",
       "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-26T23:28:56+00:00",
-      "summary": "I have some concerns with security at Id.me and am trying to avoid using them for government interactions, but am having a hard time. Its hard to trust that the personal information they are handling is being treated with the seriousness required to avoid a breech and/or having our personal info end up in the wrong...",
-      "link": "https://news.ycombinator.com/item?id=51068144",
+      "confidence": "Confirmed news",
+      "date": "2026-12-27T00:02:40+00:00",
+      "summary": "AI-driven attacks hit over 50 Chinese payment firms, exploiting ERP and office systems to manipulate transfers and steal millions of yuan. More than 50 payment companies in China have been hit by AI-driven attacks. Some lost millions of yuan. Financial news outlet Caixin reported the attacks on December 26, citing...",
+      "link": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
       "photo": "",
       "country": "",
       "records": "",
       "score": 45,
       "tags": [
-        "Government"
+        "Banking/Payments"
       ]
     },
     {
@@ -669,6 +686,23 @@
       ]
     },
     {
+      "title": "Vodafone UK Contacts 25,000 Customers After Cyberattack",
+      "company": "See headline",
+      "source": "Security Affairs",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-27T21:57:18+00:00",
+      "summary": "Vodafone says hackers accessed limited data from fewer than 25,000 UK customers, adding to a wave of cyberattacks hitting British companies. Vodafone is the latest British company to report a cyberattack this December. The telecom operator said hackers accessed parts of its systems on December 22 and obtained...",
+      "link": "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "Telecom"
+      ]
+    },
+    {
       "title": "FreakHosting LTD security breach: entire customer database copied",
       "company": "FreakHosting LTD security",
       "source": "DataBreaches.net",
@@ -744,6 +778,23 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Ask HN: How to avoid ID.me? (for security concerns)",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Cyber Incident",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-26T23:28:56+00:00",
+      "summary": "I have some concerns with security at Id.me and am trying to avoid using them for government interactions, but am having a hard time. Its hard to trust that the personal information they are handling is being treated with the seriousness required to avoid a breech and/or having our personal info end up in the wrong...",
+      "link": "https://news.ycombinator.com/item?id=51068144",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Government"
       ]
     },
     {
@@ -953,6 +1004,21 @@
       ]
     },
     {
+      "title": "All K Dental Group of Menifee claimed by bravox",
+      "company": "All K Dental Group of Menifee",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-27T18:44:46.056190+00:00",
+      "summary": "Dentistry, Orthodontics and Preventive Dental Care Services. Website: www.allkidsdentalgroup.com.",
+      "link": "https://www.ransomware.live/",
+      "photo": "https://logo.clearbit.com/www.allkidsdentalgroup.com",
+      "country": "US",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Large AI data centers reach 100 MW in a median of 2.5 years",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -961,36 +1027,6 @@
       "date": "2026-12-27T17:29:31+00:00",
       "summary": "Discussion started by acossta.",
       "link": "https://epoch.ai/data-insights/ai-data-center-build-times",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Bedford Swan Hotel and Thermal Spa claimed by rhysida",
-      "company": "Bedford Swan Hotel and Thermal Spa",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-27T16:13:04.683761+00:00",
-      "summary": "Bedford Swan Hotel and Thermal Spa Bedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794 coaching-inn roots with an on-site thermal spa and British dining. More",
-      "link": "https://www.ransomware.live/",
-      "photo": "",
-      "country": "GB",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-26T22:31:58+00:00",
-      "summary": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year)...",
-      "link": "https://news.ycombinator.com/item?id=51067587",
       "photo": "",
       "country": "",
       "records": "",
@@ -1491,6 +1527,21 @@
       ]
     },
     {
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Cyber Incident",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-26T22:31:58+00:00",
+      "summary": "Thread for 2026: https://news.ycombinator.com/item?id=46385197 Thread for 2025: https://news.ycombinator.com/item?id=42509408 Thread for 2024: https://news.ycombinator.com/item?id=38782613 Thread for 2023: https://news.ycombinator.com/item?id=33873800 Here are mine: Technical skills: - (ported over from last year)...",
+      "link": "https://news.ycombinator.com/item?id=51067587",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "860k Travellers' Data, Passport Details Exposed: South Korea's Customs System",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1544,21 +1595,6 @@
       "date": "2026-12-25T04:34:30+00:00",
       "summary": "Discussion started by jaboutboul.",
       "link": "https://www.euronews.com/2026/12/21/ikea-customers-data-exposed-in-breach-at-third-party-provider",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "What to Do After a Data Breach: Protect Yourself from Identity Theft [video]",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-24T21:35:20+00:00",
-      "summary": "Discussion started by mooreds.",
-      "link": "https://www.youtube.com/watch?v=WnO2zuqa6ew",
       "photo": "",
       "country": "",
       "records": "",
@@ -2267,40 +2303,6 @@
       ]
     },
     {
-      "title": "Car Cybersecurity In India: Can Connected Cars Be Hacked?",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-11-07T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGptNml5eFYyYkd5eXZPYkpaMWludzBWb2NhMDdkaGEwaTV6dTQ3NGlOc3g0Nk1qb01JcENoTmVHTzBMdW5nVGNUelRjYXhscUY0UUNmanNVY204R3M4Q1R2UjF6d0NYdXRuVFRTZGI2MHRrb1pTWWNtRG5CQ3pwaG9kTldGYUsyUVdPLUsyZGE0NmhmdmJURVJpa9IBowFBVV95cUxQNF9tMEhrOV9VckVoWnhqMDZONkhHTUNDbFlCaU9fNEMxX0NFZjJQdEZ5T0oydGl5NnkwS0Rkb3NFUEtmclR0SUpaamJWd1lyZzZUaXlTb3M5UTNlejFzSHc4R3pkdEM1ME1tYXBnUVV0Sk5ZOEpBeFNhU0k5SXpxR3o2SGtGNTBQbnpJNTZJcHFzaDdvZk0yb0VwaERPcVVZTWVJ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "From SBI to ICICI: Major banking data breaches, cyberattacks in India",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-10-22T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORkU2OHBzT24tdUNaS1VtaE1LTnVUMFpxSHpDV2JkU1BBVl9OSVRjRFZDLVFlQ3dSZ2VXUnM0TUlRYmV5TmZQNzFnYlQxY2VoZDVqOUxhOEs5d0lIaEJOT0s3QWUyNzB6Rlc0V18tOHRqZ3JPSkphYmM4VHljYXBGd0pGczBvN2ZHTmRzeWhJMjhnTW00dEt5ajZPVkFIc044THdiS3c4YTNLMGkwaVdiVldISk5sSmJKZllKbE51NDhmTGJJVU1NQ2NwNUY0a1dLbkNxSdIB2gFBVV95cUxONThrd2gwY1YzTHdqNGhIc1B3UEltWUhFeG4wM0t0b0NqS19OaldRV2RsYkRueGRfZmpjWHJzbFFOVUZEVnM3aG1RNFBnM3JiLS1ZUHhNVUVjeUhBVjJSVS1zVmpCX3VnblBva2NlbDZoYzZCUzhaU2pMejFWYzRoVHRSQU1iYTNlVjR0UWt2OG43MDlfVDF2Nlg2ekRrVVA2R1VTRnUzdjZwV1pQazZmR2RmNE1aZEdoMHdEUU1NWWxGUEpVMmRLQ21kMHFteXpUeDR1QTNYc2pzUQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "India"
-      ]
-    },
-    {
       "title": "Emperador ransomware: What you need to know",
       "company": "See headline",
       "source": "Graham Cluley",
@@ -2782,6 +2784,21 @@
       ]
     },
     {
+      "title": "What to Do After a Data Breach: Protect Yourself from Identity Theft [video]",
+      "company": "See headline",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-24T21:35:20+00:00",
+      "summary": "Discussion started by mooreds.",
+      "link": "https://www.youtube.com/watch?v=WnO2zuqa6ew",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 10,
+      "tags": []
+    },
+    {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "company": "See headline",
       "source": "Krebs on Security",
@@ -3016,6 +3033,21 @@
       "date": "2026-12-10T10:00:00+00:00",
       "summary": "Your next data leak could start with a helpful AI prompt.",
       "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "company": "Nestlé",
+      "source": "Google News - India Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gek5SWjQ4dXdRSWNSNmp4aklvT0RoVHB5RE4wYXhidTY0WmlZQ1VFM1pLSlpaR3kzY1plQjk1VVRHR21NX0VfUFNsOTg5LXNicXc3SWZfWlQ1NDlpbmtGZkptV2F2VGZiYlpGbUxZRzNvdw?oc=5",
       "photo": "",
       "country": "",
       "records": "",
