@@ -5,12 +5,12 @@
     "Have I Been Pwned: 15 items",
     "DataBreaches.net: 10 items",
     "BleepingComputer: 8 items",
-    "The Hacker News: 15 items",
+    "The Hacker News: 16 items",
     "Krebs on Security: 5 items",
     "SecurityWeek: 7 items",
     "Infosecurity Magazine: 25 items",
     "Help Net Security: 1 items",
-    "Dark Reading: 13 items",
+    "Dark Reading: 12 items",
     "Recorded Future: 16 items",
     "CISA Advisories: 2 items",
     "The Record: 3 items",
@@ -179,57 +179,6 @@
       ]
     },
     {
-      "title": "Cyberattacks, glitches hit 13 Indian banks in two weeks: Here’s what happened",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T13:28:50+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnFIb3hPN3haalV4UC1TSWw0UWd3SkZCbkdDNERsRUlsTlRPR0RHQ21odTEyTDB4N05hSWx3aEQ3STdUYUE0NFZYZmJhWjlTdjFlc1JwdTM1TWZjTjJkUlRwZzFNMXcwNmQ3cDBXMl8wNkVPMkVJREFaRmwwdjZ2dG5MU1ZXYng0eWI2cV8yQ1luQkd2cC1XOEpqOGtRSEFETkVrSGVLa3k4dG9qWkJTbnJRMA?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-      "company": "See headline",
-      "source": "Inc42",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T02:34:10+00:00",
-      "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions. With proof of work replacing credentials, what will define startup talent in 2027? Hiring Becomes...",
-      "link": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-76.png",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "Quinault Indian Nation claimed by rhysida",
-      "company": "Quinault Indian Nation",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-29T17:27:26.638829+00:00",
-      "summary": "Quinault Indian Nation 712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and vendor licensing, sealed-machine and access logs, and the badge database with 2,290 employee records (128 with SSN,...",
-      "link": "https://www.ransomware.live/",
-      "photo": "",
-      "country": "US",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "India"
-      ]
-    },
-    {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "company": "See headline",
       "source": "BleepingComputer",
@@ -281,6 +230,23 @@
       ]
     },
     {
+      "title": "Icarus Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T11:11:13+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zLW02UUZBV0syRVFaYVU4NWx0OUNqVlMzOHpzVHc4X0JXRm5zYkF0OEFHRnlvNU1JZS12bmx2NHpxUVlDbnd6d2EzelBmWlNSNkE4Um15enE1Z2lDZ25hSXFQZ1BfMmZ4aGhzQ3FSRDdyMlVhNHpj?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
       "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
       "company": "Industrial Automation Giant Phoenix Contact",
       "source": "SecurityWeek",
@@ -329,6 +295,23 @@
       "score": 55,
       "tags": [
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+      "company": "See headline",
+      "source": "Inc42",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T02:34:10+00:00",
+      "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI to automate workflows, which is reshaping entry-level roles, pay and promotions. With proof of work replacing credentials, what will define startup talent in 2027? Hiring Becomes...",
+      "link": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+      "photo": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-76.png",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "India"
       ]
     },
     {
@@ -593,6 +576,38 @@
       ]
     },
     {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "company": "Apache Software Foundation",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T02:38:42+00:00",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was...",
+      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "company": "Google",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T22:13:28+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
       "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
       "company": "See headline",
       "source": "The Record",
@@ -651,21 +666,6 @@
       "summary": "Attackers are exploiting a maximum-severity flaw in ByteDance’s open-source UI-TARS-desktop. It lets anyone who can reach an exposed MCP server run commands on a developer’s machine without credentials. Pluto Security researchers found the bug. VulnCheck assigned CVE-2026-81735 and added it to its Known Exploited...",
       "link": "https://gbhackers.com/bytedance-ui-tars-vulnerability/",
       "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-ec9febd9ea-ByteDance-UI-TARS-Vulnerability.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "company": "Google",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T18:53:10+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 40,
@@ -845,6 +845,21 @@
       "tags": []
     },
     {
+      "title": "Shah Rukh Khan’s Red Chillies website reportedly hacked; alleged hackers leave a warning",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T11:51:25+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJFRDJ1dFU4QUdGVDZ4QXJhdWt0QWJYQ1RsWVNfc0lQUFNNUkxUcTBPTzVOYmM0UTFLeUZ0bWpuNk1PSlhmdFlFM1JBMUNPcXJpT1pvcERoWXVZZXg5Ul9FQk1SOFlNTUlwSXpsSXp4Nkd6eTc3cllmeGxMcTdNSVBwWlM5QVhFSHE2WDhnbWZ3NHB4NVJ3NnRtSzVhWFMtQ0h5N1N30gGrAUFVX3lxTE8tR19jc2YzdWo0YWVlV200T2JqUG43VVpsT25uWmdGRTNKbnhHaGZNVzJYMWswU2wwNWVJcU9pNGtoNkdRYnBSVkF0Sy1ZaGJUalFIcEhKTzg4U05TaGJNSElUbHR6S000YzJSTmxHVmdxUUc3dUJ5ckFqS3k2VllrcFl4MVJweVF6UXRPcVFqMG54RXpoNE52VzNfc0pYX2ltelY3U0RzVURGWQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
       "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
       "company": "See headline",
       "source": "GBHackers",
@@ -1005,51 +1020,6 @@
       "tags": []
     },
     {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T03:18:00+00:00",
-      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that...",
-      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T03:17:05+00:00",
-      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the...",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Vendor Data Breach Early Detection Guide | Recorded Future",
-      "company": "Vendor",
-      "source": "Recorded Future",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T00:00:00+00:00",
-      "summary": "Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused. Yet the earliest evidence rarely sits inside the vendor's network....",
-      "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
-      "photo": "https://www.recordedfuture.com/media_1b6ed6f8ad78ec1c5fc2271d42c76caa5f99ab075.png?width=750&format=png&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
       "company": "SBI",
       "source": "Google News - India Breaches",
@@ -1065,23 +1035,6 @@
       "tags": [
         "India",
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Ask HN: How to avoid ID.me? (for security concerns)",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-26T23:28:56+00:00",
-      "summary": "I have some concerns with security at Id.me and am trying to avoid using them for government interactions, but am having a hard time. Its hard to trust that the personal information they are handling is being treated with the seriousness required to avoid a breech and/or having our personal info end up in the wrong...",
-      "link": "https://news.ycombinator.com/item?id=51068144",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Government"
       ]
     },
     {
@@ -1222,6 +1175,21 @@
       ]
     },
     {
+      "title": "mccabes.com claimed by 2027 Dataleaks",
+      "company": "mccabes.com",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-29T23:20:42.769616+00:00",
+      "summary": "More info soon It seems like leadership decided not to continue discussions after holidays... Status: Published Website: mccabes.com.",
+      "link": "https://www.ransomware.live/",
+      "photo": "https://logo.clearbit.com/mccabes.com",
+      "country": "US",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Show HN: Leaklah.sg – Open-source tracker of confirmed Singapore data breaches",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1246,6 +1214,51 @@
       "summary": "Hello HN! I have been working on this for the past month and decided to release it today. The current state of non-stop hacks is unfortunate and the amount of data breaches are at all time high. A lot of the recent compromises have been attributed to so-called AOFs (agentic offensive frameworks). These AOFs's...",
       "link": "https://github.com/orbitscale-oss/orbitscale",
       "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T03:18:00+00:00",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that...",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T03:17:05+00:00",
+      "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the...",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Vendor Data Breach Early Detection Guide | Recorded Future",
+      "company": "Vendor",
+      "source": "Recorded Future",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T00:00:00+00:00",
+      "summary": "Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused. Yet the earliest evidence rarely sits inside the vendor's network....",
+      "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
+      "photo": "https://www.recordedfuture.com/media_1b6ed6f8ad78ec1c5fc2271d42c76caa5f99ab075.png?width=750&format=png&optimize=medium",
       "country": "",
       "records": "",
       "score": 30,
@@ -1350,21 +1363,6 @@
       "date": "2026-12-28T09:57:23+00:00",
       "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
       "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Kyobo Securities data leak exposes personal information of 992 people",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T09:32:22+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS3owTWFsVEtmd2dZRTZmQ1RiVk93MXp2VFZhZUdMZmNDS2ZwYmhvYWpNcGVwbi10dndFcVUxbzBuVXNrd1dyOUo2NW5BUHBOWjRCcU0weUJOLWF6VjJVM2l1d3E2TTNlUDUxWGhTb2NNczNFc3hmQmR3R3JZX3NwWm0tUGt0ZGsxRW5BbjFPZjFfX3N0RnhlM3RoNVZueXhkV1lXcmg1M2p3RnRrVmtnSzFGOEp4ZmhMd1BPVGJmbw?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1598,40 +1596,6 @@
       "score": 27,
       "tags": [
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "company": "See headline",
-      "source": "Krebs on Security",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T03:00:29+00:00",
-      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
-      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-16T01:00:00+00:00",
-      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Government"
       ]
     },
     {
@@ -1979,23 +1943,6 @@
       "tags": []
     },
     {
-      "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T00:56:03+00:00",
-      "summary": "Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company’s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer integration...",
-      "link": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": [
-        "Retail/E-commerce"
-      ]
-    },
-    {
       "title": "What 700 hacked European supermarkets reveal about India’s cyber security blind spots",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -2013,20 +1960,37 @@
       ]
     },
     {
-      "title": "From SBI to ICICI: Major banking data breaches, cyberattacks in India",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "company": "See headline",
-      "source": "Google News - India Breaches",
+      "source": "Krebs on Security",
       "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-10-22T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORkU2OHBzT24tdUNaS1VtaE1LTnVUMFpxSHpDV2JkU1BBVl9OSVRjRFZDLVFlQ3dSZ2VXUnM0TUlRYmV5TmZQNzFnYlQxY2VoZDVqOUxhOEs5d0lIaEJOT0s3QWUyNzB6Rlc0V18tOHRqZ3JPSkphYmM4VHljYXBGd0pGczBvN2ZHTmRzeWhJMjhnTW00dEt5ajZPVkFIc044THdiS3c4YTNLMGkwaVdiVldISk5sSmJKZllKbE51NDhmTGJJVU1NQ2NwNUY0a1dLbkNxSdIB2gFBVV95cUxONThrd2gwY1YzTHdqNGhIc1B3UEltWUhFeG4wM0t0b0NqS19OaldRV2RsYkRueGRfZmpjWHJzbFFOVUZEVnM3aG1RNFBnM3JiLS1ZUHhNVUVjeUhBVjJSVS1zVmpCX3VnblBva2NlbDZoYzZCUzhaU2pMejFWYzRoVHRSQU1iYTNlVjR0UWt2OG43MDlfVDF2Nlg2ekRrVVA2R1VTRnUzdjZwV1pQazZmR2RmNE1aZEdoMHdEUU1NWWxGUEpVMmRLQ21kMHFteXpUeDR1QTNYc2pzUQ?oc=5",
-      "photo": "",
+      "date": "2026-12-16T03:00:29+00:00",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are...",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "photo": "https://krebsonsecurity.com/wp-content/uploads/2026/12/Cairn-tasks.png",
       "country": "",
       "records": "",
-      "score": 20,
+      "score": 15,
       "tags": [
-        "India"
+        "Government"
+      ]
+    },
+    {
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-16T01:00:00+00:00",
+      "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Government"
       ]
     },
     {
@@ -2251,23 +2215,6 @@
       ]
     },
     {
-      "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
-      "company": "See headline",
-      "source": "Recorded Future",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-11-30T00:00:00+00:00",
-      "summary": "Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer. It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a...",
-      "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
-      "photo": "https://www.recordedfuture.com/media_125f3a0e3a418b30bdc77e068656f17595c43d476.png?width=750&format=png&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 15,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
       "title": "German police name alleged leaders of GandCrab and REvil ransomware groups",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -2283,6 +2230,23 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Ivanti takes ITSM cloud service offline, urges customers to rotate credentials",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T00:56:03+00:00",
+      "summary": "Ivanti has disabled its IT Service Management (ITSM) cloud service and is asking customers to rotate any credentials they shared with the platform, after the company’s investigation into an ARTEX-driven cyberattack revealed that hackers had accessed a database used by the platform to store customer integration...",
+      "link": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/06/4183735-0-28918400-1781122413-shutterstock_622693508.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": [
+        "Retail/E-commerce"
       ]
     },
     {
@@ -2699,19 +2663,21 @@
       "tags": []
     },
     {
-      "title": "HashWhisker: A New Windows RAT with 22 Commands",
+      "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
       "company": "See headline",
       "source": "Recorded Future",
-      "category": "Cyber Incident",
+      "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-12-16T00:00:00+00:00",
-      "summary": "Executive Summary Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate...",
-      "link": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis",
-      "photo": "https://www.recordedfuture.com/media_16e41a233ea92cbd107155540297ef8dd51e1cf7b.png?width=750&format=png&optimize=medium",
+      "date": "2026-11-30T00:00:00+00:00",
+      "summary": "Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer. It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a...",
+      "link": "https://www.recordedfuture.com/blog/digital-organizational-risk",
+      "photo": "https://www.recordedfuture.com/media_125f3a0e3a418b30bdc77e068656f17595c43d476.png?width=750&format=png&optimize=medium",
       "country": "",
       "records": "",
-      "score": 12,
-      "tags": []
+      "score": 10,
+      "tags": [
+        "Ransomware"
+      ]
     },
     {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -2816,21 +2782,19 @@
       ]
     },
     {
-      "title": "Icarus Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "title": "HashWhisker: A New Windows RAT with 22 Commands",
       "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
+      "source": "Recorded Future",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "1970-01-01T00:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zLW02UUZBV0syRVFaYVU4NWx0OUNqVlMzOHpzVHc4X0JXRm5zYkF0OEFHRnlvNU1JZS12bmx2NHpxUVlDbnd6d2EzelBmWlNSNkE4Um15enE1Z2lDZ25hSXFQZ1BfMmZ4aGhzQ3FSRDdyMlVhNHpj?oc=5",
-      "photo": "",
+      "date": "2026-12-16T00:00:00+00:00",
+      "summary": "Executive Summary Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate...",
+      "link": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis",
+      "photo": "https://www.recordedfuture.com/media_16e41a233ea92cbd107155540297ef8dd51e1cf7b.png?width=750&format=png&optimize=medium",
       "country": "",
       "records": "",
-      "score": 10,
-      "tags": [
-        "Ransomware"
-      ]
+      "score": 0,
+      "tags": []
     },
     {
       "title": "AI hacking agents can be derailed by a game of Tetris, researchers find",
@@ -2878,23 +2842,6 @@
       "records": "",
       "score": 0,
       "tags": []
-    },
-    {
-      "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-10T19:38:50+00:00",
-      "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-      "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 0,
-      "tags": [
-        "IT/SaaS"
-      ]
     },
     {
       "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
