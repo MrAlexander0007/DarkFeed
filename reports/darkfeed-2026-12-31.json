@@ -13,9 +13,9 @@
     "Dark Reading: 12 items",
     "Recorded Future: 16 items",
     "CISA Advisories: 2 items",
-    "The Record: 4 items",
+    "The Record: 3 items",
     "CyberScoop: 3 items",
-    "Security Affairs: 5 items",
+    "Security Affairs: 3 items",
     "GBHackers: 4 items",
     "The Cyber Express: 7 items",
     "ET CISO: 1 items",
@@ -27,7 +27,7 @@
     "ESET WeLiveSecurity: 11 items",
     "Kaspersky Securelist: 2 items",
     "Unit42: 4 items",
-    "Microsoft Security Blog: 3 items",
+    "Microsoft Security Blog: 4 items",
     "Google News - Breaches: 25 items",
     "Google News - India Breaches: 25 items",
     "Hacker News forum: 15 items",
@@ -627,13 +627,43 @@
       ]
     },
     {
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "company": "See headline",
+      "source": "Microsoft Security Blog",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T21:00:00+00:00",
+      "summary": "Agentic offensive frameworks (AOFs) are influencing the speed and cost of cyberattacks. Building on our December 11, 2026, customer guidance and the new agentic defenses we introduced on December 21, 2026 , this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat...",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-2.webp",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "company": "See headline",
+      "source": "The Record",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T19:55:00+00:00",
+      "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+      "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "photo": "http://cms.therecord.media/uploads/Providence_county_courthouse_Rhode_Island_1_ebada5c62c.jpg",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
       "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
       "company": "See headline",
       "source": "The Record",
       "category": "Data Breach",
       "confidence": "Confirmed news",
       "date": "2026-12-30T18:30:00+00:00",
-      "summary": "A Singapore nonprofit providing HIV prevention and treatment on Tuesday said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+      "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
       "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
       "photo": "http://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg",
       "country": "",
@@ -706,21 +736,6 @@
       "tags": [
         "IT/SaaS"
       ]
-    },
-    {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "company": "AI agents",
-      "source": "The Record",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T13:00:00+00:00",
-      "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
-      "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "photo": "http://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
     },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -828,78 +843,14 @@
       "tags": []
     },
     {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "company": "Google",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T22:13:28+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-      "company": "See headline",
-      "source": "The Record",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T21:19:00+00:00",
-      "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
-      "link": "https://therecord.media/wyoming-state-government-cyberattacks",
-      "photo": "http://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T21:11:23+00:00",
-      "summary": "Hackers breached Google’s cloud testing environment and stole code from two Gemini models, raising concerns about AI industry security. Google has confirmed that hackers breached a cloud testing environment and stole code from five Gemini AI models. The intrusion happened over a single weekend, raising concerns about...",
-      "link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "company": "See headline",
-      "source": "BleepingComputer",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T20:36:45+00:00",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "SBI website hacked by pro-Pakistan hackers? State Bank of India responds with 'verify and share' message",
+      "title": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
       "company": "SBI",
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
       "date": "2026-12-10T08:00:00+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUnpWMnZsaTlhcjZNYmVtQUZKWkZWR2JaSVZyaFJrbXQ5cjVxai1rcVFVVFZ1RllyTlE3Y29QQzFmSDlWUGRKSlhXZDRadGJKVFpVNGp5dnhseGlDY2RQRHFVUnJzV2JKODYwNHFNODVDUG5wc09QVno5U25CaTZXM3gyQUxCT1BYVjZqX3Y0Rm5TNmpabFBjTk5ndFZCR254Z3RSLU9UdGJ6TnhMTUt2R1NKQXFaX0tjRXRtZW05ZlZ0X0RXYmVLTFBYWmRvb0ZlS3JrWmxVZWZ5c1lxRTRVaWNpVFdWV0t3enR1WXU4MFg2UlFLVzlOVm96WTAyQmw2cjljM09UMXhIZHRBMG12TEdlbUdFbXYwTjhJb0RKZnhaaTNhMjR1dDJIZ3NlQWdtbFdCd0ZVQXVQQnN3bGd0TWdkX2zSAcoCQVVfeXFMTlJ5ZFd2TjBuLTZiRndSZEo5YzA5eDlxX1dsLTdOTk03WkRPWExkeGY3QlVDUFBIUWJ0UHJWT0dKWE1fcXA0ZVVWa0VkMFpqWW1Ndm5KRl9ic2p0N0hBMzdBckRWMHdvaWhWamxFRVg4c19NallvVVNyUGd4YklSd1lCUjlYZVd3SDgwdTNsQkh3NFVvMV9qaTJ5WWVaTVZ4SWt5Qy1RUThqY2F0Q0hkMEltN1ZGYjVVVURlLXAtb0g3YjRYZEF2Wl9PX1hYajNIdXBjQVZRMmR5MjlSd05lc2RNQjRVUlhLTkd2d2Q5THFzWkFjOGtZRktnOVJMZjMxZ1gzdFJLOVRBVDFKb1B3VWhRcXk1dGpQN1BXeEhwVVNrbG8tR2xxLUZWT0U0eGR0dDRiTVhucEliVTFndTJWbjdMVUNjNUxaT0ZB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVFVGel9zNl96c01JQVc4a2ZvdHFwNmljSFMwbUJpdjcwcFh1TTFpMWtGY1BqUDRoYnVzaGo3NE1kRTB3VW5wS2xoaURVejZic0hiVi1DN3dlU0tHSExiUXQ5MXpuc0ZVYnRsMm9nd2dwTFd1RV9KeFYwQWtmUFdNdm43aFY3MzJhUmlLeU9PVVB1a3RqN0VzZGhUZFYwVFRZRDhfOWlVaUZNRGUwSDJtd1RhVUhwOVc2b2J3LWRSLTg4c09lSzhFR3JWakFwT2EzanV3N3ZXT01XTmlaZ2x2TDdHNDZKVV9USGN1VWc2VDZzeVo2S09tV0Z30gH_AUFVX3lxTE5nVDRGSmZQSGlvQ29OelZxdG9mTURkOTcwLWlrQk1BZjFzLXE2SWhsY2hNazhsQUZHM1pxdVotTlB5dkNyOHNxa0tCeE1UOE5FR2pOZkFZdlVaVE9DNER0WUVMaTBsaXNWb3pGUDlpZFkzUWRKNHVFQ3dwcEU2U1AyNHdOcV9kYTg3bmFsMV9YTWROQ3R6X185Qm5uQTlPcGtnRjFJby0yTGtmdXp3dnpadERiSHlOZnJsZmZtMHVESEF2M1JEbkNyOTdDaVQyRkVoMXowNnpWd3BIRmIwZ3UwZXlkYmdRV1NwNGdENC1JTWdkckxuZW9rRndCdVJ3QQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -968,7 +919,7 @@
       "confidence": "Confirmed news",
       "date": "2026-12-25T04:55:52+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUU?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -995,23 +946,6 @@
       ]
     },
     {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-23T20:00:16+00:00",
-      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
       "title": "State Bank of India reports cyberattack involving nearly 3,900 customer records",
       "company": "State Bank of India",
       "source": "Google News - India Breaches",
@@ -1030,21 +964,49 @@
       ]
     },
     {
-      "title": "MIBA College claimed by Nothing",
-      "company": "MIBA College",
+      "title": "Zoho breached, leaking customer data",
+      "company": "Zoho",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-30T20:27:09+00:00",
+      "summary": "Discussion started by pranshuchittora.",
+      "link": "https://www.zoho.com/blog/general/security-notice.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Waller County Sheriff Office claimed by rhysida",
+      "company": "Waller County Sheriff Office",
       "source": "Ransomware.live (leak-site tracker)",
       "category": "Ransomware / Extortion",
       "confidence": "Attacker claim - unverified",
-      "date": "2026-12-30T09:38:03.037155+00:00",
-      "summary": "NOTHING operation compromising MIBA College (MIBA) student accounts, exposing personal information, academic records, and financial data. - 693 user records — full PII: name, email, phone, NRC, DOB, father name, address - 312 student records • 690 enrollments (courses, intakes, registration numbers) - 213... Website:...",
+      "date": "2026-12-30T15:03:02.058530+00:00",
+      "summary": "Waller County Sheriff Office 7,897 inmates, 11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468...",
       "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/mibacollege.com",
-      "country": "MM",
+      "photo": "",
+      "country": "US",
       "records": "",
       "score": 30,
-      "tags": [
-        "Education"
-      ]
+      "tags": []
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "company": "Google",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-30T13:20:12+00:00",
+      "summary": "Discussion started by 2muchcoffeeman.",
+      "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
     },
     {
       "title": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
@@ -1060,6 +1022,57 @@
       "records": "",
       "score": 30,
       "tags": []
+    },
+    {
+      "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+      "company": "See headline",
+      "source": "Security Affairs",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T21:11:23+00:00",
+      "summary": "Hackers breached Google’s cloud testing environment and stole code from two Gemini models, raising concerns about AI industry security. Google has confirmed that hackers breached a cloud testing environment and stole code from five Gemini AI models. The intrusion happened over a single weekend, raising concerns about...",
+      "link": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "company": "See headline",
+      "source": "BleepingComputer",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T20:36:45+00:00",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "company": "Google",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T16:11:48+00:00",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting...",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": [
+        "IT/SaaS"
+      ]
     },
     {
       "title": "Hackers breached Citrix’s cloud service for managing work devices",
@@ -1126,21 +1139,6 @@
       "tags": []
     },
     {
-      "title": "SRK’s Red Chillies Website Reportedly Hacked",
-      "company": "SRK’s Red Chillies Website Reportedly",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T12:38:32+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY1hEaFdGNmQtN1R6OTN6Q1dzaS1JX20tSDVEemxBQWpYVnFfa00welQ0Yy1vdWJXUHJ2eVp2VkxFVUZPWlJVU3EwdU9tYm9rNWtpbk4wUGxhYlZWVVY5R0ZsNkJzVjRLcDl6MWVZXzRhQXhXRkkzX2ExbVdMMHZ0cVJsdHFYakdVaUE?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
       "company": "Action for AIDS Singapore",
       "source": "DataBreaches.net",
@@ -1164,6 +1162,36 @@
       "date": "2026-12-29T12:37:33+00:00",
       "summary": "Singapore Pools involves betting pools, not swimming pools. Fabian Koh reports: The personal data of almost half a million Singapore Pools users were compromised in a cybersecurity incident involving a system used to verify their identities when opening or reactivating accounts, the betting operator said on Tuesday...",
       "link": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Shah Rukh Khan’s production house Red Chillies Entertainment's website gets allegedly hacked, showcasing",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T12:12:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNdm5GOUlNQjVfNnB0SEQ3Z3E4Y25Hd3lFU2thSXJGUTBNUFJrN25DV3ZCWEk1d3pBalFzNTRLcGhZaW5RTHEzd0dNc09jT2VDcXhSSHY5c1g1WnlzOEdDNXUxSE9XOXBOOEFzS3pLQUtmMHdzU294YWJrSGFaVGpFS241dk9qRTVsSTdJYWhnTEM4Z0JUajhsR29hWk9JUE9yZUlxUlFqSFQ2bklhU3p4SXNKV05uOFJKSXN4QnZ1QXctMVVXVzVBZHR3a1ZXR1ZVNEV6c2x4Qnd3MG5tdzZubndtOEJtUkl0alVaQk56T3kybzRhVWp5U0NyUFZaTVhiMTlYNmdsd1hiSlFPSjBXd19DaDdJZlRCclhXaUJubjA4UHRTOS1HWU4zOTlwVXc4R1RvZm1GWEtucE9BWUxmS1dSOFdOVU5MNkFxNXZVdko4Vjhvbm56VWRaT01IcERXSmYwWTdDZXlrQlnSAfACQVVfeXFMTkZVTDRJNXFpMHlRdTJWckNfOVBtLXFLMGljTlJXQXRGZDZQNGxkSERNN19FejBCXzhxbzdTbmEtc25KS0p5R3RjZ2NVcTRFbUg3MWhHcTJwb25pWDNuUGQ4SU1BS1pBMFF2YlZuYUVidU9TNHpPckdNY3c5b251Y3JoN3FsQThaRTJZOXV2UnlzMWNkZDJfc0N3ZW9GVUR4eTAxUUYtaWYwcF9TSVBiZnZoMlZaYnd1UzRzYktvY0FrdzRKNHRkNVdVQngtdTFsWEI4Ym95OWMxZzBqcWhKVmF1bUtlN1p3RVdaOElxNXQwN0dMVVFJVkloWFM4a01YSFlzcmhob1loUjVwMThoV2hsSjJjLUpzdGFfQkYyNTFfNkpvMjJGdjhHbERSMUV0NjVQRklSZUpIaW5KMkZ4YWZjMWtLWWdrSUNnY0VCVVJNSTdDX2FiTXhKVjNSWjBRZzBIcGF4N0F3TlFFd0pkRzQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Shah Rukh Khan’s Red Chillies website reportedly hacked; alleged hackers leave a warning",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T11:51:25+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmJFRDJ1dFU4QUdGVDZ4QXJhdWt0QWJYQ1RsWVNfc0lQUFNNUkxUcTBPTzVOYmM0UTFLeUZ0bWpuNk1PSlhmdFlFM1JBMUNPcXJpT1pvcERoWXVZZXg5Ul9FQk1SOFlNTUlwSXpsSXp4Nkd6eTc3cllmeGxMcTdNSVBwWlM5QVhFSHE2WDhnbWZ3NHB4NVJ3NnRtSzVhWFMtQ0h5N1N30gGrAUFVX3lxTE8tR19jc2YzdWo0YWVlV200T2JqUG43VVpsT25uWmdGRTNKbnhHaGZNVzJYMWswU2wwNWVJcU9pNGtoNkdRYnBSVkF0Sy1ZaGJUalFIcEhKTzg4U05TaGJNSElUbHR6S000YzJSTmxHVmdxUUc3dUJ5ckFqS3k2VllrcFl4MVJweVF6UXRPcVFqMG54RXpoNE52VzNfc0pYX2ltelY3U0RzVURGWQ?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1218,6 +1246,21 @@
       "tags": []
     },
     {
+      "title": "'Hacked by Clara': Shah Rukh Khan's Red Chillies Entertainment targeted in alleged cyberattack, viral mess",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T09:45:28+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZXhNS1ZVZXlkZjdyOHVGUXc0WnJ4bjA3c0xkQmxfcXVPSWthaVlMdzNETDFfMG9Qd05GWTJWRnBGTWtGY1BrWGhZY1pCbDR2cTA3N2hGazRDcmFTUHcwNnQzQmVSRkNyRnNSaFJ1NFJmR21fZVFBZWMxVjBRLTcyd2xTVU9xcDNDelJQNnlWM3NTTUY5LXhhUUYwdS1DeVBFbHBXTWZ6NWx0WXg2TWxtS2FneDJLVG1WQUo5Z29uUTNmXzFFaEhxd3hxelVza0hFX1Y1ak9SWHdsVnI3TkdOd3puQV8zaFpVQmR4Y0hKclpfQkJxa2kwLXhzeHN2Q3hWcEFoQ0pwTnMxQ1JMNTZPZlA5R2xDSnFWQUJNelFIejQ0T2hTUEhMazhEaVhwQdIBswJBVV95cUxNT2ZkaFlPamU3MmYzTmsxMDNLU3ZUVDYwX1BWdnQ4N3VoU2tjM3IxYlludWJLTnYteF9UM0Rac1FnUUxEZ1hXR3Vrc0ltWnFwZ2pua0tMLXN5NXU5T2pmYVBBVzlpdHNod2xpaDRzU3ZGbDdVaUl6NEEySGdORlRPdzIyWTdrY2ZtX25jQVJ1OXFvRmhySF96cllBSUEwREsxR0dMdmlxa2xjYmgzV3hENjQ2Qk5uT3J6WGpxUk9uY0tfQTVnV014QmkwQnFWTFFzZEtRZ0p5dEVORkFxMXVMSEhBX1RZa3BqbXF4allKQnFJRWVTMlh6WGlDT0JOM2hDUjJpOVM0dU5jRkUzUHJIVGgtU25BRkNZZ2F0QWk0QWtMcXhGdC1Mc1FSSTQyM0tBWDVn?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Digital Agency confirms possible data leak of public officials’ personal info",
       "company": "Digital Agency",
       "source": "Google News - Breaches",
@@ -1226,21 +1269,6 @@
       "date": "2026-12-29T08:31:00+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmpkNWFUTnZzZlhNVVZCdDgtZGxpbE1fbHkyVi0tNWV2eTduWm8wZVl1SVU2dHRrdFhERFJBdEdmdndhbXBSR2xhMTFqMjVpY2k0T3JFaGEwWG42V3R6elZxaHhqMWp3MGt2dURfU3pFazJkeHdyOU5RM1d0MGt1WTcwTVNFQQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Hackers Breached Samsung Through a Vendor, South Korean Lawmaker Says",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T08:09:52+00:00",
-      "summary": "Hackers reportedly breached Samsung through a compromised vendor certificate, exposing 1,600+ phone numbers and 145 employee names. A South Korean lawmaker just confirmed what cybersecurity people have been warning about for years: even a company with the biggest security budget in the country can get hit through the...",
-      "link": "https://securityaffairs.com/206805/security/hackers-breached-samsung-through-a-vendor-south-korean-lawmaker-says.html",
       "photo": "",
       "country": "",
       "records": "",
@@ -1351,21 +1379,6 @@
       "summary": "Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused. Yet the earliest evidence rarely sits inside the vendor's network....",
       "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
       "photo": "https://www.recordedfuture.com/media_1b6ed6f8ad78ec1c5fc2271d42c76caa5f99ab075.png?width=750&format=png&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
-      "company": "See headline",
-      "source": "Security Affairs",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T19:18:30+00:00",
-      "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected. The company has now...",
-      "link": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
-      "photo": "",
       "country": "",
       "records": "",
       "score": 30,
@@ -1530,6 +1543,23 @@
       "tags": [
         "Banking/Payments",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-23T20:00:16+00:00",
+      "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Government"
       ]
     },
     {
@@ -1720,21 +1750,6 @@
       "date": "2026-12-28T10:09:56+00:00",
       "summary": "Discussion started by latein.",
       "link": "https://shiftdelete.net/en/samsung-data-breach-partner-hack-chip-division-1625-records",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Ask HN: How to find families who are concerned about their privacy?",
-      "company": "See headline",
-      "source": "Hacker News (forum)",
-      "category": "Cyber Incident",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-28T00:41:15+00:00",
-      "summary": "I am building a family AI assistant that runs locally on a mini computer. It is getting better at supporting a family, but I am having difficulty reaching families who are concerned about their private data. I have already made pages on Facebook, Instagram, and X. Have no followers. I am trying to find out how others...",
-      "link": "https://news.ycombinator.com/item?id=51079950",
       "photo": "",
       "country": "",
       "records": "",
@@ -2443,7 +2458,7 @@
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-20T08:23:22+00:00",
+      "date": "2026-12-20T08:00:00+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWpqSWV4RUtjYm55NmczMlcyaFVTWGlybEpWLVJGX09ZT0VQY3owMmpGSDZSWUhvaVF2eTcyc3lqb3pHenhabjRqSEJibE0ybklIOXY3bS1sek9qME9mdkgyUHhyTWEwNGR6eFdZVGItWFlSSk42eUFkOHRST2gwTkpvelZvM0RkNEQ2dTdCQ0stY1V4ZXUxRzdKWWtoY3JvaFBSM0t1RWFjeGNBcVI5eENtSWluSFpIZURQSXhkVEhHYnVQQnRjNHRJNmNWck5nY25Dbl9n0gHbAUFVX3lxTE5tT3Z0RjA3NkYzV1B3Y0tPZHpmUGVCUk1TTUl4Z0pla2VIYW0ycDBaUXVlNkVDM25hRkYwc0QxQm1WV1JOSHVPOV80RlBaRjY0X2oyd3RmenFkdXhCVTRxVEVlUk5xcE9OVnk4THpUT09adU9TZzFGYXJPZTF3amYtYmhDZVNZT2hya0J0NmpiaE5IRzExeHB5d0Rub2FhdjVCck5ycVFUTkd0UkRNcFNubVhGQVIyaUpmYmlPRl91aldtdDlwZC01S0ZLUkRCWklhaFlLMFJzUTNmYw?oc=5",
       "photo": "",
