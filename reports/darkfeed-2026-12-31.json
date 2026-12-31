@@ -5,11 +5,11 @@
     "Have I Been Pwned: 15 items",
     "DataBreaches.net: 10 items",
     "BleepingComputer: 5 items",
-    "The Hacker News: 17 items",
+    "The Hacker News: 18 items",
     "Krebs on Security: 5 items",
     "SecurityWeek: 6 items",
     "Infosecurity Magazine: 25 items",
-    "Help Net Security: 2 items",
+    "Help Net Security: 3 items",
     "Dark Reading: 12 items",
     "Recorded Future: 16 items",
     "CISA Advisories: 2 items",
@@ -17,10 +17,10 @@
     "CyberScoop: 3 items",
     "Security Affairs: 3 items",
     "GBHackers: 4 items",
-    "The Cyber Express: 7 items",
+    "The Cyber Express: 8 items",
     "ET CISO: 1 items",
-    "Inc42: 3 items",
-    "YourStory: 1 items",
+    "Inc42: 4 items",
+    "YourStory: 2 items",
     "CSO Online: 7 items",
     "Graham Cluley: 11 items",
     "Malwarebytes Blog: 10 items",
@@ -34,25 +34,6 @@
     "X search: skipped (set X_BEARER_TOKEN in .env to enable)"
   ],
   "items": [
-    {
-      "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T06:05:33+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 85,
-      "tags": [
-        "India",
-        "Banking/Payments",
-        "Ransomware"
-      ]
-    },
     {
       "title": "RBI Directs Indian Banks to Test Defenses Against Cyberattacks and Financial Fraud",
       "company": "See headline",
@@ -69,6 +50,25 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "₹92-crore bank frauds, ransomware attacks and dark-web leaks: Here are some of the cyber incidents that put India Inc on alert in 2026",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-28T06:05:33+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVlF6ZmFsODNkZ0tqYXh3M09peldZZm5IZXM1aGxhM0RCNXBwR3JyRHFHX2NmbkRjSk1pUVl1MFpfUThtU3dEbFh3T0xka2ZNNDdUeGI4aFo4M082TmFQWTI0dnBYcEo4LTFENnpFQlJFUjlGQXFfTUhpa0lnaGdjRFdoTjY3Ul81M0NST09hUi1QM0RqOWkwdDIwU1MtaWFrZEFOckE1bXh2SkF1Y3IxTVRjSU9FX25vYWpTOGpza3RYT0E5Nzlja2xaZzUtd0VidnVZZWtGOV9Vd2kyU0w2UFhxc3VMNUVneWlGbnV3SEVLN2RKazhvTFFBaWZxcWJiU3NMQUt1UGdRd9IBlwJBVV95cUxNTFpLeWs3dDctREVFR1F5ZHo5am9ETkdwMXV5dGRwaDRJdUw2OXBEVmtFd0RGR0ZTVDcwMjBYNHp5LWlmcTI0Vl9JanJOTWlDMEZxY0kyMGFySjFjWERUTWtvVEVqMGQ0WHd1djZ1X3czMXAwMDV6eE1rUHZiZXFyUnpFY2RMU0k5bkR1TmhnZ0M2OFJob1pDUUtnWGdzbnZ2UG1BQkRnNWNHalZadDNzTTVFQUlXUnVnWXkzNjNVZEd4cVg4Y2djQnJreGV2S0tNUG5MUTZHMlVsdnJxTEEtZnJRQkxMOUowdkotb0FxRWVSMHp2eGNhNUpDbkdyc0hDS1RyOV9uY1Y1Y2JUemhWbnlZWW9VU0U?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 75,
+      "tags": [
+        "India",
+        "Banking/Payments",
+        "Ransomware"
       ]
     },
     {
@@ -90,24 +90,6 @@
       ]
     },
     {
-      "title": "4th Indian financial company hacked in 30 hours | Punjab & Sind Bank was also hit by cyberattack | Inshorts",
-      "company": "4th Indian financial company",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T12:13:18+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTExtR0ZkOGtmb1lwNGFOc0hpdUJ0TWJkd0tPSFNObi11UVAzYjZZLS1JemFsNV9iSmlQM0lnT3Y4SWpWal84UGdQYlBFMFloWkdMZTdjakxPQWd5djV6YzNyMjRjQ3JuSWl0Y29xWnZSWjR6emZPQnJyTHVxOWU4MGphUdIBiAFBVV95cUxNcHpTNzBpX3RwbGI2dl9pdDBBdjR4YzlXRlRXcGthTGc3R2xDOWJ1WUU2QW5DUmtLLWhta3hKMkRCeTJJbFlPWFRwa3pCc0VRWF84Wm9yZno3QkM0OE1Idi1ibElqZ0xrcklHMF9Wbm1uLU1CeGl3dG9kZWpvZWpOaXlXX1NuS3V5?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
       "title": "Bank of India Halts Fund Transfers After Suspected Data Breach",
       "company": "See headline",
       "source": "Google News - India Breaches",
@@ -116,24 +98,6 @@
       "date": "2026-12-28T11:31:25+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uN21kcU9Jbk4xOVh3X2UySTdobXRYenhrSkVwVmFSTFFYTjRFVnk1THdWdFhJME10dzUxVVlzN0Jvd0FVUXJ1dHA0SHhWM0FyV1RCLTF2LTV1Y0haay1wSl9kWVo1cm96MWxuUFgxWFpaajA3b0hkQmVNNjdrQQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 70,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T05:40:35+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzgyVk44b0pDM3BnQTIzOGxWRFBaVXVUZDBBbS1XMTBaR3hPZjA2YXViQ21YRXZiOHBqdXhlWXlsZjYySlEtdFA4ZnVFSS1jZEl4Tmd4VEZNbjZJWFg3WVliYXlyRjFkZHZHV1JNVFppa3BibnhxM3dCaDA0SHVrWmV2aUt2MFliZWZmVXdVLUFZdw?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -196,21 +160,38 @@
       ]
     },
     {
-      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
       "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Ransomware / Extortion",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-29T05:00:33+00:00",
-      "summary": "Police, fire, EMS and 911 staff were more likely to name insider misuse than ransomware as their field’s biggest cybersecurity risk. Mark43 surveyed 472 of them across the United States. About one in five picked deliberate misuse by people who already have access. About one in ten picked ransomware. The records at...",
-      "link": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "date": "2026-12-28T05:40:35+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzgyVk44b0pDM3BnQTIzOGxWRFBaVXVUZDBBbS1XMTBaR3hPZjA2YXViQ21YRXZiOHBqdXhlWXlsZjYySlEtdFA4ZnVFSS1jZEl4Tmd4VEZNbjZJWFg3WVliYXlyRjFkZHZHV1JNVFppa3BibnhxM3dCaDA0SHVrWmV2aUt2MFliZWZmVXdVLUFZdw?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 60,
       "tags": [
-        "Government",
-        "Ransomware"
+        "India",
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "company": "Zoho",
+      "source": "The Hacker News",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T01:18:44+00:00",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank...",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Banking/Payments"
       ]
     },
     {
@@ -368,23 +349,6 @@
       ]
     },
     {
-      "title": "Jio Payments Bank Suffers Cyberattack, Hackers Reportedly Steal ₹3.63 Crore",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T09:15:41+00:00",
-      "summary": "Jio Financial Services confirmed a cyberattack affecting a third-party system used by its wholly owned subsidiary, Jio Payments Bank. Media reports citing a police complaint said unidentified attackers moved approximately ₹3.63 crore through more than 100 unauthorized transfers in 17 minutes on December 19, 2026. The...",
-      "link": "https://gbhackers.com/jio-payments-bank-suffers-cyberattack/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-7e53184ff5-Jio-Payments-Bank-Cyberattack.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
       "title": "Booba Project Ransomware Group: Victims, Leak Site, TTPs & IOCs",
       "company": "See headline",
       "source": "Google News - Breaches",
@@ -451,6 +415,23 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Dieckhoff Textilsysteme claimed by payload",
+      "company": "Dieckhoff Textilsysteme",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-30T22:50:57.322565+00:00",
+      "summary": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom manufacturing, branding,...",
+      "link": "https://www.ransomware.live/",
+      "photo": "",
+      "country": "DE",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Healthcare"
       ]
     },
     {
@@ -556,23 +537,6 @@
       ]
     },
     {
-      "title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
-      "company": "Is your WhatsApp",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T05:59:30+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnBMeV9IQVZwQkNubEJyc3BodmpKTk9tV3RzUlhRZ3hEbjh4MEpTcnppR1VUakhUR1YwYzlTOGttZWI5UlgyWlcwTFpNcnA5WWZOc0tQQkZ1cWtNbm9FbDU3dWcxWGZPTkh3YWhpUnlWREdxbS1ZSjVCck5JbVQ4SVFzUTNndDZsMEluZEVpblJvYk5fUjY0anowd1J1OWNkSHpheTA1NFpBc0s5YmQzMW5yN2xWVzFUZ3RZMjlnUWRIMjl6VzdkYzc5X1ViT0I5RlVXR1dRY05keENCN2g0MDQ4X3hiSi1VblcxSzlCbzjSAfYBQVVfeXFMTkxpOF9rdkpCWnU0cUJZYzRNZlVnOGd0QklOcnZDQVZ6WTdoX3VjenZRWFN4QTVYMEh6TTVJZHdqS0V6UnR1d2hwNFpnUXJMNkJTVDh5YmliVF9pa2hnWXhZVXU5UW5iWk5oRjhpc2ExNXZET0szNnVzNU85ZGEzWFdjV014eWJjSDZ2LVNxdWtURURseF9MNVRnMWtjRDVfeUhMczFYR1lya2lhNmctRUpva2RWeGlINU5zMDY0ODBDY08wWkZKMUd5a0tTMUlGV0JsUFBMTXNTLTVzM215UG5MS1ZDRkZEb09wd0xvSjJmZ244bXh3?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "India"
-      ]
-    },
-    {
       "title": "Quest Diagnostics breach: 2.45 million patients notified",
       "company": "Quest Diagnostics",
       "source": "Malwarebytes Blog",
@@ -624,6 +588,68 @@
       "tags": [
         "Government",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Zoho Confirms Customer Data Exposure, Says Passwords and Application Data Are Safe",
+      "company": "See headline",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T06:02:27+00:00",
+      "summary": "A security incident at Zoho has exposed information about some of its customers after attackers tricked two employees and took over their work accounts. The company disclosed the Zoho data breach on December 30 in a notice by Peter Balaji, saying customer logins and application data were unaffected. Zoho attributed...",
+      "link": "https://thecyberexpress.com/zoho-data-breach-sensitive-information/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/Zoho-data-breach.jpg",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Chicane: Open-source deception proxy for AI attackers",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T06:00:49+00:00",
+      "summary": "Manifold Security’s Chicane is an open-source reverse proxy that sits in front of a web application and hands AI attack agents fake credentials, decoy APIs and false confirmations that their edits went through. Ordinary visitors reach the real application. A 403 response tells an agent its approach failed, so it...",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "The identity security blind spots attackers are counting on",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T05:30:46+00:00",
+      "summary": "What happens when a fraudulent job candidate gets access to company systems, an AI agent has more permissions than it needs, or stolen credentials go unnoticed for months? Over the past year, we’ve covered numerous reports looking at how identity-related threats are changing, where security teams are struggling, and...",
+      "link": "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Voided Cybercrime Forum Breach Exposes 14,435 Accounts and 10,402 Private Messages",
+      "company": "Voided Cybercrime Forum",
+      "source": "GBHackers",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T05:02:48+00:00",
+      "summary": "On December 28, 2026, an actor using the handle dlresv published a database dump of Voided, an English-language cracking forum built around combolists. The release covers 14,435 accounts and the forum’s private message store. It came five days after the same actor claimed a dump of DarkForums. That forum’s...",
+      "link": "https://gbhackers.com/voided-forum-data-breach/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-37ce8f3af4-Voided-Forum-Data-Breach.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "Retail/E-commerce"
       ]
     },
     {
@@ -753,21 +779,6 @@
       "tags": []
     },
     {
-      "title": "Fortinet Uncovers Malicious Chrome and Edge Extensions That Steal Banking Credentials and OTPs",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T10:54:23+00:00",
-      "summary": "FortiGuard Labs has documented a multistage campaign that installs a malicious browser extension and a remote-access module. Together they steal banking credentials, cookies and one-time passwords (OTPs), mainly from Brazilian targets. The attackers pose as Microsoft components throughout the chain. Fortinet Uncovers...",
-      "link": "https://gbhackers.com/malicious-browser-extensions-3/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261230-dab24e62e4-Fortinet-Uncovers-Malicious-Chrome-and-Edge-Extensions.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
       "company": "See headline",
       "source": "SecurityWeek",
@@ -813,36 +824,6 @@
       "tags": []
     },
     {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T05:18:45+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -...",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
-      "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T05:00:04+00:00",
-      "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same...",
-      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
       "title": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
       "company": "SBI",
       "source": "Google News - India Breaches",
@@ -858,6 +839,23 @@
       "tags": [
         "India",
         "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
+      "company": "Is your WhatsApp",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T05:59:30+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQnBMeV9IQVZwQkNubEJyc3BodmpKTk9tV3RzUlhRZ3hEbjh4MEpTcnppR1VUakhUR1YwYzlTOGttZWI5UlgyWlcwTFpNcnA5WWZOc0tQQkZ1cWtNbm9FbDU3dWcxWGZPTkh3YWhpUnlWREdxbS1ZSjVCck5JbVQ4SVFzUTNndDZsMEluZEVpblJvYk5fUjY0anowd1J1OWNkSHpheTA1NFpBc0s5YmQzMW5yN2xWVzFUZ3RZMjlnUWRIMjl6VzdkYzc5X1ViT0I5RlVXR1dRY05keENCN2g0MDQ4X3hiSi1VblcxSzlCbzjSAfYBQVVfeXFMTkxpOF9rdkpCWnU0cUJZYzRNZlVnOGd0QklOcnZDQVZ6WTdoX3VjenZRWFN4QTVYMEh6TTVJZHdqS0V6UnR1d2hwNFpnUXJMNkJTVDh5YmliVF9pa2hnWXhZVXU5UW5iWk5oRjhpc2ExNXZET0szNnVzNU85ZGEzWFdjV014eWJjSDZ2LVNxdWtURURseF9MNVRnMWtjRDVfeUhMczFYR1lya2lhNmctRUpva2RWeGlINU5zMDY0ODBDY08wWkZKMUd5a0tTMUlGV0JsUFBMTXNTLTVzM215UG5MS1ZDRkZEb09wd0xvSjJmZ244bXh3?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 37,
+      "tags": [
+        "India"
       ]
     },
     {
@@ -919,7 +917,7 @@
       "confidence": "Confirmed news",
       "date": "2026-12-25T04:55:52+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -979,21 +977,6 @@
       "tags": []
     },
     {
-      "title": "Waller County Sheriff Office claimed by rhysida",
-      "company": "Waller County Sheriff Office",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-30T15:03:02.058530+00:00",
-      "summary": "Waller County Sheriff Office 7,897 inmates, 11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468...",
-      "link": "https://www.ransomware.live/",
-      "photo": "",
-      "country": "US",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "company": "Google",
       "source": "Hacker News (forum)",
@@ -1017,6 +1000,36 @@
       "date": "2026-12-30T09:17:59+00:00",
       "summary": "Discussion started by AlexITC.",
       "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T05:18:45+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -...",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T05:00:04+00:00",
+      "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same...",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
       "photo": "",
       "country": "",
       "records": "",
@@ -1430,6 +1443,21 @@
       "tags": []
     },
     {
+      "title": "GC Biopharma confirms internal documents leaked after cyberattack",
+      "company": "GC Biopharma",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-28T09:40:03+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFMFV4aml5S3FlWG9hR3FIeWg5bmNUa0FqZElnVkZ6bjBVb3prUzJha293cnBNNjRJY3hSak45ZUVqcFNBaVdVVVh1eWZseHc1Nks3dEUxYUdvY3UyY2dMQmNIcm9zal95U2FYU0tkOGdlUHZCTzlVaHdoMA?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported",
       "company": "Coinbase",
       "source": "The Cyber Express",
@@ -1453,38 +1481,6 @@
       "date": "2026-12-28T08:01:00+00:00",
       "summary": "Last week on Malwarebytes Labs: How to set up your new phone safely this Christmas Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026 Apple fixes exploited iPhone flaw in latest security update Coinbase customers’ stolen ID details could fuel identity fraud Yazio breach exposes deeply personal...",
       "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "company": "Intruder",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T04:34:56+00:00",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have...",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "IT/SaaS"
-      ]
-    },
-    {
-      "title": "Samsung vendor hack leaks over 1,600 employee phone numbers, 145 names",
-      "company": "Samsung vendor",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T03:00:56+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWhFVE9lZEhXSFVnc3MyODdiendlVnViZ2xBb2Y3UENCcHg0SWt1ckI5YlBiZDJZR3hqNWhMbWRVR191cWNDQURPUEFGeEdHXzVncExXTDA0dm5Tb0ZocjRkcVRBUU5DWUZQbnFCbnF1UUowMHM4azczY0s4cUdCM0FMTlFwUVZpbE5FMUh0WUVDcU9qOWFYVHNZUGZJZXZ0dHVGTHY1VGJOMDZmOEhCa0dNcVEyaDFjek5HeEFLVnRKZjFYWmg1VDk4R2Jxamo30gHWAUFVX3lxTE0xOFJIVF9IZmcza0d5QXNEZXR5NVVPcElaQ0MxbkhaQVdjYkNXdW95WEpfRUxYMFMtb1cxYzgzMEpubHRLb0RjeFVKZ0lUSWpfTUp0dVdkcWNMc1dnMmdiM3VhS0FNdWFwdUxwWUVhQnVTZ3N6UFhWZFhaaFpqX2hNRUo0RFZmRC0zZElad0NVNDJ5TzY0TlFzMTN2UmN6QndmRFgxZkVHZmMyR3ZpU1ZQZ0kzNVVJTVpzYVhkTkRMdGZHZDRrU3pMaXhfcVQtdVZHTW5qSVE?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1757,6 +1753,38 @@
       "tags": []
     },
     {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "company": "Intruder",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-28T04:34:56+00:00",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have...",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": [
+        "IT/SaaS"
+      ]
+    },
+    {
+      "title": "Samsung vendor hack leaks over 1,600 employee phone numbers, 145 names",
+      "company": "Samsung vendor",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-28T03:00:56+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWhFVE9lZEhXSFVnc3MyODdiendlVnViZ2xBb2Y3UENCcHg0SWt1ckI5YlBiZDJZR3hqNWhMbWRVR191cWNDQURPUEFGeEdHXzVncExXTDA0dm5Tb0ZocjRkcVRBUU5DWUZQbnFCbnF1UUowMHM4azczY0s4cUdCM0FMTlFwUVZpbE5FMUh0WUVDcU9qOWFYVHNZUGZJZXZ0dHVGTHY1VGJOMDZmOEhCa0dNcVEyaDFjek5HeEFLVnRKZjFYWmg1VDk4R2Jxamo30gHWAUFVX3lxTE0xOFJIVF9IZmcza0d5QXNEZXR5NVVPcElaQ0MxbkhaQVdjYkNXdW95WEpfRUxYMFMtb1cxYzgzMEpubHRLb0RjeFVKZ0lUSWpfTUp0dVdkcWNMc1dnMmdiM3VhS0FNdWFwdUxwWUVhQnVTZ3N6UFhWZFhaaFpqX2hNRUo0RFZmRC0zZElad0NVNDJ5TzY0TlFzMTN2UmN6QndmRFgxZkVHZmMyR3ZpU1ZQZ0kzNVVJTVpzYVhkTkRMdGZHZDRrU3pMaXhfcVQtdVZHTW5qSVE?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
       "company": "See headline",
       "source": "The Hacker News",
@@ -1851,36 +1879,6 @@
       "tags": [
         "Retail/E-commerce"
       ]
-    },
-    {
-      "title": "Cloudflare sees 3,000% surge in cyberattack calls in December as AI hacking takes over",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T03:48:22+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVNVbE9jbm1wS0F0OTE3a0tSOFdsRDhrU0lXd01Mc0c1ZEY3SlM3Vy04SXFLMEZTWkxkMFNmVzZPNnZlclNPTUJvTHo0ZS01RldWbFdRVmFiZDgxQV9yUng2Q1RLVkdrVFNBMjJ0TkMtek0xQU1La0dLUFMwMTVnVWNNLWlDVGZNRFVvbHhKTVJtWnhTclVoajZpUkYzdUgwUDJScGRhUDVoMlY4ajJSNElyQVFLQzVETFduRGYyR29Od3hJN3B1TjVkNXFlMXMwQmZlQmFFNjlHY1dfemVEaVZNUmhhUdIB6wFBVV95cUxPZU1BYVM5bkFuTVpxM1RSV2lIcHRYOW5sbWlza0pkVjBJQzBGMGZyZFljYzh3OXpQZTN3b2x2RExhUDRfNTVlUGVuaWxzWXZCcF9HZ09aZWdDMktGMm9OVXVvQUpYUHFKOWNZcHNsUHQyb0NJQW10Yll4M2NLMEM3elNweUFtXzQyVmFXNzZjdXVGVzQ0T3hxbGktVGhneXYzQ2tBbEs5SVpSSHZNdUZzWk14em9pMmI2WmJlM0xUeGxaQUJ1c3B6VnhHbTYtWExVZzcwbEliRU5NdEkxdTMzNFQyb1o3WG41bVRn?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T02:43:51+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWp4LTRIUjNndlVNamxXbFFqTmd4elBqd1BramlYZ25LcV9IdTU2aF9QaW16b3hYRmVsZjJRTnN1NDFYY3ByWUtrdjJTV2xadnpHbUdBa0YwRjhDNlVWaVhWeldSU045YkdrQ2NvYXBHMTd4aVF4U0dOYnczLW52V1RCbEVjWmg4alBGXzhjMmxoaVZHWGNoYzAzX2tqY2RiX2tNbF9MLXJvTGI1QnIyQTFKVHRDZXNJNGRlVzNRSWZubnBnbUZmWllBandVdU5hVFdpMTNhbi1CbHVPTTIzNm9QRHZlZE400gHvAUFVX3lxTE1aZ3Item5lNmZfeUMzTTJWTVNabzJtYjBxT00yaEdXc3lEY3V2Q2s0M3MwcHZCVjN0amRtX21YNUlXMWp1ZjlDNTdqQWZRTVVoWGJkWk1RVml2MEUyLU1NTV9NeHhrbWNoeG1oRlE1Q1JILWk5M3BIZzQyT21HSWs4UW9jUFBmT2dvTW93Mm9nWTJJeVk0M29YZEJnbWk5R0pKbmxLUU5pSzFiMDZXQzB2RnU2NmJEUEFjOVNaRTM1ZWRrcDhlSXQ0ZzhLelJFZ0puNzZjMVd3aU03Yk9OU0plMHV0NXNHcmtTWmJSVVlr?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
     },
     {
       "title": "What 700 hacked European supermarkets reveal about India’s cyber security blind spots",
@@ -2205,6 +2203,21 @@
         "Government",
         "Ransomware"
       ]
+    },
+    {
+      "title": "Data breach at South Korean power corp leads to leak of classified military documents",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T02:43:51+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWp4LTRIUjNndlVNamxXbFFqTmd4elBqd1BramlYZ25LcV9IdTU2aF9QaW16b3hYRmVsZjJRTnN1NDFYY3ByWUtrdjJTV2xadnpHbUdBa0YwRjhDNlVWaVhWeldSU045YkdrQ2NvYXBHMTd4aVF4U0dOYnczLW52V1RCbEVjWmg4alBGXzhjMmxoaVZHWGNoYzAzX2tqY2RiX2tNbF9MLXJvTGI1QnIyQTFKVHRDZXNJNGRlVzNRSWZubnBnbUZmWllBandVdU5hVFdpMTNhbi1CbHVPTTIzNm9QRHZlZE400gHvAUFVX3lxTE1aZ3Item5lNmZfeUMzTTJWTVNabzJtYjBxT00yaEdXc3lEY3V2Q2s0M3MwcHZCVjN0amRtX21YNUlXMWp1ZjlDNTdqQWZRTVVoWGJkWk1RVml2MEUyLU1NTV9NeHhrbWNoeG1oRlE1Q1JILWk5M3BIZzQyT21HSWs4UW9jUFBmT2dvTW93Mm9nWTJJeVk0M29YZEJnbWk5R0pKbmxLUU5pSzFiMDZXQzB2RnU2NmJEUEFjOVNaRTM1ZWRrcDhlSXQ0ZzhLelJFZ0puNzZjMVd3aU03Yk9OU0plMHV0NXNHcmtTWmJSVVlr?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
     },
     {
       "title": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
