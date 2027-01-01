@@ -27,7 +27,7 @@
     "ESET WeLiveSecurity: 11 items",
     "Kaspersky Securelist: 2 items",
     "Unit42: 3 items",
-    "Microsoft Security Blog: 4 items",
+    "Microsoft Security Blog: 5 items",
     "Google News - Breaches: 25 items",
     "Google News - India Breaches: 25 items",
     "Hacker News forum: 15 items",
@@ -143,6 +143,23 @@
       ]
     },
     {
+      "title": "Ransomware Victims List | RansomwareRadar",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T14:59:54+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 55,
+      "tags": [
+        "Ransomware"
+      ]
+    },
+    {
       "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
       "company": "See headline",
       "source": "The Record",
@@ -194,14 +211,14 @@
       ]
     },
     {
-      "title": "Silent Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "title": "Silent Ransom Group / LeakedData Ransomware Group: Victims, Leak Site, TTPs & IOCs",
       "company": "See headline",
       "source": "Google News - Breaches",
       "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-12-31T09:46:19+00:00",
+      "date": "2026-12-31T11:27:29+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wVVlVdFRESUx2WUJlMWhqdFVhVGhRRHlFeVp4V0Nka3hOR3NHS3lOUzQ1UUlpLV8tMkhuLWVOX0d2dHZFMGRaNkxENFRqSFBPNWZwUjRFMGVmalQtLU5COFc0LVNDQUczZ3MtMHZLbjNUT2NnNnhJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYndvUlp3Z1Fmck9qa0pYOGFLY05XdGtWUE9mS3FyYjk2N0FyczY4UjBZNXE1czNoUTRMdEtua0FvWWpDSGgxWkhwOGVHNDRmeXFfdjNaekY2ajR1NTdjbXI5SGMyTHVOMHhINUhZa0VJRzBjLVJ0MEdTOHJJdmx2aUNtMWtYNXBpaEVoOXRxMV95NHYybU40?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -225,23 +242,6 @@
       "score": 55,
       "tags": [
         "Scale: 1 billion"
-      ]
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "company": "Zoho",
-      "source": "The Hacker News",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-31T01:18:44+00:00",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank...",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Banking/Payments"
       ]
     },
     {
@@ -314,20 +314,20 @@
       ]
     },
     {
-      "title": "medsimple.com claimed by Kodot",
-      "company": "medsimple.com",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2026-12-31T16:53:40.507529+00:00",
-      "summary": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams. This database contains: - User......",
-      "link": "https://www.ransomware.live/",
-      "photo": "https://logo.clearbit.com/medsimple.com",
-      "country": "BR",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "company": "Zoho",
+      "source": "The Hacker News",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T01:18:44+00:00",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank...",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png",
+      "country": "",
       "records": "",
       "score": 45,
       "tags": [
-        "Healthcare"
+        "Banking/Payments"
       ]
     },
     {
@@ -555,24 +555,6 @@
       ]
     },
     {
-      "title": "N0n (n0n) Ransomware Group: Tactics and Defense",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2026-12-18T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dWM2S1JCR2lfd1lMT2huV3hqNkZDVW1jaURDZVlPUHZ6V211OE4tN29SMUZnQWxxNjhQX0RVM3l5cmxudDUzRlZYUzRTWHNHS2VaMkRYQjYtM3JvQVJNSjZUV2tDMUF4WktPUDVPaFJEWmFJ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 42,
-      "tags": [
-        "Government",
-        "Ransomware"
-      ]
-    },
-    {
       "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
       "company": "Intruder",
       "source": "DataBreaches.net",
@@ -637,6 +619,21 @@
       "tags": [
         "IT/SaaS"
       ]
+    },
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+      "company": "See headline",
+      "source": "Microsoft Security Blog",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-31T20:00:00+00:00",
+      "summary": "AI is fundamentally changing the economics of cyberattacks. Attackers can pursue more targets, discover exploitable weaknesses, and adapt their techniques at increasingly lower costs. For defenders, the challenge is not only keeping pace with these attacks but doing so economically across their entire digital estate....",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "photo": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-3.webp",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
     },
     {
       "title": "France prosecutors say suspect same hacker behind holiday cyberattacks",
@@ -1051,6 +1048,36 @@
       ]
     },
     {
+      "title": "EzTaxReturn breach: what to do before you file",
+      "company": "EzTaxReturn",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-31T21:40:39+00:00",
+      "summary": "Discussion started by mkyle71.",
+      "link": "https://www.claimdepot.com/data-breach/eztaxreturn-2026-12",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "freshedgefood claimed by iah6477",
+      "company": "freshedgefood",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2026-12-31T20:57:10.238981+00:00",
+      "summary": "Size: 349.6 GiB",
+      "link": "https://www.ransomware.live/",
+      "photo": "",
+      "country": "US",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
       "title": "Hackers breached Datadog system and accessed sensitive data",
       "company": "See headline",
       "source": "Hacker News (forum)",
@@ -1423,21 +1450,6 @@
       "tags": []
     },
     {
-      "title": "Digital Agency confirms possible data leak of public officials’ personal info",
-      "company": "Digital Agency",
-      "source": "Google News - Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T08:31:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmpkNWFUTnZzZlhNVVZCdDgtZGxpbE1fbHkyVi0tNWV2eTduWm8wZVl1SVU2dHRrdFhERFJBdEdmdndhbXBSR2xhMTFqMjVpY2k0T3JFaGEwWG42V3R6elZxaHhqMWp3MGt2dURfU3pFazJkeHdyOU5RM1d0MGt1WTcwTVNFQQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes",
       "company": "See headline",
       "source": "The Cyber Express",
@@ -1526,21 +1538,6 @@
       "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the...",
       "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
       "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Vendor Data Breach Early Detection Guide | Recorded Future",
-      "company": "Vendor",
-      "source": "Recorded Future",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T00:00:00+00:00",
-      "summary": "Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused. Yet the earliest evidence rarely sits inside the vendor's network....",
-      "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
-      "photo": "https://www.recordedfuture.com/media_1b6ed6f8ad78ec1c5fc2271d42c76caa5f99ab075.png?width=750&format=png&optimize=medium",
       "country": "",
       "records": "",
       "score": 30,
@@ -1784,6 +1781,21 @@
       "tags": []
     },
     {
+      "title": "Vendor Data Breach Early Detection Guide | Recorded Future",
+      "company": "Vendor",
+      "source": "Recorded Future",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T00:00:00+00:00",
+      "summary": "Many organizations learn about a vendor data breach from the vendor itself, often weeks or months after the attacker got in. By then, the stolen data may already be for sale, and the vendor's access into your environment may already have been abused. Yet the earliest evidence rarely sits inside the vendor's network....",
+      "link": "https://www.recordedfuture.com/blog/vendor-data-breach",
+      "photo": "https://www.recordedfuture.com/media_1b6ed6f8ad78ec1c5fc2271d42c76caa5f99ab075.png?width=750&format=png&optimize=medium",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
       "company": "See headline",
       "source": "The Hacker News",
@@ -1878,20 +1890,20 @@
       ]
     },
     {
-      "title": "From SBI to ICICI: Major banking data breaches, cyberattacks in India",
+      "title": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
       "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Data Breach",
+      "source": "Infosecurity Magazine",
+      "category": "Ransomware / Extortion",
       "confidence": "Confirmed news",
-      "date": "2026-10-22T07:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORkU2OHBzT24tdUNaS1VtaE1LTnVUMFpxSHpDV2JkU1BBVl9OSVRjRFZDLVFlQ3dSZ2VXUnM0TUlRYmV5TmZQNzFnYlQxY2VoZDVqOUxhOEs5d0lIaEJOT0s3QWUyNzB6Rlc0V18tOHRqZ3JPSkphYmM4VHljYXBGd0pGczBvN2ZHTmRzeWhJMjhnTW00dEt5ajZPVkFIc044THdiS3c4YTNLMGkwaVdiVldISk5sSmJKZllKbE51NDhmTGJJVU1NQ2NwNUY0a1dLbkNxSdIB2gFBVV95cUxONThrd2gwY1YzTHdqNGhIc1B3UEltWUhFeG4wM0t0b0NqS19OaldRV2RsYkRueGRfZmpjWHJzbFFOVUZEVnM3aG1RNFBnM3JiLS1ZUHhNVUVjeUhBVjJSVS1zVmpCX3VnblBva2NlbDZoYzZCUzhaU2pMejFWYzRoVHRSQU1iYTNlVjR0UWt2OG43MDlfVDF2Nlg2ekRrVVA2R1VTRnUzdjZwV1pQazZmR2RmNE1aZEdoMHdEUU1NWWxGUEpVMmRLQ21kMHFteXpUeDR1QTNYc2pzUQ?oc=5",
+      "date": "2026-12-17T11:20:00+00:00",
+      "summary": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+      "link": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/",
       "photo": "",
       "country": "",
       "records": "",
-      "score": 20,
+      "score": 15,
       "tags": [
-        "India"
+        "Ransomware"
       ]
     },
     {
@@ -2065,6 +2077,23 @@
       ]
     },
     {
+      "title": "Nestle probes alleged data breach after $80 million ransom demand",
+      "company": "Nestle probes alleged",
+      "source": "Google News - India Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-09T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYmJiZVNNd2dTdjUxRGFtV1QwcERFeE41VXg2NE0yWjlfaThwV2dBS1h5MDBZelBxVGY3SXE4WVhialZkYlNjMnZkNHVqdUN4MjBRTTJWR0lmOXotUHl1dmRWY3k2OTFoZnJXMGVtY2JBVkpSTWdUUEtzLU9WR0d0bmFmRzUtZWtrZW93U0psWkV5a2Y1V1BoSEhPdzAza2RjSVhDQnkzV2h1LWg5aW1mNUNzLTdXczA3OU8yekxrd3diVEpCeHU1NERuSGJXM0tXdkZ0NFc2aHhkQnVDR2NoOWhfNFNXSGtndHlJRm90Zm5DdVBYdTdwdDRUVzVQRFVBT1daYkUyb9IBjAJBVV95cUxPTFlZc3VFU01oZmtSd1dVQy1CY1NiTHNvT0ItdU1FSkJfajNQNDdlTjNYVmpUVVdqRWloUnM4SFplZmVpX3FubC1WOTZhcXVBR1JSajk3TUhrcnVSbEI3bEhud3Y3c0RsbVFISEh0Mm5mX2ZIemNxMi1aZFJrNmZ6OEJIMjZyUlRSVVdSNEtwdjllRnJTZnpoRzloTWJ0eGVzTFI4MWVUdk1VVy1tejl6ZjRQb2djSk9lN2lwYnFFTFJtdlFqZi0zQ3RMSVFtOG9kRHZzaEFZSzNyWGdPd1ZPejJBWS1iTEV5TE9VbmRRQlFucEU0NVJ4azZWNURfekdEVkJQcjJIeTJWMVJr?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Scale: 80 million"
+      ]
+    },
+    {
       "title": "UN refugee agency pleads with hackers not to release health data of 140,000 people",
       "company": "See headline",
       "source": "Graham Cluley",
@@ -2181,6 +2210,21 @@
       "tags": [
         "Retail/E-commerce"
       ]
+    },
+    {
+      "title": "Cloudflare sees 3,000% surge in cyberattack calls in December as AI hacking takes over",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-24T03:48:22+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOVNVbE9jbm1wS0F0OTE3a0tSOFdsRDhrU0lXd01Mc0c1ZEY3SlM3Vy04SXFLMEZTWkxkMFNmVzZPNnZlclNPTUJvTHo0ZS01RldWbFdRVmFiZDgxQV9yUng2Q1RLVkdrVFNBMjJ0TkMtek0xQU1La0dLUFMwMTVnVWNNLWlDVGZNRFVvbHhKTVJtWnhTclVoajZpUkYzdUgwUDJScGRhUDVoMlY4ajJSNElyQVFLQzVETFduRGYyR29Od3hJN3B1TjVkNXFlMXMwQmZlQmFFNjlHY1dfemVEaVZNUmhhUdIB6wFBVV95cUxPZU1BYVM5bkFuTVpxM1RSV2lIcHRYOW5sbWlza0pkVjBJQzBGMGZyZFljYzh3OXpQZTN3b2x2RExhUDRfNTVlUGVuaWxzWXZCcF9HZ09aZWdDMktGMm9OVXVvQUpYUHFKOWNZcHNsUHQyb0NJQW10Yll4M2NLMEM3elNweUFtXzQyVmFXNzZjdXVGVzQ0T3hxbGktVGhneXYzQ2tBbEs5SVpSSHZNdUZzWk14em9pMmI2WmJlM0xUeGxaQUJ1c3B6VnhHbTYtWExVZzcwbEliRU5NdEkxdTMzNFQyb1o3WG41bVRn?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
     },
     {
       "title": "Data breach at South Korean power corp leads to leak of classified military documents",
@@ -2476,51 +2520,6 @@
       ]
     },
     {
-      "title": "How to Build a Threat Actor Profile for Your Organization",
-      "company": "See headline",
-      "source": "Recorded Future",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-18T00:00:00+00:00",
-      "summary": "Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how? Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of...",
-      "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
-      "photo": "https://www.recordedfuture.com/blog/media_17daf9c77d16386eb682e0f24cd55c2a58e37aa59.png?width=1200&format=pjpg&optimize=medium",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "company": "Abbott Suffers 14M+",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T22:35:32+00:00",
-      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "company": "See headline",
-      "source": "Dark Reading",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-17T21:30:07+00:00",
-      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
-      "country": "",
-      "records": "",
-      "score": 12,
-      "tags": []
-    },
-    {
       "title": "When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence",
       "company": "See headline",
       "source": "Recorded Future",
@@ -2638,6 +2637,51 @@
       "tags": [
         "Ransomware"
       ]
+    },
+    {
+      "title": "How to Build a Threat Actor Profile for Your Organization",
+      "company": "See headline",
+      "source": "Recorded Future",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-18T00:00:00+00:00",
+      "summary": "Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how? Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of...",
+      "link": "https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future",
+      "photo": "https://www.recordedfuture.com/blog/media_17daf9c77d16386eb682e0f24cd55c2a58e37aa59.png?width=1200&format=pjpg&optimize=medium",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "company": "Abbott Suffers 14M+",
+      "source": "Dark Reading",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T22:35:32+00:00",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "company": "See headline",
+      "source": "Dark Reading",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-17T21:30:07+00:00",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "photo": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=720&quality=80&disable=upscale",
+      "country": "",
+      "records": "",
+      "score": 0,
+      "tags": []
     },
     {
       "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
