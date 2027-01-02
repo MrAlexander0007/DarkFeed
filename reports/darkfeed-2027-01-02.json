@@ -15,10 +15,10 @@
     "CISA Advisories: 2 items",
     "The Record: 4 items",
     "CyberScoop: 2 items",
-    "Security Affairs: 4 items",
-    "GBHackers: 5 items",
+    "Security Affairs: 5 items",
+    "GBHackers: 4 items",
     "The Cyber Express: 8 items",
-    "ET CISO: 2 items",
+    "ET CISO: 3 items",
     "Inc42: 1 items",
     "YourStory: 2 items",
     "CSO Online: 7 items",
@@ -54,23 +54,6 @@
       ]
     },
     {
-      "title": "'Team Is Being Compromised': Mohammed Shami's Explosive Allegation Amid India Snub",
-      "company": "'Team Is Being",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2027-01-02T02:34:23+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc0U3MmxEZ3lESEUyX0xFNUpnUWE2UXpsLVRTdWV5bjJGVEgtRDdvMXE2T3AwRlROQ1VaaDkzdEpBNDBPLUdrZm9RNnZCZzlfS08xUnJtdHl5bTZPQ2hheGgxS1FFLXVkbkthOHQ4eFhPc0haZk9rMDVxMzRLN2hGMTlHcTZHa0ZEWVlMSGs3UjlKSERvM1ltS1o4NUJiQU5vUWthRXNjUmIwNEVrYnF3SlN3MnhaSU91WFRWenhjczdhUXM?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
-      ]
-    },
-    {
       "title": "Murder accused hacked to death on court premises in Maharashtra's Nanded; seven held",
       "company": "Murder accused",
       "source": "Google News - India Breaches",
@@ -79,23 +62,6 @@
       "date": "2027-01-01T15:33:52+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3ZBd1Rfb3JEeEJXNGxvVHNRa3VMekpERVIteF91WWR2SDBKcmJMdVd3S1ZQUURuVEx4WlRxOU5mdVIwSXpJSDZ2VW1jX0pNcjQxVlZJLVMxQlF0MFJrTkNMRHNsaXRseWUxTzBrS2Q0eUljYnE2S2JEUjUyeFM3MlhnYWRHaWRycnZhQTEyWHdwcVVOczhSb3hDOS1oWGJHbF9ZRHllZTNDNXJZVW8tVThCQXF0U2ZPSEdiVzNScjZTZVhzTlV5TXFRV1dmQnVmaGNR?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 65,
-      "tags": [
-        "India"
-      ]
-    },
-    {
-      "title": "Right to Information activist Naveen Sidappa hacked to death near Nelamangala Bengaluru - India Today",
-      "company": "Right to Information activist Naveen Sidappa",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T12:17:23+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY3lNM3dyM2NZVTRSdGdIQWtydzFOMzRmRWlGZ0FXblhpU2xXZG5Zc0s4QnBOQm85aFFUMHhCMnFWZE9lYW05UlVrMXl0d1Q4RWNjekxlRFNJQUNPLXhES09Ea2lXWTQ5LTdRbDVWNzk3UU9RMU1IMThSSFpYVUxpVExHSjRHanlNUkh4X2lvR2tmcG5hd2VVVVpJS1hqdEpwV2FPV25iODliOWFVM3ladjAydnZYTHpF0gG4AUFVX3lxTE9jeU0zd3IzY1lVNFJ0Z0hBa3J3MU4zNGZFaUZnQVduWGlTbFdkbllzSzhCcE5CbzloUVQweEIycVZkT2VhbTlSVWsxeXR3VDhFY2N6TGVEU0lBQ08teERLT0RraVdZNDktN1FsNVY3OTdRT1ExTUgxOFJIWlhVTGlUTEdKNEdqeU1SSHhfaW9Ha2ZwbmF3ZVVVWklLWGp0SnBXYU9XbmI4OWI5YVUzeVp2MDJ2dlhMekU?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -119,60 +85,6 @@
       "score": 65,
       "tags": [
         "India"
-      ]
-    },
-    {
-      "title": "Chartwell Law claimed by Paradox",
-      "company": "Chartwell Law",
-      "source": "Ransomware.live (leak-site tracker)",
-      "category": "Ransomware / Extortion",
-      "confidence": "Attacker claim - unverified",
-      "date": "2027-01-01T22:55:26.138324+00:00",
-      "summary": "Chartwell Law did not reach out during the notice period. No offer, no counter, no explanation. Our time was wasted. The corpus is 97.97 GB across 58,268 files. It is a full litigation shop, not a sample. NetDocuments holds 25,616 files across 100 case folders: pleadings, discovery, motions, medical records,...",
-      "link": "https://www.ransomware.live/",
-      "photo": "",
-      "country": "GB",
-      "records": "",
-      "score": 60,
-      "tags": [
-        "Healthcare",
-        "Scale: 97.97 gb"
-      ]
-    },
-    {
-      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "company": "See headline",
-      "source": "SecurityWeek",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T09:06:43+00:00",
-      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
-      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 60,
-      "tags": [
-        "Banking/Payments",
-        "Scale: 8.1 million"
-      ]
-    },
-    {
-      "title": "Bank of India Cyber Attack Triggers Temporary Digital Banking Shutdown; Retail and Corporate Online Services Suspended",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-28T06:13:51+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRExzR1F3SERoTklBLUk1VGptM2dyT1ZXdlowMUNqQTJ6OWVsZjZyMGhObUhyU3J2VmktbjV2YW1NcTE5bFVIU3J6cTF3M2FIanlvSFhEUWRtZmN3Q2xzbzhVcEdBa0ZfNFdqM2txejM5dkN5VURoaU8teVlzdHpzeGxqMHdPSzB4SHpPYkgzR3dqbHQ3b0xiSG14Vm5uLVRweWFDRDVKNzN3VWs3YUI3cXdyUmx2NzV4M3lXZ25GdTV4U2tQemN4VEpMeDZGUHYybW4yekNhckRjZ1Nsd2dmZm4tNk5hOVFuR0p5RV9DNF9qWFJZdFE?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 60,
-      "tags": [
-        "India",
-        "Banking/Payments"
       ]
     },
     {
@@ -211,72 +123,20 @@
       ]
     },
     {
-      "title": "Play Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T09:47:14+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3ROb184bmxGczJMLVlucGppNXNyZ29mREFyaERSWjJPY3FldGNQVjhMVVp2aEV2YmdzQWtNdlpXckFaeHFnQlp3WGZvT1lybEhaS2stWmJzM1JnRzJYdkhNLVdXWGFCU2xqNUZYZ0trNGFpZFFwMUpUX3owN2VkWWh2cw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "Ransomware Victims List | RansomwareRadar",
-      "company": "See headline",
-      "source": "Google News - Breaches",
-      "category": "Ransomware / Extortion",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T09:35:32+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qV1JuaV83NUpTTkhGLTFXUVMxMUVzZHZjTHRuaWlzYjA0S2o0TGRMY1hMbk8tZG1hMTVaM1FQVWZiM2xjQ2FvOFkwangzVFJBMW93VTZLelBmZDR2NjlhVXBXVXpFNnFZWkdFbUd3UQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 55,
-      "tags": [
-        "Ransomware"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "title": "Video: RTI activist who exposed land deals hacked to death near Bengaluru",
       "company": "See headline",
       "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
+      "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-30T06:50:16+00:00",
+      "date": "2027-01-01T05:39:53+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcnFOLWN3dzdPc3h3U1BWWXUxVW1oelVRVXRhRGpkcVVjSmVBQkZ2aFo0b0lHNDZjY0lBSkRKVkpOR2xxaFd6N3RWZlY0X2xsQnI3SXNBaEt1eHc0aE9SY2dmTS04WW10OHhhdlI5YVVxRHBxWXljd1IyallGMURlQWlFVU5HMnEwWnFTb05HaWo1RENnNEZUQXZBYTRBcV91Nnl4ZHhOb19qSm56ODhtWlNDcDM1d2pmX3VQUGVvTm5aZnNNX1HSAcsBQVVfeXFMTURBTmctRnhjT1BKTEtaVVVxel9YaHN1NFhfWmFZbzdLMjNHa0dwMkxNVGMzYTIxVnJJWXN0UGZEbnRFOWtKZ1dnczlEZzJNUlpBMDJQYTQtN0VueE5ieDQtM3MtaTgwWnJYTGxNVEg4MXZBV1NkQXl4VnFzRU1adHpZVk5VNVdMaEhUeUwyQ1UzZnA3LVRfTXBMZ1d6QV9JbUdJcldnUGRLWlFwZVVlQlNOYmpPSl9HWEpxc205MGM0cmFMV0MxWkFpZ1k?oc=5",
       "photo": "",
       "country": "",
       "records": "",
       "score": 55,
       "tags": [
         "India"
-      ]
-    },
-    {
-      "title": "'Few customers suspected to be compromised': What we know on Bank of India cyberattack threat | India News",
-      "company": "'Few customers suspected to be",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-25T07:35:41+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaDAwUlNXYnVDVHIycEJ3WU4tbmhzc1lVRFE0QnljYURWcm1SWG1tbC1rT3A0SkZoRzZONXM2VV9vcE15ejgwdTN4cnB3dTB6eDBwY3ZBdHdJWDY4dkxUSGFvOHgyZmFSUDZ6MHkzWEJhRW1MQ0lJZEUtNU9vOVVQcnJWY1hDcmFSdnBwaktpZWp3LVlKdjRJaVIwb0VNWnFEa01mTDJfajg1RmpSZkprcVBTbjZTR0Y4emt2YVYyNFYwR21rRUo5bDE2Z3JfbWJxMTM3cklycTMxdjdfeVBaV2Zua2ZuNDBOQlVmalp3QlFFMG1mWlJQVDczNS02ZkpvQVIwaHFrMFBRckZm0gGSAkFVX3lxTFBLMnpoY2d4clJ0ejFpVmRiUGVjSFBFM2ZLTlRTazA0ZVo5SkZUTFowSWw1TTlmanFFVXlFemZJREVQckF2azBGalBrWGVjd3pRM2JzME9BaTRjUDVGdWx6RnFHM2hCWVFEMUpnUENpLTVSX0lrM2E0RFh6M0xldWJmN1JrMGxLYnBDOTZ4V2JpellpSzNwQ1lrbFlKZ0RCZHF6ZFZudnJZSWZCVDhKSTE0RV81V25vTWVGaVVPOGlvUWtyd200ZXRHZEdTY3I3Nm13UEdYVG9iUWJkOGpQdjJCMFNINlZTOV9BdTR3R3NTd0pCVE5VR3lKNGtIU1R4ZnVTemJ0aDQxRjl5OGFUaTlkT1E?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 52,
-      "tags": [
-        "India",
-        "Banking/Payments"
       ]
     },
     {
@@ -288,24 +148,6 @@
       "date": "2026-12-24T08:00:00+00:00",
       "summary": "",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 52,
-      "tags": [
-        "India",
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Bank hacks, data leaks and Rs 92-crore fraud: How cyberattacks hit India’s lenders in 2026",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-24T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZINjhoTk9mSFRLUkl0MlNSZmJlT0dPWS12SzhuRjJ1SnJRdEc5MHBjNlB6eXZMU2lWUUNsTmNRWVRLbUJkX0VicUJjaDlTZmUzRXVyQVJZV1pnRFpXQ09jMGNKa2VqbGdfVWJKV0Zqc3hYUlZDWlA4R1VBTHF2Q28weHRxdWRnMWJBMmF1MUJLUXNhdUx1c2laSUV2YUN1WVBPS28tc2RRLWdENHNwZmoxbmtWSnJHcTNIcWVPMG4wQ1NsTXY3a01ZbW1YVVZOS19xMGRsWkktWDlzbm1MRjM4ak1jd9IB6wFBVV95cUxNREtSX3UxWlMzZE9IXzFRZmpLOVFuWUdETWpjWGZieGFrM1pCcmxBMVZod3RBTlBLbzlsbUwyR0txX3Z6S3FnaVRpTFBzT3RxbXlUb0JFU0lnVDlRNHdqam9MY0pDbFdUekUyMkZtYUEyZnFzdE5fTENpNFVJUkw5cEt4RFNRS0M0dk92X3dycXhuakk2aVlyMDQ1Zkc4ZjhSSFZnM3h1cHlVQUp2RUxXTVFEWTRrQjdzNGhIak40VDhkaDh6clVJQXh5bTBNRkZMVUg1SkNZeHNFYTZKWFpoRW9ITDBTaFJicEE0?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -334,21 +176,21 @@
       ]
     },
     {
-      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
       "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
+      "source": "SecurityWeek",
+      "category": "Data Breach",
       "confidence": "Confirmed news",
-      "date": "2026-12-30T01:42:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS1FaTV9BcWVBYmlFR3lmQ1BTUFRYVkNlNTQtNFpmb0p6WVl0MXBBN1FnMVMwendEenNxVUk3ckVwdlVnZ25SU0VyZGh6MGF3emFtS2Q4a09TblV5Um50WFdJSVNoVUVERGFOcEprRDc3TTNpUDRUMmE4NmpWaGxjLdIBhgFBVV95cUxNc0h1YWVhZmRHcHJ6WG5DUEJia3VRQVlvSXppVE9iNllPdXNBNUp1MXFkbmtsTDlEVEQyQkltVC1fWERja1JMQXFNVjltMGFpMXVJdVlZVlNWcGRrLVlHNFhzV2tsMzRBQ0F2Q1hxd3ltWklQNDNta2xEWWRzZUsxcVZ0ZGN0UQ?oc=5",
+      "date": "2026-12-30T09:06:43+00:00",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "photo": "",
       "country": "",
       "records": "",
       "score": 50,
       "tags": [
         "Banking/Payments",
-        "Scale: 20 million"
+        "Scale: 8.1 million"
       ]
     },
     {
@@ -367,6 +209,40 @@
       "tags": [
         "Healthcare",
         "Scale: 7 million"
+      ]
+    },
+    {
+      "title": "GreenFi claimed by CuckLeaks",
+      "company": "GreenFi",
+      "source": "Ransomware.live (leak-site tracker)",
+      "category": "Ransomware / Extortion",
+      "confidence": "Attacker claim - unverified",
+      "date": "2027-01-02T01:51:02.941747+00:00",
+      "summary": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change.",
+      "link": "https://www.ransomware.live/",
+      "photo": "",
+      "country": "US",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Play Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+      "company": "See headline",
+      "source": "Google News - Breaches",
+      "category": "Ransomware / Extortion",
+      "confidence": "Confirmed news",
+      "date": "2027-01-01T09:47:14+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU3ROb184bmxGczJMLVlucGppNXNyZ29mREFyaERSWjJPY3FldGNQVjhMVVp2aEV2YmdzQWtNdlpXckFaeHFnQlp3WGZvT1lybEhaS2stWmJzM1JnRzJYdkhNLVdXWGFCU2xqNUZYZ0trNGFpZFFwMUpUX3owN2VkWWh2cw?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 45,
+      "tags": [
+        "Ransomware"
       ]
     },
     {
@@ -559,65 +435,14 @@
       ]
     },
     {
-      "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
-      "company": "See headline",
-      "source": "YourStory",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T10:47:30+00:00",
-      "summary": "Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one of its vendor systems used to manage its Business Correspondent network. Jio Payments Bank said the affected system was shut down within 32 minutes of identifying the breach. In a...",
-      "link": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
-      "photo": "https://images.yourstory.com/cs/2/f9bdfa20c75811ed9569e5d19beae38b/jio-financial-services-1693807831-1693925881609.jpg",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data",
-      "company": "See headline",
-      "source": "The Cyber Express",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T09:19:36+00:00",
-      "summary": "My Number Portal breach confirmed: Japan's Digital Agency says the personal information of about 300,000 people may have been leaked after attackers gained unauthorized access to services connected to the government's My Number Portal. For some of them, the exposed data includes their My Number, Japan's individual...",
-      "link": "https://thecyberexpress.com/my-number-portal-breach-exposes-data-in-japan/",
-      "photo": "https://thecyberexpress.com/wp-content/uploads/My-Number-Portal-breach.webp",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Government"
-      ]
-    },
-    {
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "company": "ezTaxReturn",
-      "source": "SecurityWeek",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T07:23:20+00:00",
-      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
-      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 45,
-      "tags": [
-        "Scale: 2.6 million"
-      ]
-    },
-    {
-      "title": "Explained: Why cyberattacks on Indian banks risen in December 2026",
-      "company": "See headline",
+      "title": "Bengaluru RTI activist hacked to death after clash with relatives over cremation on disputed land",
+      "company": "Bengaluru RTI activist",
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-30T02:28:11+00:00",
+      "date": "2026-12-30T09:59:00+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2JaTjlpUElFMGFGNXZtZVZvbmdyYy1fWUl0V0I3cEdMMkFRdU9Cc2xyakpGaTYtWmN2TG44b3RCOXExajlsTnBLUlNxdXVZX2tXYVdWYVI4b0xhZ1lEN1RxQzhNbzZ4VU9RUFQ1a0hWMFBmZDN0YXlaVEtsS2ZHR0k1eDB3UmJkWXc0N09oM0o3aDRLSUFJOVYxNkZxd2JzcGE3bjF4c3FVTjg2MFdTWDNkd2NSM2h5NTlCSWUtSFBJNzI20gHKAUFVX3lxTE5zZjY5LTlWMGRwcGhBQmpIdUhWeDB1UWtFUi0yblFySGJacVE2T191RG5TUk5KWXRyX19QY2tfQ3FrUnN4b2NiUmFlUXltODBUWkRMREhtWVE1ZlZ2cUNYcGJXRlo1RHU4WmNkUXhvZnI0TGlDUk9rWkxOMENfWEUwUTdIYS1EZTFMU0UtQ0UxTHktZ1ZMYlhleDBkMTZxTVpNbl9DT09USGl6X1NhSllRMmFsdjVERW1ybTl6eGVuT2g2TF9NWlZlV1E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQN0VXbHphQ3hLdjJtRF8td3VNa3dmYW9za05TajVXcFZzRi1HUUQ3Y19kZS1uV1JGdTk5ZkhOdXhmdkhUbndJVjhmYzNWbmNESlUwREo5UE16cWUwTlNsRW42Z2hxa2tBOTN6QjJMaERWV3JWd1RrYlNEMXFNUHlRMXZhb2dtWVNsbHU1ZU9lVkxOX1hvdmRyQnp5RFpIaFJpcEktak5tVHM3WXlaMDRzekxzalp4Z2llWTRrREhKRWp1ODA4SHpWUnBDSUN0dXlUN1dhaUx0SVRsaTZJNGR2MURhNUhMSDBjcGwwOURVX2k3OUVZbmt3b3g2RmNobzg3UWJKUA?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -627,14 +452,14 @@
       ]
     },
     {
-      "title": "Congress never compromised on ideology, is true custodian of India’s foundational values: Kharge",
-      "company": "Congress never",
+      "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+      "company": "See headline",
       "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-28T16:39:50+00:00",
+      "date": "2026-12-30T06:50:16+00:00",
       "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT1FQVWt4X0hFSjZjVUtrb001a1ROdy1oQWxjc0N6LXBrVjFyVTVsX0w5SDF6WTdVamdHWHItN3dzWlVfQ1QyNGNvTmNMNExtUGZvU29iWmxmbWpObDF1Q3RRNEtFUGF2NDVUS0ZsVW1sUzkxWmZxREJDemxQa3l3eUVmM1ctWURXOFhvZWxaenZxdlhXbUp5djBhbm80ZnZYT2Y5OVU1Tk1iemh6SGN4WWJIS2Z0MTktcmpybURlNURzZTNKRF9WWnFGd193Tm94dWppVEo2MFE2c2hWeWhIVEY1Mi1sR2PSAe4BQVVfeXFMTmVYWm9FSmlGUUFtWXc1U21XbzhfcHBZOUUyV1RYX1FTQjZVbGIzWnY0al9KVzBia0duTUgtWElmN0E3MjRPcUc1Z1U4RGxldm0zLUptTmc2N1JfbGk4Nk54VEstYzUwYkFvNUVyRWFYOGhEdG01YWpwYW44azRrTDZLMHMwejk0T0cwcHI2UmJwSVFaVGxQR09UV2JHUm12eVpBVTc4VUxlUFprMWlnRnZTakMwS0lDZUpHWWh5eWEzQ2VjUzh1LVg2Rzl0V21yLWZlLWVCaVp2bEVPSDRIQVByazkwV0NvQXpMcDVjdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -659,6 +484,53 @@
       "tags": [
         "Banking/Payments",
         "Scale: 2.45 million"
+      ]
+    },
+    {
+      "title": "One in Three iPhones Exposed as d0wnp0ur Exploit Kit Goes Live",
+      "company": "See headline",
+      "source": "Security Affairs",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2027-01-02T09:22:51+00:00",
+      "summary": "An iOS 27 exploit kit called d0wnp0ur went live on real websites just 14 hours after the flaw’s exploit code was published. Exploit code went public on December 27. Fourteen hours later, it was already running on real websites against real iPhones. That’s the gap iVerify and Report URI just documented with an...",
+      "link": "https://securityaffairs.com/207043/security/one-in-three-iphones-exposed-as-d0wnp0ur-exploit-kit-goes-live.html",
+      "photo": "https://securityaffairs.com/wp-content/uploads/2027/01/d0wnp0ur-Exploit-2-1024x301.avif",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Tire Manufacturing Giant Michelin Confirms Cybersecurity Incident, Isolates Affected IT Systems",
+      "company": "See headline",
+      "source": "GBHackers",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2027-01-02T06:06:44+00:00",
+      "summary": "Michelin disclosed on January 1, 2027, that a cybersecurity incident has compromised part of its information systems. The French tire manufacturer said its teams isolated the affected systems as soon as the incident was detected. The company warned that these containment measures could disrupt certain IT environments...",
+      "link": "https://gbhackers.com/michelin-confirms-cybersecurity-incident/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270102-3506436d96-Tire-Manufacturing-Giant-Michelin-Confirms-Cybersecurity-Incident_-Isolates-Affected-IT-Systems.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": []
+    },
+    {
+      "title": "Microsoft launches MAI Cyber 2 Flash, a low-cost AI model for finding software vulnerabilities",
+      "company": "See headline",
+      "source": "ET CISO",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2027-01-02T03:01:36+00:00",
+      "summary": "Microsoft has introduced MAI Cyber 2 Flash, a specialised artificial intelligence model designed to help organisations identify software vulnerabilities and strengthen cybersecurity defences at significantly lower costs, as AI-powered cyberattacks increase pressure on businesses to expand security coverage.",
+      "link": "https://ciso.economictimes.indiatimes.com/news/vulnerabilities-exploits/microsoft-launches-mai-cyber-2-flash-a-low-cost-ai-model-for-finding-software-vulnerabilities/137238010",
+      "photo": "https://etimg.etb2bimg.com/thumb/img-size-1690005/137238010.cms",
+      "country": "",
+      "records": "",
+      "score": 40,
+      "tags": [
+        "IT/SaaS"
       ]
     },
     {
@@ -784,64 +656,22 @@
       "tags": []
     },
     {
-      "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
-      "company": "Zapier Suffers",
-      "source": "GBHackers",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T10:13:17+00:00",
-      "summary": "Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from...",
-      "link": "https://gbhackers.com/zapier-data-breach/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-8cb382e1f9-Zapier-Data-Breach.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "company": "Foxit",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T07:02:29+00:00",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain...",
-      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "company": "Zapier",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2027-01-01T06:54:38+00:00",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records...",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
-      "country": "",
-      "records": "",
-      "score": 40,
-      "tags": []
-    },
-    {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "company": "See headline",
-      "source": "The Hacker News",
+      "title": "SBI website hacked? Bank denies, but proof is all over internet that Pak hackers got into SBI servers",
+      "company": "SBI",
+      "source": "Google News - India Breaches",
       "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2027-01-01T05:47:13+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV)...",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg",
+      "date": "2026-12-10T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVFVGel9zNl96c01JQVc4a2ZvdHFwNmljSFMwbUJpdjcwcFh1TTFpMWtGY1BqUDRoYnVzaGo3NE1kRTB3VW5wS2xoaURVejZic0hiVi1DN3dlU0tHSExiUXQ5MXpuc0ZVYnRsMm9nd2dwTFd1RV9KeFYwQWtmUFdNdm43aFY3MzJhUmlLeU9PVVB1a3RqN0VzZGhUZFYwVFRZRDhfOWlVaUZNRGUwSDJtd1RhVUhwOVc2b2J3LWRSLTg4c09lSzhFR3JWakFwT2EzanV3N3ZXT01XTmlaZ2x2TDdHNDZKVV9USGN1VWc2VDZzeVo2S09tV0Z30gH_AUFVX3lxTE5nVDRGSmZQSGlvQ29OelZxdG9mTURkOTcwLWlrQk1BZjFzLXE2SWhsY2hNazhsQUZHM1pxdVotTlB5dkNyOHNxa0tCeE1UOE5FR2pOZkFZdlVaVE9DNER0WUVMaTBsaXNWb3pGUDlpZFkzUWRKNHVFQ3dwcEU2U1AyNHdOcV9kYTg3bmFsMV9YTWROQ3R6X185Qm5uQTlPcGtnRjFJby0yTGtmdXp3dnpadERiSHlOZnJsZmZtMHVESEF2M1JEbkNyOTdDaVQyRkVoMXowNnpWd3BIRmIwZ3UwZXlkYmdRV1NwNGdENC1JTWdkckxuZW9rRndCdVJ3QQ?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 40,
-      "tags": []
+      "tags": [
+        "India",
+        "Banking/Payments"
+      ]
     },
     {
       "title": "Is your WhatsApp hacked? Why users in India are suddenly getting a ‘SIM Check Required’ alert",
@@ -858,6 +688,57 @@
       "score": 37,
       "tags": [
         "India"
+      ]
+    },
+    {
+      "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+      "company": "See headline",
+      "source": "YourStory",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T10:47:30+00:00",
+      "summary": "Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one of its vendor systems used to manage its Business Correspondent network. Jio Payments Bank said the affected system was shut down within 32 minutes of identifying the breach. In a...",
+      "link": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+      "photo": "https://images.yourstory.com/cs/2/f9bdfa20c75811ed9569e5d19beae38b/jio-financial-services-1693807831-1693925881609.jpg",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Japan’s My Number Portal Breach May Have Exposed 300,000 People’s Data",
+      "company": "See headline",
+      "source": "The Cyber Express",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T09:19:36+00:00",
+      "summary": "My Number Portal breach confirmed: Japan's Digital Agency says the personal information of about 300,000 people may have been leaked after attackers gained unauthorized access to services connected to the government's My Number Portal. For some of them, the exposed data includes their My Number, Japan's individual...",
+      "link": "https://thecyberexpress.com/my-number-portal-breach-exposes-data-in-japan/",
+      "photo": "https://thecyberexpress.com/wp-content/uploads/My-Number-Portal-breach.webp",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Government"
+      ]
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "company": "ezTaxReturn",
+      "source": "SecurityWeek",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T07:23:20+00:00",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 35,
+      "tags": [
+        "Scale: 2.6 million"
       ]
     },
     {
@@ -912,32 +793,15 @@
       ]
     },
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "company": "Nexi",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-26T08:47:44+00:00",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction...",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
-      "country": "",
-      "records": "",
-      "score": 35,
-      "tags": [
-        "Banking/Payments"
-      ]
-    },
-    {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "title": "What happens to my money if my bank gets hacked?",
       "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
       "confidence": "Confirmed news",
-      "date": "2026-12-26T06:46:11+00:00",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December...",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+      "date": "2026-12-27T16:48:50+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0Fyc3VueDdhYnk0UDM3Unp1d1RDUFNtNWtiYWlPTVNhSmtmelB3NW1La01TVGM1OHRadkEwSDFlTzgyUVJZdHJjVFVPYnVtbHZFSzladjk0dGEzdUFFUGltUzNYLUJYLTVqdHlYTGhBYlozbUROTkQ4RWVUcDkxU0h5RDVDY3BCMHJZ?oc=5",
+      "photo": "",
       "country": "",
       "records": "",
       "score": 35,
@@ -955,6 +819,66 @@
       "summary": "Hi HN, I'm Nico. Margin is a personal assistant you write to on Telegram, the way you would write to a person. I have used it every day since early November, and ~10 friends and family use it too. You send it text, voice notes, photos, files or links. It keeps notes about you, sets reminders, and watches for things...",
       "link": "https://hellomargin.app",
       "photo": "",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
+      "company": "Zapier Suffers",
+      "source": "GBHackers",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2027-01-01T10:13:17+00:00",
+      "summary": "Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member’s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and says the activity ran from...",
+      "link": "https://gbhackers.com/zapier-data-breach/",
+      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20270101-8cb382e1f9-Zapier-Data-Breach.webp/Featuredimage",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "company": "Foxit",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2027-01-01T07:02:29+00:00",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain...",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "company": "Zapier",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2027-01-01T06:54:38+00:00",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records...",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg",
+      "country": "",
+      "records": "",
+      "score": 30,
+      "tags": []
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2027-01-01T05:47:13+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV)...",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg",
       "country": "",
       "records": "",
       "score": 30,
@@ -1132,38 +1056,6 @@
       "tags": []
     },
     {
-      "title": "DisnyLoggerr Advertises VPN, RDP and Domain Admin Access Alongside 996 C2 Sessions",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-31T12:29:49+00:00",
-      "summary": "A newly created BreachForums account, DisnyLoggerr, is marketing corporate network access and a command-and-control panel. The account was created on December 24, 2026, and quickly posted listings tied to schools, healthcare providers, manufacturers, telecom firms, and logistics companies. The actor also runs a...",
-      "link": "https://gbhackers.com/disnyloggerr-access-sale/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-3a98c5adbb-DisnyLoggerr-Access-Sale.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": [
-        "Telecom"
-      ]
-    },
-    {
-      "title": "Crypto.com Customer Transaction Data at Risk Following ScyllaDB Cyberattack",
-      "company": "See headline",
-      "source": "GBHackers",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-31T12:02:54+00:00",
-      "summary": "Crypto.com said transaction data belonging to its Exchange customers may have been affected by a security incident at ScyllaDB, one of its third-party service providers. In a statement attributed to Crypto.com on X, the company said it had contacted all potentially affected customers and that customer funds were safe...",
-      "link": "https://gbhackers.com/crypto-com-customer-transaction-data-at-risk/",
-      "photo": "https://imagedelivery.net/UTUutcta8Gy226BTDjWHNQ/20261231-dee6c3709e-Crypto.com-Customer-Transaction-Data-at-Risk.webp/Featuredimage",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
       "company": "See headline",
       "source": "The Hacker News",
@@ -1333,81 +1225,6 @@
       "tags": []
     },
     {
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "company": "See headline",
-      "source": "SecurityWeek",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T09:03:21+00:00",
-      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
-      "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "2026: The year AI stacked the deck against cyber defenders",
-      "company": "See headline",
-      "source": "CSO Online",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T08:26:42+00:00",
-      "summary": "“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, when increasingly...",
-      "link": "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
-      "photo": "https://www.csoonline.com/wp-content/uploads/2026/04/4163355-0-48497000-1777280744-shutterstock_2311984335.jpg?quality=50&strip=all",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "company": "See headline",
-      "source": "The Hacker News",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T05:18:45+00:00",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -...",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
-      "company": "See headline",
-      "source": "Help Net Security",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T05:00:04+00:00",
-      "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same...",
-      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
-      "title": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo",
-      "company": "See headline",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-30T04:46:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQa05JbEdIcWhSaTltczhZZVliLXZBUmVkekVERDNiNGpCSC1tSlBVQ1VJeHRyQkk5VmhsUjlhbm8ybHRXc2hfanBhX2w0OS0wTDRGVElaMEtQT0JqX0hBS1lPWTBBWGZPV0Vwa1FYM1FWUk12ZHViYmdISGZoTFpsOGVYeHZTa0tkZlF1NUx0b01DRGNWakprTjFiVndwaU5pNEM5ajR6OHVYeXVkc0N3dGpCNHY2UnByUkNPaUxTYmpkT0tua3JrbWNPWW5QQnlxbzRrWUZPeHpFVlNjbG13bE5OOUxyNzN5N1NLMm0yLW1CRFRrdDNhbXc1SW9fc1g1a05uSGc5OWlHREVXOFN0enVHOFBKa3B2SmFvb2Y4WlVBWkRLZkN0X3Z30gGvAkFVX3lxTE9ZTG9Ja0JLNFY2YTctUktXcDJCUXNHQXlSQThJMmpUclRWWHpvWVhvWm5GM1RqOE5Fazh1cTBxbVE0RzVNemg0dGV6VlZZMVNwcXpwUmpoZGZlVDhtZzVMcktZaVNaS1dYazdQQnRrcGxVMEV0Y1B1WTNxUjMybXRCVktKTlpvWjRJTXphWG14TGRsSFZ2NEp0ZmpyaERkSnNkMlRfSk9uaTVUMFRPc281MllseUFSbmh5djdUdDdiZnJPOWhnQ182S3luSXJGWlpkMVVaY1B2T3RxZ3QtVzl1dzNkdEJmTXhqd2JSbkNKeEVOcmdCYi02TWt1V1hmQnhLZ3Fsa05mUC1JdURnTS0xamNyYVNULUV4cTJVeHlvbU5ZTldyRGNuZXN4MUFycw?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 30,
-      "tags": []
-    },
-    {
       "title": "A not-so-secret key exposed every Govee smart device on the planet",
       "company": "See headline",
       "source": "Malwarebytes Blog",
@@ -1495,6 +1312,57 @@
       "tags": [
         "Banking/Payments",
         "Ransomware"
+      ]
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "company": "Nexi",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T08:47:44+00:00",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction...",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-26T06:46:11+00:00",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December...",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Banking/Payments"
+      ]
+    },
+    {
+      "title": "Bank of Baroda rejects data leak claims, says no evidence of any fresh cyber incident",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-25T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQLTZESmdWZFRJSHBlVGQyem9ueGFVbUpMY1p2b2NjOVJZazZrOVUwQnEtSGE3Z01KakhESF80aDh6bmhxZUlYSG5qRWdzbVAtWU5WanVDcWltNWNzQUtBQTBDbGNTYmZCNFNhNmFZcTlpeEl5U0JkNFU0WXM2MzZyTmI5LWpUakM0U1lUOE4xSndMcjVMYW9VREZvRDBLOW5jRE5Kcm8tcWlrVWtlYmRqMXBQa0VzajlTcEJCU3JRNlNnU1Z1YnQzQXBIeEFGMDVJM1gtRGpLOG9sMW1ERGFuZTF4NExrQUXSAewBQVVfeXFMTVQ2OVdUYmhzVGh6S3FUd3JGVm81NUFFUklabXh0aGFrOVoxR0NiekFWeFNNSzlKUjMtVldxLW53MjdrX2JQcUVDVHZQUkpibEtZQXk4SV9zTjNIak02NVRLZ3NzNzAyRFl6dEhvdXZUd1pxYUh2YWhfcFc1UnZkOUlqckp4SEhFbEZPbzV5SjZJM250MjVZMjZ5cHloZzhqUHprYUQtNm5RalBqMjRreXJnLWVEQl9ONFV0MzdUdnRJS0hzaTJocmU4VDhBVUhUaWFMRWRXZDdRRDVXOFI2bUIyMGdxcjZhQ0tLN0o?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 27,
+      "tags": [
+        "Banking/Payments"
       ]
     },
     {
@@ -1597,23 +1465,6 @@
       "score": 27,
       "tags": [
         "Banking/Payments"
-      ]
-    },
-    {
-      "title": "SSC data breach: Commission issues alert amid alleged info leak of 25 million candidates",
-      "company": "SSC",
-      "source": "Google News - Breaches",
-      "category": "Data Breach",
-      "confidence": "Confirmed news",
-      "date": "2026-12-19T08:00:00+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHhaSEtSQks2RHY5QjlDdmJBckJOQzB3Z0JOR200MWJaT0FSa3hDVExESl9rLTFDYnc1V2Zab1JMOUdIQzJtRFIzazJxdjZPNE9jRTVTa1BaV2phcDZKX0ZmUVJNUWdBWk81S3RnSlA3UEdzM3lhVDdBUUFkTnBOVkFfaEprekw2ZkxQSlpSYTdIRmg3ckF1TzQtMlpvdFViUHY4eXI1R0EzOGdjQTdjdmE0RDJ5SkxCdWFlcXE3UXVoelBzU19ZcUQyRkZ1VVVGTm8wVEhHdGc2Y1c5alo0ZGMyNllvTWhkS0lXeHJfd9IB9AFBVV95cUxPenJsd3ItODNTVDdWSTMtbW9vdENqV2ZJOVo4cEFLYlkzdmQ1dFIwTWFMVF9iaklsZ1dCa3h6MWstNkVMeUZ1Mlo2ZmhraWV0NE9SUm9aWFh2VEt5QlUyMHc0amVKYnJWblF3RElHOWxmVnpxQVRLTkdnNE5GODd1WkM5UGt4Qk1mVEZtYVhWUkF1QlNSOTRUQXNyRDE2Z2wzZm9wcnlZMnNWUWV5eFNVaGsxLXJZWEgtMk9tU2lHRDdGLW1zTGNlYUtuZGttQTZFanl3T3JEOWpXQmxjSFpZQ2tWX3ZxaTVURFcyMkRqT1V1bms5?oc=5",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 27,
-      "tags": [
-        "Scale: 25 million"
       ]
     },
     {
@@ -1739,14 +1590,74 @@
       "tags": []
     },
     {
-      "title": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
-      "company": "Spanish Tax Agency suffers new",
-      "source": "Hacker News (forum)",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "company": "See headline",
+      "source": "SecurityWeek",
       "category": "Data Breach",
-      "confidence": "Social/forum - unverified",
-      "date": "2026-12-30T09:17:59+00:00",
-      "summary": "Discussion started by AlexITC.",
-      "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T09:03:21+00:00",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "2026: The year AI stacked the deck against cyber defenders",
+      "company": "See headline",
+      "source": "CSO Online",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T08:26:42+00:00",
+      "summary": "“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often takes is one unpatched security bug, one missed misconfiguration, or a single weak password. This year, when increasingly...",
+      "link": "https://www.csoonline.com/article/4264208/2026-the-year-ai-stacked-the-deck-against-cyber-defenders.html",
+      "photo": "https://www.csoonline.com/wp-content/uploads/2026/04/4163355-0-48497000-1777280744-shutterstock_2311984335.jpg?quality=50&strip=all",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "company": "See headline",
+      "source": "The Hacker News",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T05:18:45+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below -...",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "photo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "company": "See headline",
+      "source": "Help Net Security",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T05:00:04+00:00",
+      "summary": "Large language models, the technology behind ChatGPT, have missed new kinds of cyberattacks at most of the companies that use them to look for those attacks. Ponemon Institute asked IT and security staff whether an LLM had failed to spot one, and 73% of those using the models this way said yes. Yet 51% of the same...",
+      "link": "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
+      "title": "What Google told SEC on getting hacked on Christmas and biggest ‘unknown’ in ‘theft’ of the company’s ‘mo",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-30T04:46:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQa05JbEdIcWhSaTltczhZZVliLXZBUmVkekVERDNiNGpCSC1tSlBVQ1VJeHRyQkk5VmhsUjlhbm8ybHRXc2hfanBhX2w0OS0wTDRGVElaMEtQT0JqX0hBS1lPWTBBWGZPV0Vwa1FYM1FWUk12ZHViYmdISGZoTFpsOGVYeHZTa0tkZlF1NUx0b01DRGNWakprTjFiVndwaU5pNEM5ajR6OHVYeXVkc0N3dGpCNHY2UnByUkNPaUxTYmpkT0tua3JrbWNPWW5QQnlxbzRrWUZPeHpFVlNjbG13bE5OOUxyNzN5N1NLMm0yLW1CRFRrdDNhbXc1SW9fc1g1a05uSGc5OWlHREVXOFN0enVHOFBKa3B2SmFvb2Y4WlVBWkRLZkN0X3Z30gGvAkFVX3lxTE9ZTG9Ja0JLNFY2YTctUktXcDJCUXNHQXlSQThJMmpUclRWWHpvWVhvWm5GM1RqOE5Fazh1cTBxbVE0RzVNemg0dGV6VlZZMVNwcXpwUmpoZGZlVDhtZzVMcktZaVNaS1dYazdQQnRrcGxVMEV0Y1B1WTNxUjMybXRCVktKTlpvWjRJTXphWG14TGRsSFZ2NEp0ZmpyaERkSnNkMlRfSk9uaTVUMFRPc281MllseUFSbmh5djdUdDdiZnJPOWhnQ182S3luSXJGWlpkMVVaY1B2T3RxZ3QtVzl1dzNkdEJmTXhqd2JSbkNKeEVOcmdCYi02TWt1V1hmQnhLZ3Fsa05mUC1JdURnTS0xamNyYVNULUV4cTJVeHlvbU5ZTldyRGNuZXN4MUFycw?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -1837,6 +1748,21 @@
       "tags": []
     },
     {
+      "title": "Shah Rukh Khan’s production house Red Chillies Entertainment's website gets allegedly hacked, showcasing",
+      "company": "See headline",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-29T12:12:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNdm5GOUlNQjVfNnB0SEQ3Z3E4Y25Hd3lFU2thSXJGUTBNUFJrN25DV3ZCWEk1d3pBalFzNTRLcGhZaW5RTHEzd0dNc09jT2VDcXhSSHY5c1g1WnlzOEdDNXUxSE9XOXBOOEFzS3pLQUtmMHdzU294YWJrSGFaVGpFS241dk9qRTVsSTdJYWhnTEM4Z0JUajhsR29hWk9JUE9yZUlxUlFqSFQ2bklhU3p4SXNKV05uOFJKSXN4QnZ1QXctMVVXVzVBZHR3a1ZXR1ZVNEV6c2x4Qnd3MG5tdzZubndtOEJtUkl0alVaQk56T3kybzRhVWp5U0NyUFZaTVhiMTlYNmdsd1hiSlFPSjBXd19DaDdJZlRCclhXaUJubjA4UHRTOS1HWU4zOTlwVXc4R1RvZm1GWEtucE9BWUxmS1dSOFdOVU5MNkFxNXZVdko4Vjhvbm56VWRaT01IcERXSmYwWTdDZXlrQlnSAfACQVVfeXFMTkZVTDRJNXFpMHlRdTJWckNfOVBtLXFLMGljTlJXQXRGZDZQNGxkSERNN19FejBCXzhxbzdTbmEtc25KS0p5R3RjZ2NVcTRFbUg3MWhHcTJwb25pWDNuUGQ4SU1BS1pBMFF2YlZuYUVidU9TNHpPckdNY3c5b251Y3JoN3FsQThaRTJZOXV2UnlzMWNkZDJfc0N3ZW9GVUR4eTAxUUYtaWYwcF9TSVBiZnZoMlZaYnd1UzRzYktvY0FrdzRKNHRkNVdVQngtdTFsWEI4Ym95OWMxZzBqcWhKVmF1bUtlN1p3RVdaOElxNXQwN0dMVVFJVkloWFM4a01YSFlzcmhob1loUjVwMThoV2hsSjJjLUpzdGFfQkYyNTFfNkpvMjJGdjhHbERSMUV0NjVQRklSZUpIaW5KMkZ4YWZjMWtLWWdrSUNnY0VCVVJNSTdDX2FiTXhKVjNSWjBRZzBIcGF4N0F3TlFFd0pkRzQ?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 20,
+      "tags": []
+    },
+    {
       "title": "What is a data breach? Costs, causes and how to respond",
       "company": "See headline",
       "source": "ESET WeLiveSecurity",
@@ -1845,21 +1771,6 @@
       "date": "2026-12-29T10:08:44+00:00",
       "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.",
       "link": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
-      "photo": "",
-      "country": "",
-      "records": "",
-      "score": 20,
-      "tags": []
-    },
-    {
-      "title": "Shah Rukh Khan's Red Chillies Entertainment website hacked amid King controversy",
-      "company": "Shah Rukh Khan's Red Chillies Entertainment",
-      "source": "Google News - India Breaches",
-      "category": "Cyber Incident",
-      "confidence": "Confirmed news",
-      "date": "2026-12-29T09:58:12+00:00",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNazNmOU5sQTJUSzN5S3pMaDJpMmNybkt3VTFNaWZiMGZRR1hmeGFhZk91Qk1FVnlpWXZFMWhaU0FmLV9aQXEtTC1BeFVDcVB4UHp5OTk2Z1Yyc0JvV3lmS1VLeGh2MmZsSGZobG1vS2pjaEl1eFZFLVRoM3ZhWjhRMzJ0enJRUUI5dWl0UTIyRlpGeDJtRXFhUDVTamtyM3F4MER2dmRDdG1QSEU1LWhxcXFGcm5xWHhzR0NNNEFSeDNQbW9kMFdHcEhKN1lleXJ5NVZ5VVJYU2trRWs4eHlKa3BmbGdSTFRKd2ZGWjJmb9IB9AFBVV95cUxOTTIyOFlRdTdqZjJubTI0aUlERmlRR3QzT28ySFUwZmVxWVcwWXZhd3pobTlHekRSNHhaMVpxSHlHQzVlc25OZVpyY3ZyQTZ3d0JTZ2dlTHh2dXFGUWx3N0tScjVnMkp2a2JkTzZuVVhoaFBiMUdTMjJNNkloYmN1V3RzaVJCOHI1RTlKb2RsdWhoRGZDaGMzamJ2RkZ6YTJQQ1A1ekJKWElrV0tIdHJ1RV9qMTdWWFRHYUViQjhrX1V2ZldqY1VxRjF2UzFyVEVVRnpFT2JSWlJTU3IxajFpMFRaN1ZBMDFXLUppajJmeU1NWnRS?oc=5",
       "photo": "",
       "country": "",
       "records": "",
@@ -2019,6 +1930,23 @@
       "records": "",
       "score": 20,
       "tags": []
+    },
+    {
+      "title": "SSC data breach: Commission issues alert amid alleged info leak of 25 million candidates",
+      "company": "SSC",
+      "source": "Google News - Breaches",
+      "category": "Data Breach",
+      "confidence": "Confirmed news",
+      "date": "2026-12-19T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeHhaSEtSQks2RHY5QjlDdmJBckJOQzB3Z0JOR200MWJaT0FSa3hDVExESl9rLTFDYnc1V2Zab1JMOUdIQzJtRFIzazJxdjZPNE9jRTVTa1BaV2phcDZKX0ZmUVJNUWdBWk81S3RnSlA3UEdzM3lhVDdBUUFkTnBOVkFfaEprekw2ZkxQSlpSYTdIRmg3ckF1TzQtMlpvdFViUHY4eXI1R0EzOGdjQTdjdmE0RDJ5SkxCdWFlcXE3UXVoelBzU19ZcUQyRkZ1VVVGTm8wVEhHdGc2Y1c5alo0ZGMyNllvTWhkS0lXeHJfd9IB9AFBVV95cUxPenJsd3ItODNTVDdWSTMtbW9vdENqV2ZJOVo4cEFLYlkzdmQ1dFIwTWFMVF9iaklsZ1dCa3h6MWstNkVMeUZ1Mlo2ZmhraWV0NE9SUm9aWFh2VEt5QlUyMHc0amVKYnJWblF3RElHOWxmVnpxQVRLTkdnNE5GODd1WkM5UGt4Qk1mVEZtYVhWUkF1QlNSOTRUQXNyRDE2Z2wzZm9wcnlZMnNWUWV5eFNVaGsxLXJZWEgtMk9tU2lHRDdGLW1zTGNlYUtuZGttQTZFanl3T3JEOWpXQmxjSFpZQ2tWX3ZxaTVURFcyMkRqT1V1bms5?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 15,
+      "tags": [
+        "Scale: 25 million"
+      ]
     },
     {
       "title": "Booking.com data breach puts customers’ passports and IDs at risk",
@@ -2552,6 +2480,36 @@
       "country": "",
       "records": "",
       "score": 12,
+      "tags": []
+    },
+    {
+      "title": "Australia's Home Affairs department hit by cyberattack amid nationwide hacking spree",
+      "company": "Australia's Home Affairs department",
+      "source": "Google News - India Breaches",
+      "category": "Cyber Incident",
+      "confidence": "Confirmed news",
+      "date": "2026-12-20T08:00:00+00:00",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZWpqSWV4RUtjYm55NmczMlcyaFVTWGlybEpWLVJGX09ZT0VQY3owMmpGSDZSWUhvaVF2eTcyc3lqb3pHenhabjRqSEJibE0ybklIOXY3bS1sek9qME9mdkgyUHhyTWEwNGR6eFdZVGItWFlSSk42eUFkOHRST2gwTkpvelZvM0RkNEQ2dTdCQ0stY1V4ZXUxRzdKWWtoY3JvaFBSM0t1RWFjeGNBcVI5eENtSWluSFpIZURQSXhkVEhHYnVQQnRjNHRJNmNWck5nY25Dbl9n0gHbAUFVX3lxTE5tT3Z0RjA3NkYzV1B3Y0tPZHpmUGVCUk1TTUl4Z0pla2VIYW0ycDBaUXVlNkVDM25hRkYwc0QxQm1WV1JOSHVPOV80RlBaRjY0X2oyd3RmenFkdXhCVTRxVEVlUk5xcE9OVnk4THpUT09adU9TZzFGYXJPZTF3amYtYmhDZVNZT2hya0J0NmpiaE5IRzExeHB5d0Rub2FhdjVCck5ycVFUTkd0UkRNcFNubVhGQVIyaUpmYmlPRl91aldtdDlwZC01S0ZLUkRCWklhaFlLMFJzUTNmYw?oc=5",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 12,
+      "tags": []
+    },
+    {
+      "title": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+      "company": "Spanish Tax Agency suffers new",
+      "source": "Hacker News (forum)",
+      "category": "Data Breach",
+      "confidence": "Social/forum - unverified",
+      "date": "2026-12-30T09:17:59+00:00",
+      "summary": "Discussion started by AlexITC.",
+      "link": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+      "photo": "",
+      "country": "",
+      "records": "",
+      "score": 10,
       "tags": []
     },
     {
